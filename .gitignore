@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+data/samples/
+data/metadata/
+results/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.pyc
