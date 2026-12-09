@@ -1,0 +1,32 @@
+{
+  "kinds": [
+    "dark",
+    "contrast",
+    "shade",
+    "noise",
+    "blur",
+    "glare"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "methods": [
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05"
+  ],
+  "profiles": [
+    "dr",
+    "glaucoma",
+    "amd"
+  ],
+  "max_images": 8,
+  "benchmark_images": 8,
+  "benchmark_repeats": 2,
+  "ssim_size": 192
+}
