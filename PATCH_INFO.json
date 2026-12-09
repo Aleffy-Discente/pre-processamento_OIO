@@ -1,0 +1,27 @@
+{
+  "project": "Aleffy-Discente/pre-processamento_OIO",
+  "baseline_tree_sha": "b19d556be75701ebc66b4afc930b474924f95322",
+  "created_at": "2026-12-09",
+  "modified_existing_files": [
+    "src/quality.py",
+    "src/benchmark.py"
+  ],
+  "files": {
+    "INICIO_EXPERIMENTO.md": "40bc725c6ff6e5cafca265776b64a2a3b3304abab04aeb5ecd92bb06ac938033",
+    "src/quality.py": "02176152789cc468283eba080a0bc0b400e91a6bff9b1c4ff0e3d8e962350b50",
+    "src/benchmark.py": "45d25f3cee2e97f91426da26a58580d984a4a4af22bd86281d6c409dd7f49fe4",
+    "src/paired_experiment.py": "66ce0533fa3847eefc5104c1c2ad0b808a3117c32af7c2f5ba106bdb721a18b8",
+    "src/preview.py": "d5b53697651248b1301afd1ac283b1bae603054dc3b23937caabe144cf73c5fe",
+    "config/paired_experiment.json": "ca0c6957d6bfc8b9c57b12ecf004fcf2afbac0417562f7b433cc4e9684a54b19",
+    "tests/test_paired_experiment.py": "a4255cade1aaf047c4bb00508ff6c87e724606ece4abda0f4b74add8559816aa",
+    "scripts/run_paired.py": "08e309bacd5484d1a90c4f66d61a16e9922ef504dbb0b0c13c7ba9a67c6d1b94",
+    "scripts/executar_experimento.bat": "6c37a113de37a2fde8c3f7ca90b90a975cfd359225fced063eb1dd5195d02427",
+    "scripts/executar_experimento.sh": "55aba58726b752e9ff4d31b0a72d26d62ae8b0b872c6041192dd88d42ce3fb58",
+    "scripts/executar_completo.bat": "e2d193e7a0bc18efb75c45197867c06580232d7265002923efb52a96cc8d0f24",
+    "scripts/executar_completo.sh": "60e6624eeabb9f37e672698af9da49ddf798d7a59f4f242cd0fed381821080cc",
+    "docs/COMO_TESTAR.md": "5fdd4d0c3004e6afabddbe1727a6329e128f2605be5487236b22039848ff6a37"
+  },
+  "contains_dataset": false,
+  "contains_git": false,
+  "scope": "Pesquisa exploratória; sem treino/inferência ou validação clínica."
+}
