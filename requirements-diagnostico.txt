@@ -1,0 +1,5 @@
+# Instale PRIMEIRO requirements.txt do repositorio.
+# Treinamento ocorre em PC; nao instalar PyTorch no Raspberry Pi 4 por este arquivo.
+torch>=2.2
+# Instale torchvision compativel com a versao do torch conforme pytorch.org/get-started/locally/
+torchvision>=0.17

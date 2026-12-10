@@ -1,0 +1,11 @@
+{
+  "notes": "Exemplo; NAO existe modelo fornecido com o pacote. Um arquivo distinto deve ser treinado para cada politica e doenca, com dados externos rotulados.",
+  "input_range": "zero_one",
+  "positive_output_index": 0,
+  "logits": false,
+  "models": {
+    "COMMON": {"dr": "models/common_dr.tflite", "glaucoma": "models/common_glaucoma.tflite", "amd": "models/common_amd.tflite"},
+    "HYBRID": {"dr": "models/hybrid_dr.tflite", "glaucoma": "models/hybrid_glaucoma.tflite", "amd": "models/hybrid_amd.tflite"},
+    "ALWAYS3": {"dr": "models/always3_dr.tflite", "glaucoma": "models/always3_glaucoma.tflite", "amd": "models/always3_amd.tflite"}
+  }
+}

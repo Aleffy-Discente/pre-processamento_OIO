@@ -1,0 +1,30 @@
+{
+  "patch": "Exploracao Gondar quatro classes: COMMON vs HYBRID vs ALWAYS3",
+  "date": "2026-12-09",
+  "based_on": "Aleffy-Discente/pre-processamento_OIO, main b19d556 + duas atualizacoes anteriores",
+  "mode": "aditivo",
+  "does_not_modify": [
+    "data/raw",
+    "data/metadata/manifest.csv",
+    "data/metadata/diagnostic_manifest.csv",
+    "config/diagnostic_study.json",
+    "notebooks",
+    "results",
+    "src/architecture_compare.py"
+  ],
+  "files": {
+    "INICIO_GONDAR_MULTICLASSE.md": "bd95144bdcc89961482da274882a55b88c292fc42f48ba4f7a9e374af99ddb20",
+    "config/gondar_multiclass.json": "c72a62502c06c71d062169e63114e52d9da56be71ffd1e2e0612a7dbbb8d2ebe",
+    "docs/GONDAR_MULTICLASSE_METODOLOGIA.md": "af9401388abb2105dc2cf1038e8bdc04a37dfd72306bbd81b1741e85bff998a6",
+    "scripts/auditar_gondar_multiclasse.bat": "77903a704c5488918ed3428b273ff5a79927863776f9c0ed399645965de3ad62",
+    "scripts/auditar_gondar_multiclasse.sh": "0cc39f81933b6edacdfb413b47067107579105a45a49e901fe1012c4840e103a",
+    "scripts/gondar_multiclasse.py": "e1344bbdd3202cdabd62ac56f9eb0fcc4902be026b066694cbc6d8399e0e9c92",
+    "scripts/piloto_gondar_multiclasse.bat": "aac7c44affb01ee7b7c7e1be3b26813ac55e07149323e5bebf36ebe419027eb1",
+    "scripts/piloto_gondar_multiclasse.sh": "88cdd07b93d2d8885e1e0cc75d23a78d32b105ad69d45ea5a29352ad03a1c655",
+    "scripts/treinar_gondar_multiclasse.bat": "5b03d856b8731286e357261580d62aedccc3b9c4ab9e94bbdc9d46ef5a793363",
+    "scripts/treinar_gondar_multiclasse.sh": "424301c7b89bf42ba520ec2ca9391e299adbe024a67b021cf5a6e9ad87289675",
+    "src/gondar_multiclass.py": "a7ec57a7c5e7f8c11c39bfede22e04ed251c1373f2c4946f542af14f129f20b7",
+    "src/gondar_multiclass_train.py": "fc655900567f778c6c9aa9a99e58519ab320a7ec17bc7a75d566ab91c6c6e5de",
+    "tests/test_gondar_multiclass.py": "9b052feee8c315b7f1b648e9f4ce0e5eb55f82a555ec52c0862d615527250297"
+  }
+}

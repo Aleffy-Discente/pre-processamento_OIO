@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "baseline_repo_commit": "b19d556be75701ebc66b4afc930b474924f95322",
+  "target_hardware": "Raspberry Pi 4 Model B / 2 GB",
+  "profiles": ["dr", "glaucoma", "amd"],
+  "policies": ["GEOMETRY", "COMMON", "HYBRID", "ALWAYS3", "ALWAYS3_REDUNDANT", "LEGACY_FIXED"],
+  "degradations": ["dark", "contrast", "shade", "noise", "blur", "glare"],
+  "levels": [1, 2, 3],
+  "quick_images": 4,
+  "benchmark_images": 6,
+  "benchmark_repeats": 3,
+  "benchmark_warmup": 2,
+  "bootstrap_repeats": 300,
+  "bootstrap_seed": 12209,
+  "min_coverage": 0.8,
+  "ssim_size": 192,
+  "save_previews": false,
+  "clinical": {
+    "minimum_validation_positives": 10,
+    "minimum_validation_negatives": 10,
+    "minimum_test_positives": 10,
+    "minimum_test_negatives": 10,
+    "sensitivity_target": 0.90,
+    "f1_target": 0.85,
+    "threshold_min_specificity_on_validation": 0.80,
+    "bootstrap_repeats": 500
+  }
+}
