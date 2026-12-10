@@ -1,0 +1,147 @@
+{
+  "dataset": {
+    "name": "gondar",
+    "root": "data/raw/gondar",
+    "manifest": "data/metadata/manifest.csv",
+    "samples": "data/metadata/samples.csv",
+    "classes": {
+      "amd": "amd",
+      "dr": "dr",
+      "glaucoma": "glaucoma",
+      "normal": "normal"
+    }
+  },
+  "subset": "exploration",
+  "target": "Raspberry Pi 4 Model B / 2 GB",
+  "config": {
+    "dataset": {
+      "name": "gondar",
+      "root": "data/raw/gondar",
+      "manifest": "data/metadata/manifest.csv",
+      "samples": "data/metadata/samples.csv",
+      "classes": {
+        "amd": "amd",
+        "dr": "dr",
+        "glaucoma": "glaucoma",
+        "normal": "normal"
+      }
+    },
+    "seed": 42,
+    "samples_per_class": 50,
+    "work_size": 512,
+    "opencv_threads": 2,
+    "fov": {
+      "threshold": 12,
+      "min_fraction": 0.18,
+      "min_retained": 0.9,
+      "margin": 0.025
+    },
+    "quality": {
+      "blur_min": 35.0,
+      "dark_p50": 55.0,
+      "bright_p50": 195.0,
+      "contrast_min": 65.0,
+      "shade_min": 35.0,
+      "clip_fraction": 0.025,
+      "glare_fraction": 0.005,
+      "rgb_deviation": 0.1
+    },
+    "filters": {
+      "shade_strength": 0.5,
+      "shade_sigma_fraction": 0.09,
+      "gain_min": 0.7,
+      "gain_max": 1.4,
+      "gamma_fixed": 0.95,
+      "gamma_dark": 0.85,
+      "gamma_bright": 1.15,
+      "clahe_rd": 2.0,
+      "clahe_glaucoma": 1.3,
+      "clahe_grid": 8,
+      "clahe_blend_rd": 0.65,
+      "clahe_blend_glaucoma": 0.35,
+      "amd_rgb_target": [
+        0.7,
+        0.35,
+        0.15
+      ],
+      "amd_gain_min": 0.85,
+      "amd_gain_max": 1.15,
+      "amd_strength": 0.5
+    },
+    "benchmark": {
+      "repeats": 3,
+      "max_images": 40,
+      "warmup": 3,
+      "rss_interval_ms": 5
+    },
+    "save_processed_images": false,
+    "arch_comp": {
+      "version": 1,
+      "baseline_repo_commit": "b19d556be75701ebc66b4afc930b474924f95322",
+      "target_hardware": "Raspberry Pi 4 Model B / 2 GB",
+      "profiles": [
+        "dr",
+        "glaucoma",
+        "amd"
+      ],
+      "policies": [
+        "GEOMETRY",
+        "COMMON",
+        "HYBRID",
+        "ALWAYS3",
+        "ALWAYS3_REDUNDANT",
+        "LEGACY_FIXED"
+      ],
+      "degradations": [
+        "dark",
+        "contrast",
+        "shade",
+        "noise",
+        "blur",
+        "glare"
+      ],
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "quick_images": 4,
+      "benchmark_images": 6,
+      "benchmark_repeats": 3,
+      "benchmark_warmup": 2,
+      "bootstrap_repeats": 300,
+      "bootstrap_seed": 12209,
+      "min_coverage": 0.8,
+      "ssim_size": 192,
+      "save_previews": false,
+      "clinical": {
+        "minimum_validation_positives": 10,
+        "minimum_validation_negatives": 10,
+        "minimum_test_positives": 10,
+        "minimum_test_negatives": 10,
+        "sensitivity_target": 0.9,
+        "f1_target": 0.85,
+        "threshold_min_specificity_on_validation": 0.8,
+        "bootstrap_repeats": 500
+      }
+    }
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpus": 12,
+    "opencv": "5.1.0",
+    "opencv_threads": 2,
+    "numpy": "2.5.5",
+    "python": "3.14.7",
+    "ram_mib": 16087.8671875
+  },
+  "n_original": 100,
+  "config_fingerprints": {
+    "config/experiment.json": "034203ddf4b10d9025a75c782be0f701bcc78f8c5390213f6bd739f73408a1d1",
+    "config/architecture_comparison.json": "c377e75724c00f347e13518119852636b9c604d2236c438043c80ac9038587c7",
+    "data/metadata/samples.csv": "5d10571c17a2208411de0a553c3f74c2482beeb9bb0137297eae591a919645ee"
+  },
+  "note": "Resultados sintéticos e custo nao estabelecem qualidade diagnostica."
+}

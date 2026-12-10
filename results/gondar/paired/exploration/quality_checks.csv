@@ -1,0 +1,12 @@
+degradation,flag,detection_rate,n
+blur,blur,0.99,300
+dark,dark,0.7,300
+contrast,low_contrast,0.8333333333333334,300
+shade,uneven,0.8466666666666667,300
+glare,glare_candidate,1.0,300
+original,blur,0.4,100
+original,dark,0.0,100
+original,low_contrast,0.11,100
+original,uneven,0.89,100
+original,glare_candidate,0.01,100
+original,color_candidate,0.98,100

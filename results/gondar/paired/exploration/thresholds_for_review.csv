@@ -1,0 +1,6 @@
+degradation,metric,direction,config_key,current_value,suggested_value,synthetic_sensitivity,original_specificity_proxy,balanced_accuracy_proxy,n_degraded,n_original,warning
+blur,laplacian,low,blur_min,35.0,4.899876346588134,0.96,1.0,0.98,300,100,Não aplicar sem revisão; controles originais sem avaliação clínica.
+dark,p50,low,dark_p50,55.0,58.440000000000026,0.7466666666666667,1.0,0.8733333333333333,300,100,Não aplicar sem revisão; controles originais sem avaliação clínica.
+contrast,contrast,low,contrast_min,65.0,67.0,0.8533333333333334,0.89,0.8716666666666667,300,100,Não aplicar sem revisão; controles originais sem avaliação clínica.
+shade,shade,high,shade_min,35.0,23.870181070327757,0.9766666666666667,0.05,0.5133333333333333,300,100,Não aplicar sem revisão; controles originais sem avaliação clínica.
+glare,white_fraction,high,glare_fraction,0.005,0.0,1.0,0.99,0.995,300,100,Não aplicar sem revisão; controles originais sem avaliação clínica.

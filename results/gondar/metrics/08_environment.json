@@ -1,0 +1,11 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 12,
+  "opencv": "4.14.0",
+  "opencv_threads": 2,
+  "numpy": "2.5.4",
+  "python": "3.14.7",
+  "ram_mib": 16087.8671875
+}

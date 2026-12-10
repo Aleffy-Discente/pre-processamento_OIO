@@ -1,0 +1,28 @@
+{
+  "model": "MobileNetV3-Small 4-class, shared backbone, mean logit fusion over three views",
+  "seed": 42,
+  "policy": "COMMON",
+  "model_input": "[B,3,3,H,W]",
+  "class_names": [
+    "normal",
+    "dr",
+    "glaucoma",
+    "amd"
+  ],
+  "view_order": [
+    "dr",
+    "glaucoma",
+    "amd"
+  ],
+  "pretrained": "imagenet",
+  "freeze_backbone": false,
+  "training_device": "cpu",
+  "training_epochs": 2,
+  "validation_selection": "lowest validation cross entropy; test never used for selection",
+  "split_sha256": "cdddb54dd4e7f9868f0a680378343c1e4e9c64629df46fb7caba956b306680dc",
+  "config_sha256": "c72a62502c06c71d062169e63114e52d9da56be71ffd1e2e0612a7dbbb8d2ebe",
+  "preprocess_fingerprint": "cb6b6198373b6c2a",
+  "training_signature": "61521f2a8ffae197b22482c01452fc4a3e4f1fadbd6f01b508c06da279f27dbc",
+  "warning": "Classe de pasta, NAO diagnostico independente. Grupos nao sao pacientes.",
+  "cache_mode": "disk"
+}

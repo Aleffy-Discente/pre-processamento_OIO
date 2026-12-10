@@ -1,0 +1,4 @@
+split,normal,dr,glaucoma,amd
+test,167,180,151,79
+train,777,841,705,367
+validation,167,180,151,79

@@ -1,0 +1,3 @@
+split,accuracy,total,unknown_resolution,majority_fallback
+validation,0.6221837088388215,577,0,dr
+test,0.6360485268630849,577,0,dr

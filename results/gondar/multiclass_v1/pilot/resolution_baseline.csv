@@ -1,0 +1,3 @@
+split,accuracy,total,unknown_resolution,majority_fallback
+validation,0.7291666666666666,48,0,amd
+test,0.625,48,1,amd

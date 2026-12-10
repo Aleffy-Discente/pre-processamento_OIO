@@ -1,0 +1,14 @@
+{
+  "source_sha256": "63ef3b2f88e8b9e6ce2e20100f066439b844aedb46af06a92ce088e3392f430f",
+  "split_sha256": "cdddb54dd4e7f9868f0a680378343c1e4e9c64629df46fb7caba956b306680dc",
+  "seed": 20261209,
+  "class_names": [
+    "normal",
+    "dr",
+    "glaucoma",
+    "amd"
+  ],
+  "excluded_cross_class_hashes": 0,
+  "discarded_exact_copies": 4,
+  "note": "group_id deriva de nome-base de arquivo. NAO representa patient_id e nao elimina todas as duplicatas visuais."
+}

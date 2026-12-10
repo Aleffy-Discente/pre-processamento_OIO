@@ -1,0 +1,4 @@
+split,normal,dr,glaucoma,amd
+test,12,12,12,12
+train,40,40,40,41
+validation,12,12,12,12
