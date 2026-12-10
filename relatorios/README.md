@@ -1,0 +1,44 @@
+# Relatórios do pré-processamento OIO+
+
+**Registro consolidado em 9 de dezembro de 2026.** Esta pasta reúne o estado do estudo, as escolhas técnicas, os resultados observados, as limitações e o que ainda precisa ser testado. Foi preparada para quem ingressar no projeto ou precisar retomar o contexto sem depender de mensagens antigas.
+
+## Comece por aqui
+
+| Arquivo | Quando consultar |
+| --- | --- |
+| [00_resumo_executivo.md](00_resumo_executivo.md) | Saber em poucos minutos o que já foi feito e o que foi concluído. |
+| [01_contexto_e_objetivos.md](01_contexto_e_objetivos.md) | Entender o OIO+, as três doenças e a restrição do hardware. |
+| [02_pipeline_e_arquiteturas.md](02_pipeline_e_arquiteturas.md) | Entender como os métodos realmente funcionam e suas diferenças. |
+| [03_bases_e_protocolo.md](03_bases_e_protocolo.md) | Saber o que há no Gondar, como os dados foram divididos e quais são os riscos. |
+| [04_experimentos_de_imagem.md](04_experimentos_de_imagem.md) | Retomar as medições de qualidade, imagens degradadas e tempo de processamento. |
+| [05_resultados_dos_modelos.md](05_resultados_dos_modelos.md) | Consultar os números de classificação, por método, classe e resolução. |
+| [06_limitacoes_e_riscos.md](06_limitacoes_e_riscos.md) | Evitar conclusões clínicas indevidas e identificar problemas no experimento. |
+| [07_plano_de_melhoria.md](07_plano_de_melhoria.md) | Ver quais testes devem ser feitos, em qual ordem e o que provariam. |
+| [08_como_reproduzir.md](08_como_reproduzir.md) | Localizar arquivos, comandos, parâmetros e resultados. |
+| [09_decisoes_e_perguntas_abertas.md](09_decisoes_e_perguntas_abertas.md) | Consultar decisões, mudanças de entendimento e pendências. |
+| [10_glossario.md](10_glossario.md) | Explicações de termos usados na pesquisa. |
+| [11_fontes_e_rastreabilidade.md](11_fontes_e_rastreabilidade.md) | Verificar de onde veio cada informação importante. |
+| [12_parametros_e_funcionamento.md](12_parametros_e_funcionamento.md) | Consultar parâmetros atuais, funções e regras de decisão dos filtros. |
+| [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
+| [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
+
+## Estado atual em cinco pontos
+
+1. O projeto prepara retinografias para investigar triagem de retinopatia diabética, glaucoma e degeneração macular relacionada à idade. O equipamento-alvo informado pela equipe é **Raspberry Pi 4 Model B, 2 GB de RAM**.
+2. A arquitetura mais interessante para testar é uma **etapa compartilhada seguida de três caminhos específicos**, mas ainda não está comprovado que os filtros específicos sejam necessários.
+3. No teste exploratório de quatro classes do Gondar, com **577 imagens e somente a semente 42 publicada**, ALWAYS3 apresentou **F1 macro de 94,54%**, COMMON 93,66% e HYBRID 93,18%.
+4. A base apresenta **forte associação entre resolução e rótulo**. Por exemplo, 600 imagens de 256 × 256 são todas da classe glaucoma e 511 imagens de 300 × 300 são todas da classe DMRI. Um classificador baseado somente na resolução original atingiu 63,60% de acurácia no teste. Logo, a acurácia dos modelos não é uma medida confiável de diagnóstico clínico.
+5. **Nenhuma arquitetura foi escolhida para uso clínico.** Faltam mais inicializações, controle de origem dos arquivos, dados com rótulos independentes por doença e testes de inferência no Raspberry Pi.
+
+## Como ler as afirmações
+
+- **Observação** significa um valor presente nos arquivos consultados ou um comportamento verificado no código.
+- **Interpretação** significa uma explicação plausível, ainda sujeita a outras causas.
+- **Hipótese** significa algo a testar. Não é um resultado.
+- **Proposta** significa uma mudança futura. Não significa que o código já a implementa.
+
+## Regra de manutenção
+
+Registre novas medições em um documento novo ou acrescente uma seção datada. Não substitua números anteriores sem explicar o motivo. Para cada experimento, anote commit, configuração, conjunto de dados, semente, hardware, número de imagens e local dos arquivos brutos. Se não souber uma informação, escreva "não informado".
+
+Este pacote é **documentação e apresentação**. Não altera o código, os modelos, o manifesto, os filtros nem os resultados existentes.
