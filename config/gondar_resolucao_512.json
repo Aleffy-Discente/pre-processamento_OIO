@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "purpose": "Exploratory sensitivity study with only ORIGINAL 512x512 files; excludes AMD",
+  "source_resolution": "512x512",
+  "class_names": [
+    "normal",
+    "dr",
+    "glaucoma"
+  ],
+  "policies": [
+    "GEOMETRY",
+    "COMMON",
+    "HYBRID",
+    "ALWAYS3"
+  ],
+  "training_seeds": [
+    42
+  ],
+  "output_root": "results/gondar/resolucao_512_v1",
+  "input_size": 224,
+  "batch_size": 4,
+  "epochs": 8,
+  "patience": 3,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "freeze_backbone": false,
+  "cache_mode": "disk",
+  "num_workers": 0,
+  "torch_threads": 2,
+  "bootstrap_repeats": 300,
+  "bootstrap_seed": 20261211,
+  "pilot_train_per_class": 12,
+  "pilot_validation_per_class": 6,
+  "pilot_test_per_class": 6,
+  "selection_metric": "validation_macro_f1"
+}

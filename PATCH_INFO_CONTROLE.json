@@ -1,0 +1,17 @@
+{
+  "name": "OIO+ etapa de controle de resolucao e vieses",
+  "date": "2026-12-09",
+  "based_on_repository": "Aleffy-Discente/pre-processamento_OIO",
+  "reviewed_commit": "2f93523d29ffc62f6d5010509dc51b5c5289c3c3",
+  "kind": "additive",
+  "does_not_change_existing_data": true,
+  "does_not_overwrite_prior_results": true,
+  "new_output_dirs": ["results/gondar/auditoria_v2", "results/gondar/resolucao_512_v1", "results/auditoria_bases_externas"],
+  "critical_limitations": [
+    "O grupo de 512x512 nao contem DMRI",
+    "O teste anterior ja foi examinado, logo o novo estudo e exploratorio",
+    "Sem identificadores de pacientes nao se garante divisao independente",
+    "Semelhança perceptual nao comprova duplicata ou mesmo paciente",
+    "Rótulos por pastas nao sao diagnosticos independentes"
+  ]
+}
