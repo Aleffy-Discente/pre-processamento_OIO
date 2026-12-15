@@ -1,8 +1,18 @@
 {
   "dataset": "refuge",
   "refuge_root": "C:/Users/aleff/Downloads/COMPET/dataset/refuge",
-  "policies": ["COMMON", "COMMON_DISCO", "ALWAYS3_DISCO"],
-  "seeds": [42, 43, 44],
+  "policies": [
+    "VCDR_MASCARA",
+    "COMMON",
+    "COMMON_DISCO",
+    "ALWAYS3_DISCO",
+    "DISCO_MASCARA"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
   "input_size": 224,
   "batch_size": 16,
   "epochs": 15,
@@ -11,10 +21,18 @@
   "weight_decay": 0.0001,
   "pretrained": "imagenet",
   "num_workers": 0,
-  "sensitivity_targets": [0.90, 0.95, 0.98, 1.0],
+  "sensitivity_targets": [
+    0.9,
+    0.95,
+    0.98,
+    1.0
+  ],
   "primary_target": 0.95,
   "bootstrap_repeats": 1000,
   "bootstrap_seed": 20261215,
-  "output_root": "results/refuge/glaucoma_binario_v1",
-  "cache_dir": "data/processed/glaucoma_binary"
+  "output_root": "results/refuge/glaucoma_binario_v2",
+  "cache_dir": "data/processed/glaucoma_binary",
+  "split": "v2",
+  "split_seed": 20261215,
+  "note": "split v2 = estratificado por camera x glaucoma (60/20/20). Para repetir o v1: --split oficial (saida em glaucoma_binario_v1). VCDR_MASCARA e DISCO_MASCARA usam as mascaras dos especialistas: sao tetos de referencia, nao politicas implantaveis."
 }
