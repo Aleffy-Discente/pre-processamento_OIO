@@ -19,6 +19,7 @@
 | [10_glossario.md](10_glossario.md) | Explicações de termos usados na pesquisa. |
 | [11_fontes_e_rastreabilidade.md](11_fontes_e_rastreabilidade.md) | Verificar de onde veio cada informação importante. |
 | [12_parametros_e_funcionamento.md](12_parametros_e_funcionamento.md) | Consultar parâmetros atuais, funções e regras de decisão dos filtros. |
+| [16_resultados_tres_sementes.md](16_resultados_tres_sementes.md) | **Resultado mais recente (15/12/2026):** sementes 42, 43 e 44 na GPU; as três políticas empatam. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 
@@ -26,7 +27,7 @@
 
 1. O projeto prepara retinografias para investigar triagem de retinopatia diabética, glaucoma e degeneração macular relacionada à idade. O equipamento-alvo informado pela equipe é **Raspberry Pi 4 Model B, 2 GB de RAM**.
 2. A arquitetura mais interessante para testar é uma **etapa compartilhada seguida de três caminhos específicos**, mas ainda não está comprovado que os filtros específicos sejam necessários.
-3. No teste exploratório de quatro classes do Gondar, com **577 imagens e somente a semente 42 publicada**, ALWAYS3 apresentou **F1 macro de 94,54%**, COMMON 93,66% e HYBRID 93,18%.
+3. *(Atualizado em 15/12/2026: com três sementes na GPU, as três políticas empatam; ver 16_resultados_tres_sementes.md.)* No teste exploratório de quatro classes do Gondar, com **577 imagens e somente a semente 42 publicada**, ALWAYS3 apresentou **F1 macro de 94,54%**, COMMON 93,66% e HYBRID 93,18%.
 4. A base apresenta **forte associação entre resolução e rótulo**. Por exemplo, 600 imagens de 256 × 256 são todas da classe glaucoma e 511 imagens de 300 × 300 são todas da classe DMRI. Um classificador baseado somente na resolução original atingiu 63,60% de acurácia no teste. Logo, a acurácia dos modelos não é uma medida confiável de diagnóstico clínico.
 5. **Nenhuma arquitetura foi escolhida para uso clínico.** Faltam mais inicializações, controle de origem dos arquivos, dados com rótulos independentes por doença e testes de inferência no Raspberry Pi.
 

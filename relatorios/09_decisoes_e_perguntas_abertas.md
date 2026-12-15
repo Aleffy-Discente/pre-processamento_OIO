@@ -58,6 +58,12 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Evidência:** em 48 imagens de validação, `blur` marcou 100% das imagens de DMRI (300 × 300, ampliadas) e 0% das normais. A regra adaptativa aplicou o CLAHE de RD e de glaucoma em só 6% das imagens.
 - **Proposta:** corrigir o cálculo do desfoque em um estudo v2, com retreino de todas as políticas. Não corrigir no estudo atual.
 
+## D10. Revisar D04: ALWAYS3 deixa de ser o candidato preferido
+
+- **Data:** 15/12/2026.
+- **Evidência:** com as sementes 42, 43 e 44 na GPU, o F1 macro médio foi HYBRID 93,34%, COMMON 92,86% e ALWAYS3 92,64%. Nenhuma diferença pareada mantém o sinal nas três sementes, e nenhum IC95 exclui o zero. A semente 42 na CPU (94,54% para ALWAYS3) não se repetiu na GPU (93,25%).
+- **Decisão:** tratar as três políticas como empatadas no Gondar. Usar COMMON como referência, pelo menor custo, até haver evidência contrária. Detalhes em `16_resultados_tres_sementes.md`.
+
 ## Perguntas para a próxima reunião com o orientador
 
 1. A equipe consegue obter rótulos de presença e ausência para cada doença, com autorização adequada?

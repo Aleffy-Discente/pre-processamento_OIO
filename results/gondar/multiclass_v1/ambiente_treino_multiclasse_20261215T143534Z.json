@@ -1,0 +1,27 @@
+{
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "logical_cpus": 12,
+  "ram_mib": 16088,
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "torch_cuda_build": null,
+  "cudnn": null,
+  "torchvision": "0.29.2+cpu",
+  "gpu_warning": "CUDA nao detectado: o treino vai rodar na CPU. Se a maquina tem GPU NVIDIA, instale o PyTorch com CUDA conforme pytorch.org/get-started/locally/.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "policies": [
+    "COMMON",
+    "HYBRID",
+    "ALWAYS3"
+  ],
+  "started_utc": "2026-12-15T14:35:34+00:00",
+  "duration_s": 7.8,
+  "finished_ok": false,
+  "error": "KeyboardInterrupt: "
+}

@@ -16,7 +16,7 @@
   ],
   "pretrained": "imagenet",
   "freeze_backbone": false,
-  "training_device": "cpu",
+  "training_device": "cuda",
   "training_epochs": 6,
   "validation_selection": "lowest validation cross entropy; test never used for selection",
   "split_sha256": "cdddb54dd4e7f9868f0a680378343c1e4e9c64629df46fb7caba956b306680dc",

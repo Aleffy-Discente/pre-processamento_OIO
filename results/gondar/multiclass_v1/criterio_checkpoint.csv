@@ -1,4 +1,10 @@
 seed,policy,epochs_run,epoch_min_val_loss,val_f1_at_min_loss,epoch_max_val_f1,val_f1_max,same_epoch,total_training_s,selected_criterion
-42,ALWAYS3,8,5,0.9317587130256272,6,0.9389281387035514,False,1424.7590125000024,menor perda de validacao (pre-definido)
-42,COMMON,8,5,0.9363008790330232,6,0.9437303981340666,False,1475.7805728999956,menor perda de validacao (pre-definido)
-42,HYBRID,6,3,0.92672199612786,6,0.9438633028552,False,1145.2017171999978,menor perda de validacao (pre-definido)
+42,ALWAYS3,6,3,0.9324121234910341,6,0.9359760256751118,False,193.80718980000347,menor perda de validacao (pre-definido)
+42,COMMON,6,3,0.9291200466200467,6,0.940646528881823,False,245.6076496000005,menor perda de validacao (pre-definido)
+42,HYBRID,6,3,0.9276096154953785,6,0.9354190562018679,False,199.64153110000007,menor perda de validacao (pre-definido)
+43,ALWAYS3,6,3,0.9323374551168634,3,0.9323374551168634,True,151.87145269999928,menor perda de validacao (pre-definido)
+43,COMMON,8,8,0.9387442300864008,8,0.9387442300864008,True,204.87948330000108,menor perda de validacao (pre-definido)
+43,HYBRID,8,5,0.9307476856334564,5,0.9307476856334564,True,202.54412009999942,menor perda de validacao (pre-definido)
+44,ALWAYS3,8,5,0.9264014530211906,4,0.9355808297847403,False,203.21051049999733,menor perda de validacao (pre-definido)
+44,COMMON,8,7,0.9351804025067176,7,0.9351804025067176,True,208.09840769999755,menor perda de validacao (pre-definido)
+44,HYBRID,8,7,0.9337330982069668,7,0.9337330982069668,True,202.87607380000372,menor perda de validacao (pre-definido)
