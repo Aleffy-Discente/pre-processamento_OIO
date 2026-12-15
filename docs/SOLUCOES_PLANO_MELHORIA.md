@@ -11,8 +11,8 @@ Os arquivos `src/architecture_compare.py`, `src/adaptive.py`, `src/preprocessing
 - **Problema:** `config/gondar_multiclass.json` tem `training_seeds: [42]`. Além disso, rodar só `--seeds 43 44` reescrevia `metrics_overall.csv` sem a semente 42.
 - **Solução:** `src/gondar_seeds.py` descobre todas as sementes no disco e calcula média, desvio, mínimo e máximo por política, e se a diferença pareada tem o mesmo sinal em todas as sementes. A consolidação roda automaticamente no fim de cada treino.
 - **Comandos (Windows):**
-  - `scripts\treinar_sementes.bat`: reaproveita a 42 e treina 43 e 44.
-  - `scripts\consolidar_sementes.bat`: só consolida o que já existe.
+  - `oio.bat sementes`: reaproveita a 42 e treina 43 e 44.
+  - `oio.bat consolidar`: só consolida o que já existe.
 - **Saída:** `results/gondar/multiclass_v1/RELATORIO_SEMENTES.md`, `estabilidade_entre_sementes.csv`, `consistencia_pareada_entre_sementes.csv`.
 
 ## A2. GPU e ambiente de treino
@@ -31,7 +31,7 @@ Os arquivos `src/architecture_compare.py`, `src/adaptive.py`, `src/preprocessing
 - **Medido nesta máquina:** 3.844 imagens com hash perceptual; 298 pares candidatos, 136 entre partições diferentes. Com critério forte (pHash ≤ 2 e dHash ≤ 4, que na revisão visual de uma amostra eram de fato a mesma foto reexportada): **71 pares, 64 grupos**.
 - **Vazamento:** **17 das 577 imagens de teste** (todas glaucoma) e 5 de validação têm cópia forte no treino. Há 1 grupo com classes de pasta diferentes.
 - **Impacto na semente 42:** pequeno. Sem essas 17 imagens, o F1 macro cai de 94,54% para 94,35% (ALWAYS3), de 93,66% para 93,41% (COMMON) e de 93,18% para 92,91% (HYBRID). A ordem não muda.
-- **Solução:** `src/leakage_audit.py` e `scripts/auditar_vazamento.bat`. Gera `teste_limpo_ids.csv` (reavaliação sem as cópias) e `grupos_quase_duplicatas.csv` (para manter cada grupo inteiro numa única partição em um futuro split v2). A partição atual não foi alterada.
+- **Solução:** `src/leakage_audit.py` e `oio.bat vazamento`. Gera `teste_limpo_ids.csv` (reavaliação sem as cópias) e `grupos_quase_duplicatas.csv` (para manter cada grupo inteiro numa única partição em um futuro split v2). A partição atual não foi alterada.
 
 ## B2. Avaliação por resolução
 
@@ -40,7 +40,7 @@ Os arquivos `src/architecture_compare.py`, `src/adaptive.py`, `src/preprocessing
 ## C. Isolamento dos filtros
 
 - **Solução:** `src/filter_isolation.py` cria `ISO_DR`, `ISO_GLAUCOMA`, `ISO_AMD` (só um filtro, sempre aplicado, sobre o COMMON) e as versões `_ADAPT` (mesmo filtro com a regra do HYBRID).
-- **Comandos:** `scripts\isolar_filtros.bat --ativacao` (sem treino) e `scripts\isolar_filtros.bat --treinar` (mesma rede, partição e hiperparâmetros).
+- **Comandos:** `oio.bat isolar_filtros --ativacao` (sem treino) e `oio.bat isolar_filtros --treinar` (mesma rede, partição e hiperparâmetros).
 - **Medido em 48 imagens de validação (12 por classe):**
   - A regra adaptativa aplica o CLAHE de RD e de glaucoma em só **6%** das imagens. Na prática, as vistas de RD e glaucoma do HYBRID são quase iguais às do COMMON, o que ajuda a explicar por que os dois ficam próximos.
   - O alerta de desfoque (`blur`) bloqueia os filtros em 33% das imagens e marca **100% das imagens de DMRI e 0% das normais**. As fotos de DMRI têm 300 × 300 e são ampliadas para 512, o que reduz a variância do Laplaciano. O próprio controle de qualidade vira uma pista da classe de origem.
@@ -50,15 +50,15 @@ Os arquivos `src/architecture_compare.py`, `src/adaptive.py`, `src/preprocessing
 
 - **Solução:** `src/device_benchmark.py` e `scripts/benchmark_raspberry.py` medem a captura completa (leitura, pré-processamento, tensores, três inferências ou um modelo de três vistas, pós-processamento), RSS de pico, memória livre, temperatura e `vcgencmd get_throttled`. Aceita `.tflite` e `.onnx`, com carregamento `sequential` (menos RAM) ou `resident`.
 - **Modelo para teste:** `scripts/exportar_modelo_onnx.py --seed 42 --policy ALWAYS3` exporta o modelo atual e cria o registro para o benchmark.
-- **No Pi:** `bash scripts/benchmark_raspberry.sh --modelos models/gondar_multiclass_ALWAYS3_seed42.registro.json --orcamento-ms 2000 --orcamento-mib 1200` (os orçamentos são exemplos; defina os reais com a equipe).
+- **No Pi:** `./oio.sh raspberry --modelos models/gondar_multiclass_ALWAYS3_seed42.registro.json --orcamento-ms 2000 --orcamento-mib 1200` (os orçamentos são exemplos; defina os reais com a equipe).
 
 ## F. Recorte do disco óptico (glaucoma)
 
 - **Por quê:** 81% dos erros das três sementes são glaucoma ↔ normal, e 200 glaucomas foram chamados de normal. A vista de glaucoma era a imagem inteira, onde o disco ocupa cerca de 1/50 da área.
 - **Detector:** `src/optic_disc.py` reimplementa o notebook da dupla (Aleffy e JP): brilho + vasos (black-hat no verde), reflexos excluídos, raio por Otsu, recorte de 4 diâmetros de disco na resolução nativa, CLAHE-LAB 1,5, 224 px. Parâmetros em `config/recorte_disco.json`.
-- **Validação no REFUGE (máscaras de especialista):** `scripts\avaliar_detector_disco.bat`. Em 150 imagens: 95,3% de acerto (centro a menos de 0,5 DD), mediana 0,19 DD, ~97 ms por imagem. A confiança 2,5 não separa erros de acertos (100% "confiável"); o relatório agora calibra o limiar só em treino + validação (`limiares_confianca.csv`).
-- **Etapa A (estudo de 4 pastas):** `src/disc_policies.py` cria `COMMON_DISCO`, `ALWAYS3_DISCO` e `HYBRID_DISCO` (troca só a vista de glaucoma; o HYBRID volta à imagem inteira quando o disco não é confiável). Comandos: `scripts\recorte_disco.bat --inspecionar` (sem treino) e `scripts\recorte_disco.bat --treinar --exigir-gpu` (6 políticas × 3 sementes, pareado).
-- **Etapa B (glaucoma × normal no REFUGE):** `src/glaucoma_binary.py`, `scripts\treinar_glaucoma_binario.bat --exigir-gpu`. O limiar é escolhido só na validação para sensibilidade ≥ 0,95 (padrão) e o relatório traz a tabela de pontos de operação (0,90 / 0,95 / 0,98 / 1,0) com falsos negativos, falsos alarmes e IC95%.
+- **Validação no REFUGE (máscaras de especialista):** `oio.bat detector_disco`. Em 150 imagens: 95,3% de acerto (centro a menos de 0,5 DD), mediana 0,19 DD, ~97 ms por imagem. A confiança 2,5 não separa erros de acertos (100% "confiável"); o relatório agora calibra o limiar só em treino + validação (`limiares_confianca.csv`).
+- **Etapa A (estudo de 4 pastas):** `src/disc_policies.py` cria `COMMON_DISCO`, `ALWAYS3_DISCO` e `HYBRID_DISCO` (troca só a vista de glaucoma; o HYBRID volta à imagem inteira quando o disco não é confiável). Comandos: `oio.bat recorte_disco --inspecionar` (sem treino) e `oio.bat recorte_disco --treinar --exigir-gpu` (6 políticas × 3 sementes, pareado).
+- **Etapa B (glaucoma × normal no REFUGE):** `src/glaucoma_binary.py`, `oio.bat glaucoma_binario --exigir-gpu`. O limiar é escolhido só na validação para sensibilidade ≥ 0,95 (padrão) e o relatório traz a tabela de pontos de operação (0,90 / 0,95 / 0,98 / 1,0) com falsos negativos, falsos alarmes e IC95%.
 - **Proteção:** `tests/test_fingerprint_guard.py` falha se algum dos 5 arquivos da impressão digital v1 mudar.
 
 ## Outras correções

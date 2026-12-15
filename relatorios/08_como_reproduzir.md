@@ -40,13 +40,13 @@ Para obter uma comparação completa, consultar `metrics_overall.csv`, `metrics_
 Na raiz do repositório e com ambiente virtual ativo:
 
 ```powershell
-.\scripts\auditar_gondar_multiclasse.bat
+oio.bat auditar_gondar
 ```
 
 Treino completo para as três sementes, **se necessário e após conferir os arquivos já existentes**:
 
 ```powershell
-.\scripts\treinar_gondar_multiclasse.bat --seeds 42 43 44
+oio.bat gondar --seeds 42 43 44
 ```
 
 Para recalcular tabelas **sem treinar** e somente quando existirem as previsões completas correspondentes:

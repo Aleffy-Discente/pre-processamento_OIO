@@ -1,6 +1,6 @@
 # 17. Recorte do disco óptico para glaucoma
 
-**Data:** 15/12/2026. Desenho: `docs/superpowers/specs/2026-12-15-recorte-disco-glaucoma-design.md`.
+**Data:** 15/12/2026. Desenho: `docs/desenho/recorte_disco_glaucoma_desenho.md`.
 
 ## D11. Priorizar o recorte do disco e medir pela sensibilidade
 

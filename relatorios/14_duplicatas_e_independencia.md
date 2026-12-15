@@ -8,7 +8,7 @@ Se uma foto ou captura quase idêntica aparecer no treinamento e no teste, os in
 
 ## Nova auditoria
 
-O comando `scripts/auditar_vieses_gondar.bat --buscar-semelhantes` calcula dois resumos perceptuais por imagem, chamados pHash e dHash, e procura pares de arquivos com resumos próximos.
+O comando `oio.bat vieses --buscar-semelhantes` calcula dois resumos perceptuais por imagem, chamados pHash e dHash, e procura pares de arquivos com resumos próximos.
 
 O resultado `results/gondar/auditoria_v2/candidatos_duplicatas.csv` informa caminhos de ambos os arquivos, classes de origem, divisões, diferenças entre resumos e se o par cruza treinamento, validação e teste. A coluna `decisao` fica **vazia** para revisão manual.
 
