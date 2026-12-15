@@ -78,14 +78,15 @@ O treino reaproveita o mesmo mecanismo do isolamento de filtros: mesma rede, mes
 
 ### 3. Etapa B: binário com limiar por sensibilidade (`src/glaucoma_binary.py`, novo)
 
-- **Dados:** qualquer manifesto com `image_id, path, patient_id (ou grupo), split, confirmed_glaucoma`. Para o Gondar, um gerador cria esse manifesto só com as pastas normal e glaucoma em 512 × 512, mantendo o split atual e marcado como **exploratório, rótulo de pasta** (exceção explícita à regra D03, registrada no relatório).
+- **Dados principais: REFUGE** (`C:\Users\aleff\Downloads\COMPET\dataset\refuge`). São 1.200 imagens com rótulo **clínico** de glaucoma (inclui campo visual e OCT), partições oficiais de 400 (treino Zeiss; validação e teste Canon), 40 glaucomas em cada. Sem ID de paciente. Não há sobreposição com o Gondar (nenhuma resolução em comum com o glaucoma do Gondar). Usa-se o split oficial: treino para treinar, validação para escolher o limiar, teste uma única vez. Com 40 positivos no teste, o IC95% da sensibilidade fica com cerca de ±10 pontos; o relatório diz isso.
+- **Dados secundários (exploratórios):** qualquer manifesto com `image_id, path, patient_id (ou grupo), split, confirmed_glaucoma`. Para o Gondar, um gerador cria esse manifesto só com as pastas normal e glaucoma em 512 × 512, mantendo o split atual e marcado como **exploratório, rótulo de pasta** (exceção explícita à regra D03, registrada no relatório).
 - **Comparação:** imagem inteira (COMMON) × recorte (`COMMON_DISCO` e `ALWAYS3_DISCO`), mesma MobileNetV3-Small com 1 saída, mesmas sementes.
 - **Limiar:** escolhido **só na validação**, como o maior limiar que dá sensibilidade ≥ alvo. Aleffy definiu que "quanto maior a sensibilidade, melhor", então o padrão é **0,95**. Como cada ponto a mais de sensibilidade custa falsos alarmes, o relatório traz uma tabela de pontos de operação (alvos 0,90, 0,95, 0,98 e 1,00), cada um com o limiar escolhido na validação e, no teste, sensibilidade, especificidade, falsos negativos e falsos alarmes, com IC95% por bootstrap de grupo. A equipe escolhe o ponto de operação pela tabela, sem refazer o treino.
 - **Perda:** entropia cruzada com peso maior para glaucoma (proporção inversa, igual ao estudo atual). Nada de ajuste fino de peso olhando o teste.
 
-### 4. Validação do detector com marcação (opcional, pronto para uso)
+### 4. Validação do detector no REFUGE
 
-`scripts/avaliar_detector_disco.py` recebe um CSV com `path, cx, cy, dd` (marcação manual ou máscara de REFUGE/ORIGA/Drishti) e calcula a porcentagem de centros a menos de 0,5 DD da marcação. É o critério do Experimento 1 do documento da equipe.
+As máscaras do REFUGE (0 = escavação, 128 = disco, 255 = fundo) dão o centro e o diâmetro reais do disco nas 1.200 imagens. `scripts/avaliar_detector_disco.py` compara o localizador com elas e calcula a porcentagem de centros a menos de 0,5 DD da marcação. É o critério do Experimento 1 do documento da equipe. Também mede o erro do raio e a taxa de `disco_confiavel`, e gera uma folha com os piores casos. Esta etapa vem **antes** das Etapas A e B: se o detector errar muito, o limiar de confiança é ajustado aqui (só com treino e validação do REFUGE), nunca no teste.
 
 ## Testes
 
@@ -101,9 +102,10 @@ O treino reaproveita o mesmo mecanismo do isolamento de filtros: mesma rede, mes
 - Recorte de 4 DD para classificação (padrão do notebook), em vez de 2,5 DD, que o notebook usa para segmentação.
 - `COMMON_DISCO` sem CLAHE, para separar o efeito do recorte do efeito do realce.
 - Alvo padrão de sensibilidade de 0,95, com a tabela de pontos de operação de 0,90 a 1,00.
-- Etapa B no Gondar só com 512 × 512.
+- Etapa B com REFUGE como base principal e Gondar 512 × 512 como exploratória.
+- Ordem: detector no REFUGE → Etapa A (Gondar) → Etapa B (REFUGE).
 
 ## Perguntas em aberto para a equipe
 
-1. **Respondida em parte:** as bases da equipe estão numa pasta do OneDrive que exige login. Quando uma base com máscara de disco e rótulo de glaucoma (REFUGE, ORIGA ou Drishti-GS) for baixada para o computador, ela entra na validação do detector (seção 4) e como base externa da Etapa B. Até lá, o desenvolvimento segue só com o Gondar.
+1. **Respondida:** REFUGE disponível localmente. Entra na validação do detector (seção 4) e como base principal da Etapa B.
 2. **Respondida:** sensibilidade o mais alta possível. Padrão 0,95, com tabela de pontos de operação.
