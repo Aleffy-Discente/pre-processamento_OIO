@@ -79,14 +79,14 @@ def worst_cases_sheet(frame: pd.DataFrame, result: pd.DataFrame, out: Path, n: i
 
 
 def run(root: Path, refuge_root: Path, out: Path, max_images: int = 0):
-    from .architecture_compare import load_arch_config
+    from .data import load_config
     from .refuge import read_refuge
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     frame = read_refuge(refuge_root)
     if max_images:
         frame = frame.groupby('split', group_keys=False).head(max(1, max_images // 3))
-    result = evaluate_detector(frame, load_arch_config(root))
+    result = evaluate_detector(frame, load_config(root))
     summary = summarize(result)
     result.to_csv(out / 'por_imagem.csv', index=False)
     summary.to_csv(out / 'resumo.csv', index=False)
