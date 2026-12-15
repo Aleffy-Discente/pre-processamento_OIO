@@ -19,7 +19,9 @@
 | [10_glossario.md](10_glossario.md) | Explicações de termos usados na pesquisa. |
 | [11_fontes_e_rastreabilidade.md](11_fontes_e_rastreabilidade.md) | Verificar de onde veio cada informação importante. |
 | [12_parametros_e_funcionamento.md](12_parametros_e_funcionamento.md) | Consultar parâmetros atuais, funções e regras de decisão dos filtros. |
-| [16_resultados_tres_sementes.md](16_resultados_tres_sementes.md) | **Resultado mais recente (15/12/2026):** sementes 42, 43 e 44 na GPU; as três políticas empatam. |
+| [16_resultados_tres_sementes.md](16_resultados_tres_sementes.md) | Sementes 42, 43 e 44 na GPU; as três políticas empatam. |
+| [17_recorte_disco_glaucoma.md](17_recorte_disco_glaucoma.md) | Decisão D11: recorte do disco em duas etapas. |
+| [18_resultados_recorte_disco.md](18_resultados_recorte_disco.md) | **Resultado mais recente:** recorte do disco sem ganho no Gondar; rótulos da validação do REFUGE incorretos; divisão v2. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 

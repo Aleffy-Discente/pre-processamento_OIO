@@ -79,13 +79,45 @@ def auc(y, score) -> float:
     return float((ranks[:len(pos)].sum() - len(pos) * (len(pos) + 1) / 2) / (len(pos) * len(neg)))
 
 
-def render_view(rgb, cfg, policy: str, size: int) -> np.ndarray:
-    """Vista de glaucoma da politica: COMMON = imagem inteira; *_DISCO = recorte do disco."""
-    from .disc_policies import evaluate_disc_policy
-    _, outputs, _, _ = evaluate_disc_policy(rgb, cfg, policy)
-    img = next(o['image'] for o in outputs if o['profile'] == 'glaucoma')
+MASK_POLICY = 'DISCO_MASCARA'   # recorte com o disco da mascara do especialista (teto do detector)
+CDR_POLICY = 'VCDR_MASCARA'     # razao vertical escavacao/disco da mascara, sem treino
+
+
+def render_view(rgb, cfg, policy: str, size: int, disc=None) -> np.ndarray:
+    """Vista de glaucoma da politica: COMMON = imagem inteira; *_DISCO = recorte do disco detectado;
+    DISCO_MASCARA = recorte centrado no disco dado (da mascara), mesmos parametros do recorte."""
+    if policy == MASK_POLICY:
+        if disc is None:
+            raise ValueError('DISCO_MASCARA precisa do disco da mascara')
+        from .disc_policies import load_disc_config
+        from .optic_disc import disc_crop
+        dc = load_disc_config()
+        img = disc_crop(rgb, disc, float(dc['dd_factor']), int(dc['output_size']), float(dc['clahe_clip']))
+    else:
+        from .disc_policies import evaluate_disc_policy
+        _, outputs, _, _ = evaluate_disc_policy(rgb, cfg, policy)
+        img = next(o['image'] for o in outputs if o['profile'] == 'glaucoma')
     interp = cv2.INTER_AREA if max(img.shape[:2]) > size else cv2.INTER_LINEAR
     return np.ascontiguousarray(cv2.resize(img, (size, size), interpolation=interp)).astype(np.uint8)
+
+
+def mask_disc(mask_path: str):
+    """Disco (centro e raio) da mascara do especialista."""
+    from .optic_disc import Disc
+    m = cv2.imread(str(mask_path), cv2.IMREAD_GRAYSCALE)
+    if m is None:
+        raise FileNotFoundError(mask_path)
+    ys, xs = np.nonzero(m < 255)
+    return Disc(float(xs.mean()), float(ys.mean()), float(ys.max() - ys.min() + 1) / 2, float('inf'), True)
+
+
+def cdr_predictions(frame: pd.DataFrame, seed: int) -> pd.DataFrame:
+    """Linha de base sem treino: score = razao vertical escavacao/disco da mascara."""
+    from .refuge import vertical_cdr
+    part = frame[frame.split.isin(['validation', 'test'])]
+    scores = [vertical_cdr(cv2.imread(str(p), cv2.IMREAD_GRAYSCALE)) for p in part.mask_path]
+    return pd.DataFrame(dict(image_id=part.image_id.values, split=part.split.values,
+                             truth=part.glaucoma.astype(int).values, score=scores, seed=seed, policy=CDR_POLICY))
 
 
 def create_model(seed: int, pretrained: str):
@@ -107,7 +139,8 @@ def _views(root, cfg, frame, policy, size, cache_dir):
         if f.is_file():
             out[r.image_id] = cv2.cvtColor(cv2.imread(str(f)), cv2.COLOR_BGR2RGB)
         else:
-            v = render_view(read_rgb(r.path), cfg, policy, size)
+            extra = dict(disc=mask_disc(r.mask_path)) if policy == MASK_POLICY else {}
+            v = render_view(read_rgb(r.path), cfg, policy, size, **extra)
             cv2.imwrite(str(f), cv2.cvtColor(v, cv2.COLOR_RGB2BGR))
             out[r.image_id] = v
     return out
@@ -192,8 +225,11 @@ def run_study(root, cfg_bin: dict, frame: pd.DataFrame, policies=None, seeds=Non
                 if f.is_file():
                     preds.append(pd.read_csv(f, dtype={'image_id': str}))
                     continue
-                print(f'Treinando {policy} seed={seed}', flush=True)
-                p = train_binary(root, cfg_bin, policy, seed, frame)
+                if policy == CDR_POLICY:
+                    p = cdr_predictions(frame, seed)
+                else:
+                    print(f'Treinando {policy} seed={seed}', flush=True)
+                    p = train_binary(root, cfg_bin, policy, seed, frame)
                 f.parent.mkdir(parents=True, exist_ok=True)
                 p.to_csv(f, index=False)
                 preds.append(p)

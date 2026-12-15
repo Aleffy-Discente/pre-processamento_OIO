@@ -59,6 +59,7 @@ Os arquivos `src/architecture_compare.py`, `src/adaptive.py`, `src/preprocessing
 - **Validação no REFUGE (máscaras de especialista):** `oio.bat detector_disco`. Em 150 imagens: 95,3% de acerto (centro a menos de 0,5 DD), mediana 0,19 DD, ~97 ms por imagem. A confiança 2,5 não separa erros de acertos (100% "confiável"); o relatório agora calibra o limiar só em treino + validação (`limiares_confianca.csv`).
 - **Etapa A (estudo de 4 pastas):** `src/disc_policies.py` cria `COMMON_DISCO`, `ALWAYS3_DISCO` e `HYBRID_DISCO` (troca só a vista de glaucoma; o HYBRID volta à imagem inteira quando o disco não é confiável). Comandos: `oio.bat recorte_disco --inspecionar` (sem treino) e `oio.bat recorte_disco --treinar --exigir-gpu` (6 políticas × 3 sementes, pareado).
 - **Etapa B (glaucoma × normal no REFUGE):** `src/glaucoma_binary.py`, `oio.bat glaucoma_binario --exigir-gpu`. O limiar é escolhido só na validação para sensibilidade ≥ 0,95 (padrão) e o relatório traz a tabela de pontos de operação (0,90 / 0,95 / 0,98 / 1,0) com falsos negativos, falsos alarmes e IC95%.
+- **Resultados e divisão v2 do REFUGE:** ver `relatorios/18_resultados_recorte_disco.md`. A validação oficial do REFUGE tem rótulos de glaucoma incorretos no `labels.csv` local; a divisão v2 a descarta.
 - **Proteção:** `tests/test_fingerprint_guard.py` falha se algum dos 5 arquivos da impressão digital v1 mudar.
 
 ## Outras correções
