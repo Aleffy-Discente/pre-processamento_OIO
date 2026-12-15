@@ -1,0 +1,9 @@
+{
+  "dd_factor": 4.0,
+  "output_size": 224,
+  "clahe_clip": 1.5,
+  "min_confidence": 2.5,
+  "fov_degrees": 45.0,
+  "work": 768,
+  "note": "min_confidence: calibrar com results/refuge/detector_disco/limiares_confianca.csv (so treino e validacao)."
+}
