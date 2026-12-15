@@ -159,7 +159,8 @@ def run_activation_study(root: Path, out: Path, max_images=0, split='validation'
     return dict(images=int(table.image_id.nunique()), output=str(out))
 
 
-def train_isolation(root: Path, policies, seeds, epochs=None, weights=None, pilot=False, overwrite=False):
+def train_isolation(root: Path, policies, seeds, epochs=None, weights=None, pilot=False, overwrite=False,
+                    evaluator=None, known_policies=None, output_name='isolamento_filtros_v1', fingerprint=None):
     """Treina as politicas de isolamento com a MESMA rede, particao e hiperparametros.
 
     Reusa ``gondar_multiclass_train.train_policy`` trocando apenas a funcao que
@@ -169,20 +170,22 @@ def train_isolation(root: Path, policies, seeds, epochs=None, weights=None, pilo
     from .architecture_compare import load_arch_config
     from .gondar_multiclass import audit, select_pilot, load_settings, compare_predictions
     root = Path(root).resolve()
+    evaluator = evaluator or evaluate_isolation
+    known_policies = set(known_policies or (set(ISOLATION_POLICIES) | set(BASE_POLICIES)))
     settings = dict(load_settings(root))
     if epochs is not None:
         settings['epochs'] = int(epochs)
     if weights is not None:
         settings['pretrained'] = weights
-    unknown = set(policies) - set(ISOLATION_POLICIES) - set(BASE_POLICIES)
+    unknown = set(policies) - known_policies
     if unknown:
         raise ValueError('Politicas desconhecidas: ' + str(sorted(unknown)))
     frame, _, _, _ = audit(root, settings, check_files=True)
     if pilot:
         frame = select_pilot(frame, settings)
     cfg = load_arch_config(root)
-    namespace = module_fingerprint(root)
-    output = root / 'results/gondar/isolamento_filtros_v1'
+    namespace = (fingerprint or module_fingerprint)(root)
+    output = root / 'results/gondar' / output_name
     if pilot:
         output = output / 'pilot'
     output.mkdir(parents=True, exist_ok=True)
@@ -192,7 +195,7 @@ def train_isolation(root: Path, policies, seeds, epochs=None, weights=None, pilo
         from .data import read_rgb
         import cv2
         image = read_rgb(Path(root_) / row['path'])
-        _, outputs, _, _ = evaluate_isolation(image, cfg_, policy)
+        _, outputs, _, _ = evaluator(image, cfg_, policy)
         mapped = {o['profile']: o['image'] for o in outputs}
         size = int(settings_['input_size'])
         views = []
@@ -217,8 +220,8 @@ def train_isolation(root: Path, policies, seeds, epochs=None, weights=None, pilo
         deltas.to_csv(output / 'paired_delta_bootstrap.csv', index=False)
     predictions.to_csv(output / 'all_predictions.csv', index=False)
     (output / 'LEIA_ME.md').write_text(
-        '# Isolamento de filtros (exploratorio)\n\nMesma rede, particao e hiperparametros do estudo de quatro '
-        'pastas; muda apenas o pre-processamento. Compare ISO_X com COMMON (efeito do filtro) e ISO_X com '
-        'ISO_X_ADAPT (efeito da regra). O teste do Gondar ja foi consultado: resultados sao hipoteses, nao '
+        f'# {output_name} (exploratorio)\n\nMesma rede, particao e hiperparametros do estudo de quatro '
+        'pastas; muda apenas o pre-processamento. Compare cada politica nova com a sua base '
+        '(por exemplo ISO_X ou X_DISCO contra COMMON/HYBRID/ALWAYS3). O teste do Gondar ja foi consultado: resultados sao hipoteses, nao '
         'confirmacao.\n', encoding='utf8')
     return output
