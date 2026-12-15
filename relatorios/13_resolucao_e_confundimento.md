@@ -29,7 +29,7 @@ O treinamento original usa `input_size=224`; todas as entradas já têm 224 × 2
 
 ## Experimento controlado por tamanho original
 
-Foi acrescentado `src/gondar_control512.py`, com comando `scripts/treinar_gondar_512.bat`. Ele utiliza somente imagens **originalmente** de 512 × 512 pixels, não imagens que foram ampliadas artificialmente para esse tamanho.
+Foi acrescentado `src/gondar_control512.py`, com comando `oio.bat gondar_512`. Ele utiliza somente imagens **originalmente** de 512 × 512 pixels, não imagens que foram ampliadas artificialmente para esse tamanho.
 
 | Divisão preservada do estudo original | Normal | RD | Glaucoma | Total |
 | --- | ---: | ---: | ---: | ---: |

@@ -32,7 +32,7 @@ Veja `relatorios/modelo_manifesto_externo.csv`. Cada linha corresponde a uma ima
 
 Cada rótulo usa `1` quando há presença confirmada, `0` quando há ausência confirmada e célula vazia quando não há avaliação. Um arquivo chamado `normal.jpg` não recebe três zeros por conveniência. O campo de paciente não pode ser inventado. O campo de origem da anotação deve identificar uma fonte real e verificável.
 
-O comando `scripts/auditar_base_externa.bat --manifest data/metadata/base_externa.csv` verifica esses campos, contagens por doença, valores ausentes e pacientes repetidos entre divisões. Não cria classificações nem treina modelos. Com rótulos e dados corretos, uma etapa posterior adaptará os três treinamentos binários, com sensibilidade e especificidade por doença.
+O comando `oio.bat base_externa --manifest data/metadata/base_externa.csv` verifica esses campos, contagens por doença, valores ausentes e pacientes repetidos entre divisões. Não cria classificações nem treina modelos. Com rótulos e dados corretos, uma etapa posterior adaptará os três treinamentos binários, com sensibilidade e especificidade por doença.
 
 ## Prioridade concreta
 

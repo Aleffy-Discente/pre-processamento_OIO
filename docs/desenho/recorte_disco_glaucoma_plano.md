@@ -8,7 +8,7 @@
 
 **Tech Stack:** Python 3.10+, OpenCV, NumPy, pandas, PyTorch/torchvision (MobileNetV3-Small), unittest.
 
-**Spec:** `docs/superpowers/specs/2026-12-15-recorte-disco-glaucoma-design.md`
+**Spec:** `docs/desenho/recorte_disco_glaucoma_desenho.md`
 
 ## Global Constraints
 
@@ -54,7 +54,7 @@
 ### Task 2: Avaliação do detector no REFUGE
 
 **Files:**
-- Create: `src/refuge.py`, `src/disc_detector_eval.py`, `scripts/avaliar_detector_disco.py`, `scripts/avaliar_detector_disco.bat`
+- Create: `src/refuge.py`, `src/disc_detector_eval.py`, `scripts/avaliar_detector_disco.py`, `oio.bat detector_disco`
 - Test: `tests/test_refuge_detector.py`
 
 **Interfaces:**
@@ -74,7 +74,7 @@
 ### Task 3: Políticas `_DISCO` (Etapa A)
 
 **Files:**
-- Create: `src/disc_policies.py`, `scripts/recorte_disco.py`, `scripts/recorte_disco.bat`
+- Create: `src/disc_policies.py`, `scripts/recorte_disco.py`, `oio.bat recorte_disco`
 - Modify: `src/filter_isolation.py` (generalizar `train_isolation`)
 - Test: `tests/test_disc_policies.py`
 
@@ -96,7 +96,7 @@
 ### Task 4: Binário glaucoma × normal com limiar por sensibilidade (Etapa B)
 
 **Files:**
-- Create: `src/glaucoma_binary.py`, `scripts/treinar_glaucoma_binario.py`, `scripts/treinar_glaucoma_binario.bat`, `config/glaucoma_binary.json`
+- Create: `src/glaucoma_binary.py`, `scripts/treinar_glaucoma_binario.py`, `oio.bat glaucoma_binario`, `config/glaucoma_binary.json`
 - Test: `tests/test_glaucoma_binary.py`
 
 **Interfaces:**
@@ -124,4 +124,4 @@
 - [ ] **Step 1:** `test_v1_fingerprint_files_unchanged`: SHA-256 (com fim de linha normalizado para LF) dos cinco arquivos igual aos valores de `origin/main@71bed4e`, gravados no teste.
 - [ ] **Step 2:** PASS.
 - [ ] **Step 3:** Rodar na máquina do usuário (leve): `avaliar_detector_disco` no REFUGE inteiro e `recorte_disco --inspecionar`. Registrar os números na doc.
-- [ ] **Step 4:** Commit, push, PR. Treinos (Etapas A e B) ficam para o usuário na GPU: `scripts\recorte_disco.bat --treinar --exigir-gpu` e `scripts\treinar_glaucoma_binario.bat --exigir-gpu`.
+- [ ] **Step 4:** Commit, push, PR. Treinos (Etapas A e B) ficam para o usuário na GPU: `oio.bat recorte_disco --treinar --exigir-gpu` e `oio.bat glaucoma_binario --exigir-gpu`.

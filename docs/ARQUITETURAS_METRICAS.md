@@ -63,7 +63,7 @@ Se a versao instalada for incompatível com os pacotes, crie outro ambiente com 
 ### 2. Teste curto
 
 ```powershell
-.\scripts\comparar_arquiteturas.bat
+oio.bat arquiteturas
 ```
 
 Usa quatro retinografias originais do conjunto de exploracao e a configuracao atual. Saida:
@@ -73,9 +73,9 @@ Usa quatro retinografias originais do conjunto de exploracao e a configuracao at
 ### 3. Experimento completo e congelamento
 
 ```powershell
-.\scripts\comparar_arquiteturas_completo.bat
-.\scripts\congelar_arquiteturas.bat
-.\scripts\verificar_arquiteturas.bat
+oio.bat arquiteturas_completo
+oio.bat congelar
+oio.bat verificar
 ```
 
 O script de congelamento exige que o conjunto inteiro de exploracao tenha sido processado com a configuracao atual. A verificacao final em `check` somente roda quando os arquivos de configuracao permanecem identicos ao congelamento. Se os parametros mudarem, reexecute a exploracao. **Nao ajuste parametros a partir dos resultados de check.**
@@ -84,7 +84,7 @@ Se houver imagens repetidas ou pacientes compartilhados entre exploracao e check
 
 ### 4. Benchmark no Raspberry Pi 4
 
-Instale dependencias compativeis no seu Pi 4. Copie o mesmo repositorio e resultados, e execute `scripts/comparar_arquiteturas_completo.sh`. Compare o mesmo conjunto de imagens e configuracao. Registre p50, p95, RAM, temperatura e frequencia. Esses tempos nao incluem classificacao, camera nem o consumo total de tres modelos.
+Instale dependencias compativeis no seu Pi 4. Copie o mesmo repositorio e resultados, e execute `./oio.sh arquiteturas_completo`. Compare o mesmo conjunto de imagens e configuracao. Registre p50, p95, RAM, temperatura e frequencia. Esses tempos nao incluem classificacao, camera nem o consumo total de tres modelos.
 
 O modulo tem maior custo se a frequencia de acionamento dos filtros aumentar, portanto compare resultados por degradacao e custo por imagem, nao apenas medianas globais.
 

@@ -58,12 +58,12 @@ Isso **não prova** que os filtros específicos são inúteis. A tarefa atual te
 
 ## Possíveis melhorias, em ordem de prioridade
 
-1. **Mais sementes, não mais filtros.** Com desvio de cerca de 0,7 ponto, três sementes não separam diferenças de 0,5 ponto. Na GPU, cada semente leva cerca de 11 minutos para as três políticas, então 10 sementes (42 a 51) ficam em menos de 2 horas. Comando: `scripts\treinar_sementes.bat --seeds 42 43 44 45 46 47 48 49 50 51 --exigir-gpu`.
-2. **Estudo focado em normal × glaucoma no recorte 512 × 512.** É onde está a dificuldade real e onde a resolução não entrega a resposta. O script `scripts\treinar_gondar_512.bat` já existe para isso. Relatar sensibilidade de glaucoma com intervalo de confiança.
+1. **Mais sementes, não mais filtros.** Com desvio de cerca de 0,7 ponto, três sementes não separam diferenças de 0,5 ponto. Na GPU, cada semente leva cerca de 11 minutos para as três políticas, então 10 sementes (42 a 51) ficam em menos de 2 horas. Comando: `oio.bat sementes --seeds 42 43 44 45 46 47 48 49 50 51 --exigir-gpu`.
+2. **Estudo focado em normal × glaucoma no recorte 512 × 512.** É onde está a dificuldade real e onde a resolução não entrega a resposta. O script `oio.bat gondar_512` já existe para isso. Relatar sensibilidade de glaucoma com intervalo de confiança.
 3. **Estudo v2 com as correções já identificadas:** desfoque calculado sem ser afetado pela ampliação (hoje marca 100% das imagens de DMRI) e split que mantém os grupos de quase-duplicatas na mesma partição (`grupos_quase_duplicatas.csv`). Exige retreinar tudo e um teste novo.
-4. **Isolar os filtros com treino**, agora que roda rápido na GPU: `scripts\isolar_filtros.bat --treinar --seeds 42 43 44`. Responde se o CLAHE de glaucoma, sozinho, muda o recall de glaucoma.
+4. **Isolar os filtros com treino**, agora que roda rápido na GPU: `oio.bat isolar_filtros --treinar --seeds 42 43 44`. Responde se o CLAHE de glaucoma, sozinho, muda o recall de glaucoma.
 5. **Base externa com rótulos de glaucoma** (por exemplo, com diagnóstico confirmado e ID de paciente) para confirmar qualquer efeito. O teste do Gondar já foi consultado várias vezes e não serve mais como confirmação.
-6. **Medição no Raspberry Pi 4** com o modelo exportado: `python scripts\exportar_modelo_onnx.py --seed 43 --policy COMMON` e depois `scripts/benchmark_raspberry.sh` no Pi. Se as políticas empatam em desempenho, o custo no Pi decide.
+6. **Medição no Raspberry Pi 4** com o modelo exportado: `python scripts\exportar_modelo_onnx.py --seed 43 --policy COMMON` e depois `./oio.sh raspberry` no Pi. Se as políticas empatam em desempenho, o custo no Pi decide.
 7. **Fixar o dispositivo de treino.** Registrar sempre CPU ou GPU e não misturar os dois numa comparação. `--exigir-gpu` já evita a queda silenciosa para a CPU.
 
 ## Frases seguras para apresentar

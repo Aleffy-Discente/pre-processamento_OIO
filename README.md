@@ -17,11 +17,24 @@ python -m jupyter lab
 
 No VS Code, selecione o kernel correspondente ao ambiente virtual.
 
-## Uso com os arquivos atuais
+## Como rodar
 
-Este pacote é uma atualização: extraia seu conteúdo **na raiz do repositório existente**. Mantenha `data/raw/gondar/`, `data/metadata/manifest.csv`, `data/metadata/samples.csv` e o notebook 01 que você já executou. Não é necessário refazer o notebook 01. Não inclui dados médicos nem arquivos `.git`.
+Todos os comandos passam por um único ponto de entrada na raiz: `oio.bat <comando>` no Windows ou `./oio.sh <comando>` no Linux e no Raspberry Pi. `oio.bat ajuda` lista os comandos. Opções extras vão direto para o script.
 
-O notebook 02 usa os CSV existentes e divide as 200 imagens em exploração e verificação. Execute 02, 03, 04, 05, 06, 07 e 08 nessa ordem. Ajuste somente com as imagens de exploração; congele a configuração antes da verificação. Os notebooks são entregues sem saídas gravadas.
+| Comando | O que faz |
+|---|---|
+| `testes` | roda todos os testes |
+| `sementes` / `consolidar` | treina (ou reaproveita) as sementes 42, 43 e 44 do estudo de 4 pastas / só consolida |
+| `gondar`, `piloto`, `auditar_gondar`, `gondar_512` | estudo de 4 pastas do Gondar, piloto, auditoria do split, controle 512 × 512 |
+| `vazamento`, `vieses`, `base_externa` | auditorias de quase-duplicatas, vieses e bases externas |
+| `isolar_filtros` | efeito de cada filtro isolado (`--ativacao` ou `--treinar`) |
+| `detector_disco`, `recorte_disco`, `glaucoma_binario` | detector do disco no REFUGE, Etapa A e Etapa B do recorte |
+| `arquiteturas`, `arquiteturas_completo`, `congelar`, `verificar` | comparação de arquiteturas (fluxo dos notebooks) |
+| `raspberry` | benchmark no Raspberry Pi 4 |
+
+Exemplo: `oio.bat recorte_disco --treinar --exigir-gpu`. Qualquer `scripts/<nome>.py` também pode ser chamado pelo nome (`oio.bat exportar_modelo_onnx --seed 42`).
+
+Os notebooks 02 a 08 usam `data/metadata/manifest.csv` e `samples.csv`; execute-os nessa ordem, ajuste só com as imagens de exploração e congele a configuração antes da verificação.
 
 ## Trocar o dataset
 
@@ -35,21 +48,24 @@ Edite `config/experiment.json`:
 
 Se os CSV não existirem, as funções de `src/data.py` criam os metadados e a amostra automaticamente na primeira execução. Isso lê as imagens da nova base uma vez. Para modificar a amostra, use novos caminhos ou remova somente o CSV de amostras correspondente, nunca o dataset. O formato atual suporta imagens organizadas em pastas ou uma pasta sem rótulo; bases com planilhas, múltiplos rótulos ou divisões oficiais exigem um adaptador de metadados. Não use o rótulo da doença para selecionar correções.
 
-## Arquivos
+## Estrutura
 
-- `notebooks/02` a `08`: experimentos, gráficos, tabelas e benchmark.
-- `src/`: código reutilizável, importado pelos notebooks.
-- `config/experiment.json`: resoluções, limites heurísticos e parâmetros.
-- `docs/experimental_protocol.md`: decisões, critérios e limitações.
-- `results/<dataset>/figures/` e `metrics/`: resultados locais.
-- `data/processed/<dataset>/<método>/<perfil>/`: PNG opcionais, desativados por padrão.
+- `oio.bat`, `oio.sh`: ponto de entrada único (veja acima).
+- `src/`: código reutilizável. Não edite `architecture_compare.py`, `adaptive.py`, `preprocessing.py`, `quality.py` e `gondar_multiclass_train.py`: eles formam a impressão digital do estudo v1 (`tests/test_fingerprint_guard.py`).
+- `scripts/`: um `.py` por tarefa; `scripts/oio.py` é o despachante.
+- `config/`: parâmetros de cada estudo (`gondar_multiclass.json`, `recorte_disco.json`, `glaucoma_binary.json`...).
+- `notebooks/`: exploração e figuras.
+- `relatorios/`: relatórios numerados para a equipe; comece por `relatorios/README.md`.
+- `docs/`: métodos e guias (`TESTES.md`, `SOLUCOES_PLANO_MELHORIA.md`, `HISTORICO.md`, `desenho/`).
+- `results/<base>/<estudo>/`: saídas de cada estudo, com `RELATORIO.md`.
+- `data/raw/` (fora do Git), `data/metadata/` (splits e manifestos), `data/processed/` (cache, fora do Git).
 
 O `work_size` padrão é 512 px; padding preserva a proporção. A ampliação de imagens menores não recupera detalhes. Os limites de qualidade são pontos de partida, não critérios médicos. Não use as saídas para decisões clínicas.
 
 ## Verificação de funcionamento
 
 ```bash
-python -m unittest discover -s tests -v
+oio.bat testes          # ou ./oio.sh testes
 ```
 
 O benchmark inclui uma referência mínima, um pipeline compartilhado e um pipeline redundante. Não contém treinamento ou inferência. Reproduza no Raspberry Pi 4 Model B (2 GB), o equipamento-alvo, antes de concluir a viabilidade embarcada. Para o fluxo completo com inferência, use `scripts/benchmark_raspberry.py`.
