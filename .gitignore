@@ -6,3 +6,7 @@ __pycache__/
 .venv/
 .env
 *.pyc
+
+# Imagens clinicas geradas localmente
+results/refuge/detector_disco/piores_casos.jpg
+results/gondar/recorte_disco_v1/inspecao/folha_recortes.jpg
