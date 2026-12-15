@@ -56,6 +56,20 @@ def summarize(result: pd.DataFrame) -> pd.DataFrame:
     return pd.concat(parts).groupby('group').apply(agg, include_groups=False).reset_index()
 
 
+def confidence_thresholds(result: pd.DataFrame, thresholds=(2.5, 3.0, 3.5, 3.8, 4.0, 4.5),
+                          splits=('train', 'validation')) -> pd.DataFrame:
+    """Calibra a trava de confianca SO com treino e validacao: quanto cada limiar bloqueia
+    e quantos erros do detector ele pega. O teste nao entra."""
+    r = result[result.split.isin(splits)]
+    rows = []
+    for t in thresholds:
+        blocked = r.confidence < t
+        rows.append(dict(threshold=t, n=len(r), blocked_rate=float(blocked.mean()) if len(r) else float('nan'),
+                         misses=int((~r.hit).sum()), misses_blocked=int((blocked & ~r.hit).sum()),
+                         hit_rate_kept=float(r[~blocked].hit.mean()) if (~blocked).any() else float('nan')))
+    return pd.DataFrame(rows)
+
+
 def worst_cases_sheet(frame: pd.DataFrame, result: pd.DataFrame, out: Path, n: int = 12):
     """Folha com os piores casos: verde = mascara, vermelho = predito. Fica local (imagem clinica)."""
     from .data import read_rgb
@@ -90,12 +104,17 @@ def run(root: Path, refuge_root: Path, out: Path, max_images: int = 0):
     summary = summarize(result)
     result.to_csv(out / 'por_imagem.csv', index=False)
     summary.to_csv(out / 'resumo.csv', index=False)
+    thresholds = confidence_thresholds(result)
+    thresholds.to_csv(out / 'limiares_confianca.csv', index=False)
     worst_cases_sheet(frame, result, out / 'piores_casos.jpg')
     fmt = summary.to_string(index=False, float_format=lambda v: f'{v:.3f}')
     (out / 'RELATORIO.md').write_text('\n'.join([
         '# Detector de disco no REFUGE', '',
         'Acerto = centro a menos de 0,5 DD do centro da mascara (criterio do Experimento 1).',
         '`reliable` = confianca >= 2,5 e campo confiavel. `hit_rate_reliable` mostra se a trava separa bem os erros.',
-        '', fmt, '', '`piores_casos.jpg` (local, nao versionar): verde = mascara, vermelho = predito.']),
+        '', fmt, '', '## Calibracao da trava de confianca (so treino e validacao)', '',
+        thresholds.to_string(index=False, float_format=lambda v: f'{v:.3f}'), '',
+        'Escolha o menor limiar que bloqueia quase todos os erros sem bloquear imagens demais; registre em D11.',
+        '', '`piores_casos.jpg` (local, nao versionar): verde = mascara, vermelho = predito.']),
         encoding='utf8')
     return summary

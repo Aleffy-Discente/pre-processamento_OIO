@@ -59,6 +59,16 @@ class RefugeTests(unittest.TestCase):
             self.assertTrue(result.hit.all())
             self.assertIn('hit_rate', summarize(result).columns)
 
+    def test_confidence_thresholds_ignore_test(self):
+        from src.disc_detector_eval import confidence_thresholds
+        r = pd.DataFrame(dict(split=['train', 'validation', 'test'], hit=[True, False, False],
+                              confidence=[5.0, 3.0, 1.0]))
+        t = confidence_thresholds(r, thresholds=(3.5,)).iloc[0]
+        self.assertEqual(t.n, 2)
+        self.assertEqual(t.misses, 1)
+        self.assertEqual(t.misses_blocked, 1)
+        self.assertAlmostEqual(t.blocked_rate, 0.5)
+
 
 if __name__ == '__main__':
     unittest.main()
