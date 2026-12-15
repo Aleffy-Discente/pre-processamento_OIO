@@ -1,0 +1,20 @@
+{
+  "dataset": "refuge",
+  "refuge_root": "C:/Users/aleff/Downloads/COMPET/dataset/refuge",
+  "policies": ["COMMON", "COMMON_DISCO", "ALWAYS3_DISCO"],
+  "seeds": [42, 43, 44],
+  "input_size": 224,
+  "batch_size": 16,
+  "epochs": 15,
+  "patience": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "num_workers": 0,
+  "sensitivity_targets": [0.90, 0.95, 0.98, 1.0],
+  "primary_target": 0.95,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261215,
+  "output_root": "results/refuge/glaucoma_binario_v1",
+  "cache_dir": "data/processed/glaucoma_binary"
+}
