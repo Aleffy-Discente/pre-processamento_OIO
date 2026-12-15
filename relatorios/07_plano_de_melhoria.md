@@ -2,6 +2,8 @@
 
 Este documento é um **plano proposto**. Não confundir nenhuma etapa abaixo com recurso já instalado ou resultado já obtido.
 
+> **Atualização de 15/12/2026:** as ferramentas para A1, A2, B1, B2, C e E foram implementadas. Veja `docs/SOLUCOES_PLANO_MELHORIA.md` para comandos e primeiros resultados. O treino das sementes 43 e 44 e a medição no Raspberry Pi 4 ainda precisam ser executados.
+
 ## Prioridade A. Confirmar o que já foi treinado
 
 **A1. Conferir e completar as sementes 42, 43 e 44.** O ZIP e o GitHub consultados contêm apenas a semente 42. É possível que 43 e 44 existam apenas no computador. Conferir antes de repetir. Não alterar `gondar_multiclass_splits.csv`, arquitetura ou parâmetros no mesmo conjunto de comparação.

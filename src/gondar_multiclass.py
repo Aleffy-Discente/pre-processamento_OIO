@@ -43,6 +43,19 @@ def sha256_file(path):
     return h.hexdigest()
 
 
+def sha256_text_variants(path):
+    """Hashes do arquivo como esta, com fim de linha LF e com CRLF.
+
+    O Git (``* text=auto``) grava CSV/JSON com LF e o Windows os extrai com CRLF.
+    A procedencia foi gravada no Windows; sem isto, o mesmo split parece "alterado"
+    em Linux ou no Raspberry Pi. O conteudo continua precisando ser identico.
+    """
+    raw = Path(path).read_bytes()
+    lf = raw.replace(b"\r\n", b"\n")
+    crlf = lf.replace(b"\n", b"\r\n")
+    return {hashlib.sha256(x).hexdigest() for x in (raw, lf, crlf)}
+
+
 def _inside_root(root, value):
     root = Path(root).resolve()
     p = (root / str(value)).resolve()
@@ -184,9 +197,9 @@ def read_split(root, settings, check_files=False):
     if not provenance_path.exists():
         raise ValueError("Falta arquivo de procedencia; nao confie em particoes desconhecidas.")
     provenance = json.loads(provenance_path.read_text(encoding="utf8"))
-    if provenance["split_sha256"] != sha256_file(path):
+    if provenance["split_sha256"] not in sha256_text_variants(path):
         raise ValueError("O split foi alterado depois de ser criado; requer auditoria manual.")
-    if provenance["source_sha256"] != sha256_file(root / settings["dataset_manifest"]):
+    if provenance["source_sha256"] not in sha256_text_variants(root / settings["dataset_manifest"]):
         raise ValueError("O manifesto de origem mudou. Nao misture estudos anteriores.")
     if provenance["seed"] != int(settings["split_seed"]) or provenance["class_names"] != settings["class_names"]:
         raise ValueError("O split nao corresponde a configuracao atual.")
