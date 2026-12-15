@@ -1,0 +1,299 @@
+image_id_a,image_id_b,path_a,path_b,class_a,class_b,split_a,split_b,p_distance,d_distance,cross_split,cross_class,decisao,observacao,forca
+4591125c5759bdba5421f19f,96a18864e1b710252e2c0233,data/raw/gondar/glaucoma/_253_8425650.jpg,data/raw/gondar/glaucoma/1498_left.jpg,glaucoma,glaucoma,test,train,0,1,1,0,,,forte
+226c9ad93c9c8740e2048d2b,3f5735edd57aa57c45347abe,data/raw/gondar/glaucoma/1212_left.jpg,data/raw/gondar/glaucoma/_6_2143075.jpg,glaucoma,glaucoma,train,test,2,0,1,0,,,forte
+444a182f76950f701495e87d,4d89d358d17a9186f5f3cf22,data/raw/gondar/glaucoma/Glaucoma_015.png,data/raw/gondar/glaucoma/_320_4614619.jpg,glaucoma,glaucoma,test,validation,2,0,1,0,,,forte
+16db47f92f23a1c8f1529b40,5d42a9136851a645dd63c055,data/raw/gondar/glaucoma/1389_left.jpg,data/raw/gondar/glaucoma/_166_613935.jpg,glaucoma,glaucoma,test,train,2,0,1,0,,,forte
+89349478d27d63aa5b1acb49,b965c4d08c9f76bc51b7eab8,data/raw/gondar/glaucoma/Glaucoma_044.png,data/raw/gondar/glaucoma/_349_5604621.jpg,glaucoma,glaucoma,train,test,2,0,1,0,,,forte
+755a8afd0857ce3c249d75ec,bb0f5b3ba1695201da903c0f,data/raw/gondar/glaucoma/Glaucoma_027.png,data/raw/gondar/glaucoma/_332_3900734.jpg,glaucoma,glaucoma,train,test,2,0,1,0,,,forte
+7f1ca1e76c170eb84dc101f6,fe5a773b12b087209a409280,data/raw/gondar/glaucoma/Glaucoma_088.png,data/raw/gondar/glaucoma/_393_7224423.jpg,glaucoma,glaucoma,train,test,2,0,1,0,,,forte
+2ab6d80cfd221be07af08887,2fb930fd2b13987c42ef95fa,data/raw/gondar/glaucoma/_220_7711405.jpg,data/raw/gondar/glaucoma/1465_right.jpg,glaucoma,glaucoma,test,train,2,1,1,0,,,forte
+0bfb9df084a579b37bd157df,a685b55dc6e76c67176be105,data/raw/gondar/glaucoma/Glaucoma_014.png,data/raw/gondar/glaucoma/_319_532632.jpg,glaucoma,glaucoma,validation,train,2,1,1,0,,,forte
+5fd79f8ea7341676889a4578,b2a99111811d68942ddf28db,data/raw/gondar/glaucoma/1229_left.jpg,data/raw/gondar/glaucoma/_32_6299808.jpg,glaucoma,glaucoma,train,test,2,1,1,0,,,forte
+8aa2e4280e2741a82e2cdcad,ba418a254b4211b0f6c4bbad,data/raw/gondar/glaucoma/_130_4811607.jpg,data/raw/gondar/glaucoma/_130_3806382.jpg,glaucoma,glaucoma,train,test,2,1,1,0,,,forte
+b8e02cf182fd6762b6fbcba3,c9638e904f84fd18301546e1,data/raw/gondar/glaucoma/Glaucoma_037.png,data/raw/gondar/glaucoma/Glaucoma_066.png,glaucoma,glaucoma,test,validation,2,1,1,0,,,forte
+c1e0d713dd97b59944a61048,d7a4583839a63da3cf6ebd96,data/raw/gondar/glaucoma/1443_right.jpg,data/raw/gondar/glaucoma/_213_2572866.jpg,glaucoma,glaucoma,train,test,2,1,1,0,,,forte
+7272ac38a2f2c37554ff875a,d92a4fa9c7b5cfdfb5492b44,data/raw/gondar/glaucoma/Glaucoma_089.png,data/raw/gondar/glaucoma/_394_81313.jpg,glaucoma,glaucoma,train,test,2,1,1,0,,,forte
+b13fcac3b6c56397fa7e1a44,f00de9aa777cfea9549468c1,data/raw/gondar/glaucoma/_95_6242980.jpg,data/raw/gondar/glaucoma/1281_left.jpg,glaucoma,glaucoma,train,validation,2,1,1,0,,,forte
+11be8b6b31278cabe77497e3,fd293d4e0c0e221605b7fc15,data/raw/gondar/glaucoma/_116_5760701.jpg,data/raw/gondar/glaucoma/1297_right.jpg,glaucoma,glaucoma,test,train,2,1,1,0,,,forte
+27cb8479fcf9ec3b8fa838ea,7f9c5f63a8412de2cf9e2bcd,data/raw/gondar/glaucoma/_79_266127.jpg,data/raw/gondar/glaucoma/_79_7226209.jpg,glaucoma,glaucoma,validation,test,2,2,1,0,,,forte
+756af5d1315b34fabd1127e4,91982c6bfec3426d0bb71328,data/raw/gondar/glaucoma/1485_right.jpg,data/raw/gondar/glaucoma/_236_8014695.jpg,glaucoma,glaucoma,train,test,2,2,1,0,,,forte
+91982c6bfec3426d0bb71328,929a61a3bef5eff605aaf767,data/raw/gondar/glaucoma/_236_8014695.jpg,data/raw/gondar/glaucoma/_236_6447023.jpg,glaucoma,glaucoma,test,train,2,2,1,0,,,forte
+5fd39ca20c3d8dd7a6f700c9,c652927a9d4dacfc92116b86,data/raw/gondar/normal/2881_left.jpg,data/raw/gondar/normal/2794_left.jpg,normal,normal,validation,train,2,2,1,0,,,forte
+2d70838f180e360b964b4488,5424aebac1af85432970ddfe,data/raw/gondar/glaucoma/Glaucoma_025.png,data/raw/gondar/glaucoma/Glaucoma_024.png,glaucoma,glaucoma,test,train,2,3,1,0,,,forte
+147e62dc627511dcaf0e874f,87ee3bfcf57fad15e667d49d,data/raw/gondar/glaucoma/_274_7999199.jpg,data/raw/gondar/glaucoma/1975_left.jpg,glaucoma,glaucoma,train,test,2,3,1,0,,,forte
+1c8e6d2b82b978b3ce24bf83,911690f4b4bc6be2c2ed2f6a,data/raw/gondar/glaucoma/1302_left.jpg,data/raw/gondar/glaucoma/_119_16937.jpg,glaucoma,glaucoma,train,test,2,3,1,0,,,forte
+2e5af218689907c4344dc7b0,b2e6a525654aa7d6f85afe30,data/raw/gondar/glaucoma/1477_right.jpg,data/raw/gondar/glaucoma/_231_7452050.jpg,glaucoma,glaucoma,validation,train,2,3,1,0,,,forte
+dc14cf803815b3e7968402a9,f58479cd66cecc42e0c6e6f2,data/raw/gondar/glaucoma/_341_3030606.jpg,data/raw/gondar/glaucoma/Glaucoma_013.png,glaucoma,glaucoma,train,test,2,3,1,0,,,forte
+159fb8ecfa748b05dea05b89,954614467847f8db1d3281a7,data/raw/gondar/glaucoma/_182_8751077.jpg,data/raw/gondar/glaucoma/_182_6536787.jpg,glaucoma,glaucoma,validation,test,2,4,1,0,,,forte
+44a4af40cd89066388004b6e,ac7cb8dfc03335b6cc5c50a2,data/raw/gondar/amd/amd (289).png,data/raw/gondar/amd/amd (182).png,amd,amd,validation,train,2,4,1,0,,,forte
+3a73fa254ae258a0fabdbc6a,ce265393cff86d7360226023,data/raw/gondar/glaucoma/1371_left.jpg,data/raw/gondar/glaucoma/_156_1243799.jpg,glaucoma,glaucoma,validation,test,2,4,1,0,,,forte
+5f19c619ca80f24b5a906ef0,75ab9753c8568e57d1a17c31,data/raw/gondar/glaucoma/_165_3717126.jpg,data/raw/gondar/glaucoma/1388_right.jpg,glaucoma,glaucoma,train,validation,2,5,1,0,,,fraco
+75cb420373ed1a1586ba996f,99d622a518a5cbb5c703a58b,data/raw/gondar/glaucoma/_177_4666662.jpg,data/raw/gondar/glaucoma/1408_right.jpg,glaucoma,glaucoma,validation,train,2,5,1,0,,,fraco
+78e3de3d115f81542835cc27,d029dc39c68dd9104bcf1ced,data/raw/gondar/glaucoma/_267_8024092.jpg,data/raw/gondar/glaucoma/_267_2376228.jpg,glaucoma,glaucoma,train,test,2,6,1,0,,,fraco
+0161edf68e1fa3d2720b10cb,15028c2c17c614c20b97ebe1,data/raw/gondar/normal/1ffa965b-8d87-11e8-9daf-6045cb817f5b..JPG,data/raw/gondar/normal/1ffa9629-8d87-11e8-9daf-6045cb817f5b..JPG,normal,normal,validation,train,2,9,1,0,,,fraco
+0a7ef02f38c652b36608f58e,1ac30ea096473e48f709568e,data/raw/gondar/glaucoma/_371_5633932.jpg,data/raw/gondar/glaucoma/_352_8525027.jpg,glaucoma,glaucoma,train,validation,4,0,1,0,,,fraco
+46f7bf66e0cdb02c29511b7e,4c6eb125c7ed51be75c95418,data/raw/gondar/glaucoma/_120_7137220.jpg,data/raw/gondar/glaucoma/_120_7704110.jpg,glaucoma,glaucoma,test,validation,4,0,1,0,,,fraco
+1a1fc29669963cd4b634409d,568c708a29c1f2432a6956d4,data/raw/gondar/glaucoma/_359_8939038.jpg,data/raw/gondar/glaucoma/Glaucoma_054.png,glaucoma,glaucoma,train,validation,4,0,1,0,,,fraco
+0284d613e96d96332d8429de,6ef1eb3b2c4f44c24632ded9,data/raw/gondar/glaucoma/247_left.jpg,data/raw/gondar/glaucoma/_293_1537842.jpg,glaucoma,glaucoma,validation,train,4,0,1,0,,,fraco
+1577cd330707f4f1be45ac52,7e73a2dd35c120db650cc8ca,data/raw/gondar/glaucoma/_164_5685997.jpg,data/raw/gondar/glaucoma/_164_2916527.jpg,glaucoma,glaucoma,train,test,4,0,1,0,,,fraco
+42bb6a4edfcf301a8f8697d7,8da42f18cc630d6377ccd98d,data/raw/gondar/glaucoma/Glaucoma_068.png,data/raw/gondar/glaucoma/_373_2349363.jpg,glaucoma,glaucoma,train,validation,4,0,1,0,,,fraco
+4453213ef68235d634cf0a9a,90200446966ab62a1116ab92,data/raw/gondar/glaucoma/_356_2280553.jpg,data/raw/gondar/glaucoma/Glaucoma_051.png,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+9775a70773f8846dcb9158bb,9fe93aad255a5681ed19f32e,data/raw/gondar/glaucoma/Glaucoma_062.png,data/raw/gondar/glaucoma/_367_403099.jpg,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+09f2db698b98321202cd7cdc,a99ceb823f3227019c35154d,data/raw/gondar/glaucoma/_62_3878139.jpg,data/raw/gondar/glaucoma/1258_left.jpg,glaucoma,glaucoma,train,validation,4,0,1,0,,,fraco
+70ea57c266c1d53658981d8a,b8e02cf182fd6762b6fbcba3,data/raw/gondar/glaucoma/_342_3907815.jpg,data/raw/gondar/glaucoma/Glaucoma_037.png,glaucoma,glaucoma,train,test,4,0,1,0,,,fraco
+57e780428077f93f9daf04f5,c05121165c194fb63a92d292,data/raw/gondar/glaucoma/1970_left.jpg,data/raw/gondar/glaucoma/_272_1072395.jpg,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+195e690956bd297e3329692e,c9638e904f84fd18301546e1,data/raw/gondar/glaucoma/Glaucoma_034.png,data/raw/gondar/glaucoma/Glaucoma_066.png,glaucoma,glaucoma,train,validation,4,0,1,0,,,fraco
+5f44685930d3db94c5bf265d,cfe90f6aca3db7e8a0656499,data/raw/gondar/glaucoma/_393_2129148.jpg,data/raw/gondar/glaucoma/_367_7784563.jpg,glaucoma,glaucoma,validation,train,4,0,1,0,,,fraco
+b8e02cf182fd6762b6fbcba3,e46e0cc04a0901242cdb4728,data/raw/gondar/glaucoma/Glaucoma_037.png,data/raw/gondar/glaucoma/Glaucoma_039.png,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+29cfc0c4e1e00af99f51b04e,e4de2ea91b15e9c916438676,data/raw/gondar/glaucoma/Glaucoma_038.png,data/raw/gondar/glaucoma/Glaucoma_087.png,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+b8e02cf182fd6762b6fbcba3,fca5ed4ed3ecaa00dfd8ccb4,data/raw/gondar/glaucoma/Glaucoma_037.png,data/raw/gondar/glaucoma/Glaucoma_077.png,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+f1b8fc025bfe3e2768a09d4c,fca5ed4ed3ecaa00dfd8ccb4,data/raw/gondar/glaucoma/_382_9740496.jpg,data/raw/gondar/glaucoma/Glaucoma_077.png,glaucoma,glaucoma,test,train,4,0,1,0,,,fraco
+19e8afe4ecfa650b7d82176d,2d70838f180e360b964b4488,data/raw/gondar/glaucoma/_330_6216079.jpg,data/raw/gondar/glaucoma/Glaucoma_025.png,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+351d6d9412f56f9a2cc7b569,4e6db60c51d7897db93443d6,data/raw/gondar/glaucoma/Glaucoma_008.png,data/raw/gondar/glaucoma/_313_8583918.jpg,glaucoma,glaucoma,train,validation,4,1,1,0,,,fraco
+365b2b44af6f6b4031d759f4,58c0c6d63168a09fa89c5dee,data/raw/gondar/amd/amd (29).png,data/raw/gondar/amd/amd (31).png,amd,amd,test,validation,4,1,1,0,,,fraco
+4b940f7778de5ac1c42315d1,92b3863e146cafb281693dbe,data/raw/gondar/glaucoma/1306_right.jpg,data/raw/gondar/glaucoma/_123_2897373.jpg,glaucoma,glaucoma,train,validation,4,1,1,0,,,fraco
+27476c5d9096c36e28ebff0d,94795003c746621e299dcfdc,data/raw/gondar/amd/amd (43).png,data/raw/gondar/amd/amd (164).png,amd,amd,test,train,4,1,1,0,,,fraco
+7f1ca1e76c170eb84dc101f6,9775a70773f8846dcb9158bb,data/raw/gondar/glaucoma/Glaucoma_088.png,data/raw/gondar/glaucoma/Glaucoma_062.png,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+0284d613e96d96332d8429de,a1848de5f1f73f7e291fffc2,data/raw/gondar/glaucoma/247_left.jpg,data/raw/gondar/glaucoma/_293_8683971.jpg,glaucoma,glaucoma,validation,train,4,1,1,0,,,fraco
+365b2b44af6f6b4031d759f4,a1ea4d1ddec52ccba4baf978,data/raw/gondar/amd/amd (29).png,data/raw/gondar/amd/amd (114).png,amd,amd,test,train,4,1,1,0,,,fraco
+46ad3b8b9d7ec07139271a8e,ad5ad9cd899f38478cbe13ec,data/raw/gondar/glaucoma/Glaucoma_023.png,data/raw/gondar/glaucoma/Glaucoma_049.png,glaucoma,glaucoma,train,validation,4,1,1,0,,,fraco
+6c2df9deff30c8fd56a47990,b18f8f5809a6ecf0d309885c,data/raw/gondar/glaucoma/_404_5918559.jpg,data/raw/gondar/glaucoma/Glaucoma_099.png,glaucoma,glaucoma,test,train,4,1,1,0,,,fraco
+8c3ff874a6d842525caac7a2,b2c02cd9d54fe8cd62ae9919,data/raw/gondar/glaucoma/_260_4814230.jpg,data/raw/gondar/glaucoma/167_left.jpg,glaucoma,glaucoma,train,validation,4,1,1,0,,,fraco
+9f4bcedbabe7f89132460972,b79fdd30734027f375e818d4,data/raw/gondar/glaucoma/_143_7392909.jpg,data/raw/gondar/glaucoma/1345_left.jpg,glaucoma,glaucoma,validation,train,4,1,1,0,,,fraco
+a46356d7cbfef22f786e85c6,b7f57fe97ac5d46083f9e607,data/raw/gondar/glaucoma/_379_852244.jpg,data/raw/gondar/glaucoma/_397_9607497.jpg,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+195e690956bd297e3329692e,b8e02cf182fd6762b6fbcba3,data/raw/gondar/glaucoma/Glaucoma_034.png,data/raw/gondar/glaucoma/Glaucoma_037.png,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+97be3c743cb45c8db02e6569,b8e02cf182fd6762b6fbcba3,data/raw/gondar/glaucoma/Glaucoma_035.png,data/raw/gondar/glaucoma/Glaucoma_037.png,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+29cfc0c4e1e00af99f51b04e,ba7a875a24179524e269894d,data/raw/gondar/glaucoma/Glaucoma_038.png,data/raw/gondar/glaucoma/Glaucoma_036.png,glaucoma,glaucoma,test,train,4,1,1,0,,,fraco
+4e6b54b7a90de9e286c35a05,c3aed9e0bee1389c9980a85f,data/raw/gondar/dr/10674_right.jpeg,data/raw/gondar/dr/10003_right.jpeg,dr,dr,validation,train,4,1,1,0,,,fraco
+6fcc69408b22a53e6c6c13ea,c9638e904f84fd18301546e1,data/raw/gondar/glaucoma/Glaucoma_093.png,data/raw/gondar/glaucoma/Glaucoma_066.png,glaucoma,glaucoma,train,validation,4,1,1,0,,,fraco
+b6c50673fc5fcdcba545bfa1,cb5006075ac049aa9effafd5,data/raw/gondar/glaucoma/1369_left.jpg,data/raw/gondar/glaucoma/_155_4972319.jpg,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+339955720836ba116bca4450,d3eda5d104d5734461e415cc,data/raw/gondar/glaucoma/_199_7083786.jpg,data/raw/gondar/glaucoma/_199_1326301.jpg,glaucoma,glaucoma,validation,train,4,1,1,0,,,fraco
+c9638e904f84fd18301546e1,e46e0cc04a0901242cdb4728,data/raw/gondar/glaucoma/Glaucoma_066.png,data/raw/gondar/glaucoma/Glaucoma_039.png,glaucoma,glaucoma,validation,train,4,1,1,0,,,fraco
+a1d845c1e2909307daa8072b,e7a344f85487c579e91726d0,data/raw/gondar/glaucoma/1225_right.jpg,data/raw/gondar/glaucoma/_26_8418608.jpg,glaucoma,glaucoma,test,train,4,1,1,0,,,fraco
+d59b61a4c4132c6b742dbce5,eebcc0d5ff4c2416a819648c,data/raw/gondar/glaucoma/_322_2070844.jpg,data/raw/gondar/glaucoma/_322_4870398.jpg,glaucoma,glaucoma,test,train,4,1,1,0,,,fraco
+3b1ac32b46153da0e9becef4,f08ed1f6c35351451b7f28dc,data/raw/gondar/glaucoma/Glaucoma_091.png,data/raw/gondar/glaucoma/Glaucoma_055.png,glaucoma,glaucoma,train,test,4,1,1,0,,,fraco
+d4260f523897b0f552a5e3d7,f15512c4bba803a26c1014b1,data/raw/gondar/glaucoma/_203_5093586.jpg,data/raw/gondar/glaucoma/_203_5167688.jpg,glaucoma,glaucoma,validation,train,4,1,1,0,,,fraco
+d678f5d09fefe1ade88ab295,fc3ce9f84216c01bd4180357,data/raw/gondar/glaucoma/Glaucoma_083.png,data/raw/gondar/glaucoma/_388_9965271.jpg,glaucoma,glaucoma,validation,test,4,1,1,0,,,fraco
+16be83fdc49fcabb7a25a991,63177446863a6e313ac68691,data/raw/gondar/normal/3424_right.jpg,data/raw/gondar/glaucoma/_90_7427306.jpg,normal,glaucoma,test,train,4,2,1,1,,,fraco
+2d237c5f4c930e3ab30d0c43,646de860a256c849b5c71eb1,data/raw/gondar/amd/amd (98).png,data/raw/gondar/glaucoma/_310_6988275.jpg,amd,glaucoma,train,validation,4,2,1,1,,,fraco
+4f30f80f8883493b50323df8,8b5516478d215b4c20b6b473,data/raw/gondar/glaucoma/Glaucoma_040.png,data/raw/gondar/glaucoma/Glaucoma_001.png,glaucoma,glaucoma,test,train,4,2,1,0,,,fraco
+9179feb866c2d55afe617944,94795003c746621e299dcfdc,data/raw/gondar/amd/amd (97).png,data/raw/gondar/amd/amd (164).png,amd,amd,validation,train,4,2,1,0,,,fraco
+000ef3c0be737a661a8508cc,9a195ad9c3bfdc96aaace7f5,data/raw/gondar/normal/2707_right.jpg,data/raw/gondar/normal/3357_right.jpg,normal,normal,validation,train,4,2,1,0,,,fraco
+96157e68495faa2569f55d12,9b0dec4f6790013404a883e8,data/raw/gondar/normal/3123_left.jpg,data/raw/gondar/normal/2538_left.jpg,normal,normal,test,validation,4,2,1,0,,,fraco
+46bc98f2f3adcc38ba709e40,9e1cae35207ac302166b1743,data/raw/gondar/glaucoma/_20_5240419.jpg,data/raw/gondar/glaucoma/1220_right.jpg,glaucoma,glaucoma,train,test,4,2,1,0,,,fraco
+58c0c6d63168a09fa89c5dee,a1ea4d1ddec52ccba4baf978,data/raw/gondar/amd/amd (31).png,data/raw/gondar/amd/amd (114).png,amd,amd,validation,train,4,2,1,0,,,fraco
+341e015913fc4d775dac60c2,a74f153b60cfac2627d1f62f,data/raw/gondar/glaucoma/_279_2768381.jpg,data/raw/gondar/normal/3169_right.jpg,glaucoma,normal,test,train,4,2,1,1,,,fraco
+4ff25126bd8b6cfa780ae631,b8e02cf182fd6762b6fbcba3,data/raw/gondar/glaucoma/Glaucoma_047.png,data/raw/gondar/glaucoma/Glaucoma_037.png,glaucoma,glaucoma,train,test,4,2,1,0,,,fraco
+ad5ad9cd899f38478cbe13ec,ba7a875a24179524e269894d,data/raw/gondar/glaucoma/Glaucoma_049.png,data/raw/gondar/glaucoma/Glaucoma_036.png,glaucoma,glaucoma,validation,train,4,2,1,0,,,fraco
+452f81955d6dfd18ce0fb0e4,cb31e0d5de3bc03366024aef,data/raw/gondar/glaucoma/_252_4705064.jpg,data/raw/gondar/glaucoma/1497_right.jpg,glaucoma,glaucoma,validation,train,4,2,1,0,,,fraco
+1778c87eb126899f0661a353,d0f7e486d8d5bed00fbb16b5,data/raw/gondar/glaucoma/_140_1036922.jpg,data/raw/gondar/glaucoma/1334_right.jpg,glaucoma,glaucoma,validation,train,4,2,1,0,,,fraco
+c7fc9742689b26d7af7ae22e,d31037985e7403376fd2697b,data/raw/gondar/amd/amd (239).png,data/raw/gondar/amd/amd (266).png,amd,amd,validation,test,4,2,1,0,,,fraco
+32c7e8a85d2523a499c18169,d5bf3249d59ea5e8bb79c370,data/raw/gondar/glaucoma/_114_4182799.jpg,data/raw/gondar/glaucoma/1294_right.jpg,glaucoma,glaucoma,train,test,4,2,1,0,,,fraco
+4ff25126bd8b6cfa780ae631,d678f5d09fefe1ade88ab295,data/raw/gondar/glaucoma/Glaucoma_047.png,data/raw/gondar/glaucoma/Glaucoma_083.png,glaucoma,glaucoma,train,validation,4,2,1,0,,,fraco
+b8e02cf182fd6762b6fbcba3,d678f5d09fefe1ade88ab295,data/raw/gondar/glaucoma/Glaucoma_037.png,data/raw/gondar/glaucoma/Glaucoma_083.png,glaucoma,glaucoma,test,validation,4,2,1,0,,,fraco
+5033adeab5ca9bf71cb60269,d900033b504b768822c8ea56,data/raw/gondar/glaucoma/583_right.jpg,data/raw/gondar/glaucoma/_299_8359089.jpg,glaucoma,glaucoma,validation,train,4,2,1,0,,,fraco
+70a1e60b4f925fe0220dd071,d9cc46af78ab35ab5ea8caa1,data/raw/gondar/glaucoma/_189_3602727.jpg,data/raw/gondar/glaucoma/_189_1240865.jpg,glaucoma,glaucoma,validation,train,4,2,1,0,,,fraco
+659d8bcdd3e7be7a8f164ed8,ea664e023c371b2120f8cdd1,data/raw/gondar/glaucoma/_60_3287251.jpg,data/raw/gondar/glaucoma/_60_6481590.jpg,glaucoma,glaucoma,train,test,4,2,1,0,,,fraco
+8b5516478d215b4c20b6b473,f08ed1f6c35351451b7f28dc,data/raw/gondar/glaucoma/Glaucoma_001.png,data/raw/gondar/glaucoma/Glaucoma_055.png,glaucoma,glaucoma,train,test,4,2,1,0,,,fraco
+002763e3396fb8b91234df9f,2a627dc6f1ddbff398cb4961,data/raw/gondar/amd/amd (444).png,data/raw/gondar/amd/amd (345).png,amd,amd,train,validation,4,3,1,0,,,fraco
+457b85f62e61a8d0c5720c59,475c6a5876a830b4e2175f9e,data/raw/gondar/glaucoma/Glaucoma_006.png,data/raw/gondar/glaucoma/_311_7054330.jpg,glaucoma,glaucoma,validation,train,4,3,1,0,,,fraco
+0bf4920824ce9ab467e62b51,4e6b54b7a90de9e286c35a05,data/raw/gondar/dr/1012_right.jpeg,data/raw/gondar/dr/10674_right.jpeg,dr,dr,train,validation,4,3,1,0,,,fraco
+365b2b44af6f6b4031d759f4,505fba13c3d733aeb4b49780,data/raw/gondar/amd/amd (29).png,data/raw/gondar/amd/amd (218).png,amd,amd,test,train,4,3,1,0,,,fraco
+36bbaa1e461d5a67ca8f27e9,646de860a256c849b5c71eb1,data/raw/gondar/glaucoma/_308_7087674.jpg,data/raw/gondar/glaucoma/_310_6988275.jpg,glaucoma,glaucoma,test,validation,4,3,1,0,,,fraco
+19d15e9a706b371ccd67a159,8fc1b94ab6a37f97f151a1f0,data/raw/gondar/glaucoma/_375_3812551.jpg,data/raw/gondar/glaucoma/Glaucoma_070.png,glaucoma,glaucoma,train,test,4,3,1,0,,,fraco
+27852bf69af70881eec32130,9b62211ae767bd5ce1993843,data/raw/gondar/glaucoma/Glaucoma_043.png,data/raw/gondar/glaucoma/_348_2941106.jpg,glaucoma,glaucoma,test,train,4,3,1,0,,,fraco
+152e16bc7b0815f644a61c97,a5f14e0d08afa8265323a61e,data/raw/gondar/glaucoma/_198_8291898.jpg,data/raw/gondar/glaucoma/_198_4839828.jpg,glaucoma,glaucoma,validation,train,4,3,1,0,,,fraco
+0027abff9a9a7ff02fd0ee9b,b8e28c51a4e19dc2232dc7d1,data/raw/gondar/normal/2335_right.jpg,data/raw/gondar/normal/2437_left.jpg,normal,normal,train,validation,4,3,1,0,,,fraco
+97be3c743cb45c8db02e6569,b965c4d08c9f76bc51b7eab8,data/raw/gondar/glaucoma/Glaucoma_035.png,data/raw/gondar/glaucoma/_349_5604621.jpg,glaucoma,glaucoma,train,test,4,3,1,0,,,fraco
+b965c4d08c9f76bc51b7eab8,c9638e904f84fd18301546e1,data/raw/gondar/glaucoma/_349_5604621.jpg,data/raw/gondar/glaucoma/Glaucoma_066.png,glaucoma,glaucoma,test,validation,4,3,1,0,,,fraco
+97be3c743cb45c8db02e6569,d678f5d09fefe1ade88ab295,data/raw/gondar/glaucoma/Glaucoma_035.png,data/raw/gondar/glaucoma/Glaucoma_083.png,glaucoma,glaucoma,train,validation,4,3,1,0,,,fraco
+95e8756235b923bfbd65ca97,daa0269e78d7401df86706ad,data/raw/gondar/glaucoma/_97_3920460.jpg,data/raw/gondar/glaucoma/_97_139770.jpg,glaucoma,glaucoma,test,train,4,3,1,0,,,fraco
+c7e3b0dcc5fa98b44f504aa1,f15512c4bba803a26c1014b1,data/raw/gondar/glaucoma/1434_left.jpg,data/raw/gondar/glaucoma/_203_5167688.jpg,glaucoma,glaucoma,test,train,4,3,1,0,,,fraco
+677532dded4bf02baafd41e6,f567440a8a4b8cb52e4f78e7,data/raw/gondar/glaucoma/_317_2537690.jpg,data/raw/gondar/glaucoma/Glaucoma_012.png,glaucoma,glaucoma,validation,test,4,3,1,0,,,fraco
+ba7a875a24179524e269894d,f58479cd66cecc42e0c6e6f2,data/raw/gondar/glaucoma/Glaucoma_036.png,data/raw/gondar/glaucoma/Glaucoma_013.png,glaucoma,glaucoma,train,test,4,3,1,0,,,fraco
+2d4c7e34badfb4898b38905a,35c486a2d7ba3f31fd99c10e,data/raw/gondar/glaucoma/_306_2695664.jpg,data/raw/gondar/glaucoma/_360_4768102.jpg,glaucoma,glaucoma,train,validation,4,4,1,0,,,fraco
+2d70838f180e360b964b4488,40c4eac3214f7e21ed00f4fa,data/raw/gondar/glaucoma/Glaucoma_025.png,data/raw/gondar/glaucoma/Glaucoma_022.png,glaucoma,glaucoma,test,train,4,4,1,0,,,fraco
+11be8b6b31278cabe77497e3,6571d66e94bc00667434e0e3,data/raw/gondar/glaucoma/_116_5760701.jpg,data/raw/gondar/glaucoma/_116_1943666.jpg,glaucoma,glaucoma,test,train,4,4,1,0,,,fraco
+1dd540e8eeeca97f10e5a780,7efbc293112591599c2ecfa3,data/raw/gondar/dr/10266_right.jpeg,data/raw/gondar/dr/10160_right.jpeg,dr,dr,train,test,4,4,1,0,,,fraco
+89349478d27d63aa5b1acb49,b8e02cf182fd6762b6fbcba3,data/raw/gondar/glaucoma/Glaucoma_044.png,data/raw/gondar/glaucoma/Glaucoma_037.png,glaucoma,glaucoma,train,test,4,4,1,0,,,fraco
+44e11a7838f7fc3fde2cb408,c0dd608b723b4f0470f32fcd,data/raw/gondar/dr/1167_right.jpeg,data/raw/gondar/dr/108_right.jpeg,dr,dr,validation,train,4,4,1,0,,,fraco
+172850c4a00730b3bb01f556,caf62fea5fe456a5ba87b694,data/raw/gondar/dr/10053_left.jpeg,data/raw/gondar/dr/10481_left.jpeg,dr,dr,train,validation,4,4,1,0,,,fraco
+9eb5678fcc57ad42f6f1faf2,d32d61c11f873d77866b0649,data/raw/gondar/amd/amd (249).png,data/raw/gondar/glaucoma/_217_6214632.jpg,amd,glaucoma,train,test,4,4,1,1,,,fraco
+c7e3b0dcc5fa98b44f504aa1,d4260f523897b0f552a5e3d7,data/raw/gondar/glaucoma/1434_left.jpg,data/raw/gondar/glaucoma/_203_5093586.jpg,glaucoma,glaucoma,test,validation,4,4,1,0,,,fraco
+b965c4d08c9f76bc51b7eab8,e46e0cc04a0901242cdb4728,data/raw/gondar/glaucoma/_349_5604621.jpg,data/raw/gondar/glaucoma/Glaucoma_039.png,glaucoma,glaucoma,test,train,4,4,1,0,,,fraco
+2d237c5f4c930e3ab30d0c43,36bbaa1e461d5a67ca8f27e9,data/raw/gondar/amd/amd (98).png,data/raw/gondar/glaucoma/_308_7087674.jpg,amd,glaucoma,train,test,4,5,1,1,,,fraco
+2a74d4d62d12b8362fe5fa16,54a8ae0e6c2bd6d9c21ebffc,data/raw/gondar/amd/amd (220).png,data/raw/gondar/amd/amd (60).png,amd,amd,train,validation,4,5,1,0,,,fraco
+74253fa69a7e76cca54e5a10,85f47e9d045a84dfa4e49522,data/raw/gondar/normal/2979_left.jpg,data/raw/gondar/normal/2554_left.jpg,normal,normal,train,validation,4,5,1,0,,,fraco
+8dfcaef9db832502f5d73c81,b8e28c51a4e19dc2232dc7d1,data/raw/gondar/dr/11545_left.jpeg,data/raw/gondar/normal/2437_left.jpg,dr,normal,train,validation,4,5,1,1,,,fraco
+79d24de7ba024bbdcd1df0d9,e039ce542566cdd55b424fae,data/raw/gondar/dr/10232_right.jpeg,data/raw/gondar/dr/11496_right.jpeg,dr,dr,validation,train,4,6,1,0,,,fraco
+77e2d2817fcce2d7581d10cd,ed607634eb8a8dda5f09c0d0,data/raw/gondar/glaucoma/_265_1562215.jpg,data/raw/gondar/glaucoma/1959_left.jpg,glaucoma,glaucoma,test,validation,4,6,1,0,,,fraco
+8681f7b73913ade75ee466f4,96157e68495faa2569f55d12,data/raw/gondar/normal/2599_left.jpg,data/raw/gondar/normal/3123_left.jpg,normal,normal,train,test,4,8,1,0,,,fraco
+587c1e1dc1737981ece0d6f0,afd8f184e968d14cbedc1e25,data/raw/gondar/dr/11049_left.jpeg,data/raw/gondar/dr/11261_left.jpeg,dr,dr,validation,train,4,9,1,0,,,fraco
+397ef56a7f4f4f9250467571,b29e8fabf3c1b361f4112cef,data/raw/gondar/normal/1253_right.jpg,data/raw/gondar/dr/1ffa92ea-8d87-11e8-9daf-6045cb817f5b..JPG,normal,dr,test,train,4,9,1,1,,,fraco
+b8115dc6c5f5438c9a8f3c8c,baf788e9189bf338941e5cd1,data/raw/gondar/normal/2540_right.jpg,data/raw/gondar/normal/2944_right.jpg,normal,normal,validation,train,4,10,1,0,,,fraco
+6944304b5e7ac30bbe168fa5,9adc0dc558f1688de7a47d35,data/raw/gondar/dr/10772_left.jpeg,data/raw/gondar/normal/2518_left.jpg,dr,normal,test,train,4,11,1,1,,,fraco
+8553aa8591dccdcd1310d7b5,d921d0943e3c3be51008379b,data/raw/gondar/dr/10263_right.jpeg,data/raw/gondar/normal/3029_right.jpg,dr,normal,train,validation,4,11,1,1,,,fraco
+763ffffa7a2137133a9c6d74,b8115dc6c5f5438c9a8f3c8c,data/raw/gondar/glaucoma/1282_right.jpg,data/raw/gondar/normal/2540_right.jpg,glaucoma,normal,train,validation,4,12,1,1,,,fraco
+84a12d466460ecbe40d1dfab,b8115dc6c5f5438c9a8f3c8c,data/raw/gondar/normal/2952_right.jpg,data/raw/gondar/normal/2540_right.jpg,normal,normal,test,validation,4,12,1,0,,,fraco
+1623a98bbf6d60ef0149aa98,22ec22f1ea321dba71c6f7ce,data/raw/gondar/glaucoma/_41_7018471.jpg,data/raw/gondar/glaucoma/_41_2520996.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+1623a98bbf6d60ef0149aa98,63bafdd7b87368397f1d0249,data/raw/gondar/glaucoma/_41_7018471.jpg,data/raw/gondar/glaucoma/1234_right.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+22ec22f1ea321dba71c6f7ce,63bafdd7b87368397f1d0249,data/raw/gondar/glaucoma/_41_2520996.jpg,data/raw/gondar/glaucoma/1234_right.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+34427a20c53e4e4bd88a728e,69c434ea301e6d5409270b48,data/raw/gondar/glaucoma/_251_5505179.jpg,data/raw/gondar/glaucoma/1497_left.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+2ab109e57a8cfd3381771e4b,6af6d04f16dca9e5d32d389b,data/raw/gondar/glaucoma/1265_left.jpg,data/raw/gondar/glaucoma/_71_9012457.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+4aed74c48f2b792c3a29a41f,a3e6b5a937427cde8ae3c116,data/raw/gondar/glaucoma/_380_4081438.jpg,data/raw/gondar/glaucoma/_380_3524868.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+54d468e326a72a7c0f4b7013,ea388def1806f3a288aa944a,data/raw/gondar/glaucoma/_205_310538.jpg,data/raw/gondar/glaucoma/1436_left.jpg,glaucoma,glaucoma,test,test,0,0,0,0,,,forte
+82caa81a3c27a65e7b79a295,ec58912232c265a845abbe86,data/raw/gondar/glaucoma/2063_right.jpg,data/raw/gondar/glaucoma/_290_5672201.jpg,glaucoma,glaucoma,train,train,0,0,0,0,,,forte
+12031f69ee50637c72f449fe,a91ff25f6df6241cfcb0351d,data/raw/gondar/glaucoma/1294_left.jpg,data/raw/gondar/glaucoma/_113_3440509.jpg,glaucoma,glaucoma,train,train,0,1,0,0,,,forte
+15c2dbba2da7b01da85c0bd0,369f78745d68c8e4b7b95976,data/raw/gondar/glaucoma/_192_1534346.jpg,data/raw/gondar/glaucoma/_192_8262976.jpg,glaucoma,glaucoma,train,train,2,0,0,0,,,forte
+4d38034c7f59e13036fa2942,7bc6be3bfe945ee8830cdf6e,data/raw/gondar/glaucoma/1291_right.jpg,data/raw/gondar/glaucoma/_112_6810179.jpg,glaucoma,glaucoma,train,train,2,0,0,0,,,forte
+6a77e1836b32e178ce6843e0,83932bcd821d5d41033801e0,data/raw/gondar/glaucoma/_39_2936171.jpg,data/raw/gondar/glaucoma/1232_right.jpg,glaucoma,glaucoma,train,train,2,0,0,0,,,forte
+1c0460060fb090834641fe45,9dc9f6683608b76c1e18879f,data/raw/gondar/glaucoma/_215_6808791.jpg,data/raw/gondar/glaucoma/1450_left.jpg,glaucoma,glaucoma,test,test,2,0,0,0,,,forte
+7cec7f6ddd06791e305d5772,ca7683e03358dcd5cf4a3a9b,data/raw/gondar/glaucoma/1277_left.jpg,data/raw/gondar/glaucoma/_90_4845886.jpg,glaucoma,glaucoma,validation,validation,2,0,0,0,,,forte
+974ca4f62a35d3db0718e750,d3d1733e03224a44fdbc5723,data/raw/gondar/glaucoma/1494_left.jpg,data/raw/gondar/glaucoma/_247_651494.jpg,glaucoma,glaucoma,validation,validation,2,0,0,0,,,forte
+ba7a875a24179524e269894d,dc14cf803815b3e7968402a9,data/raw/gondar/glaucoma/Glaucoma_036.png,data/raw/gondar/glaucoma/_341_3030606.jpg,glaucoma,glaucoma,train,train,2,0,0,0,,,forte
+98c61e00dccc6215a89d138e,dea7e94ad1eda20001d99994,data/raw/gondar/glaucoma/_297_2792482.jpg,data/raw/gondar/glaucoma/43_right.jpg,glaucoma,glaucoma,train,train,2,0,0,0,,,forte
+15c2dbba2da7b01da85c0bd0,e8009be8df684bbb7dd6dd74,data/raw/gondar/glaucoma/_192_1534346.jpg,data/raw/gondar/glaucoma/1423_left.jpg,glaucoma,glaucoma,train,train,2,0,0,0,,,forte
+3644c3541d91feccd9126c09,5259601dc21ec15821709eb7,data/raw/gondar/glaucoma/_211_3409683.jpg,data/raw/gondar/glaucoma/1442_left.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+271412282a0cddedb0caa423,5d538dd12942dda81182bb8c,data/raw/gondar/glaucoma/_257_3895456.jpg,data/raw/gondar/glaucoma/_257_1527283.jpg,glaucoma,glaucoma,validation,validation,2,1,0,0,,,forte
+2466b119df1fcdb44d3e12e2,5e9eb1613df2a01dafe1b9a9,data/raw/gondar/glaucoma/1307_right.jpg,data/raw/gondar/glaucoma/_125_8676573.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+2a27dac1863b772c378f7702,678e211f721863f35ff55b7f,data/raw/gondar/glaucoma/1218_right.jpg,data/raw/gondar/glaucoma/_18_2435759.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+5d599f92958b0fa8109a33be,90ca325d15c63f6e5ae631a4,data/raw/gondar/glaucoma/1351_right.jpg,data/raw/gondar/glaucoma/_146_6435949.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+6b1a0d7759e6434f1a75fb5c,941f383b7286c78c1c5bd6b0,data/raw/gondar/glaucoma/Glaucoma_080.png,data/raw/gondar/glaucoma/Glaucoma_074.png,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+aad420f6fe30d44e9b492a08,b26c222209d7ade2ff869623,data/raw/gondar/glaucoma/1239_right.jpg,data/raw/gondar/glaucoma/_46_8083273.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+bb2e120c210f16e9ac78409c,c520631058be78b4f4413457,data/raw/gondar/glaucoma/_158_2390292.jpg,data/raw/gondar/glaucoma/1374_left.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+1df2e53fd4f42714059db712,cd92858664d3e962b27dcc1b,data/raw/gondar/glaucoma/Glaucoma_046.png,data/raw/gondar/glaucoma/_351_6945231.jpg,glaucoma,glaucoma,train,train,2,1,0,0,,,forte
+505fba13c3d733aeb4b49780,52d73f8346792c17b0c64c2e,data/raw/gondar/amd/amd (218).png,data/raw/gondar/amd/amd (255).png,amd,amd,train,train,2,2,0,0,,,forte
+756af5d1315b34fabd1127e4,929a61a3bef5eff605aaf767,data/raw/gondar/glaucoma/1485_right.jpg,data/raw/gondar/glaucoma/_236_6447023.jpg,glaucoma,glaucoma,train,train,2,2,0,0,,,forte
+98f21b8f42ea2c418d3ed424,abaf546b4ec57cabb7c13ced,data/raw/gondar/glaucoma/_160_3285565.jpg,data/raw/gondar/glaucoma/1377_right.jpg,glaucoma,glaucoma,train,train,2,2,0,0,,,forte
+96f6e5a1a160c36f367115a5,c520631058be78b4f4413457,data/raw/gondar/glaucoma/_158_8802624.jpg,data/raw/gondar/glaucoma/1374_left.jpg,glaucoma,glaucoma,train,train,2,2,0,0,,,forte
+396bf6741b3b000e1afb8db6,c8b36a458ecf00613c81296d,data/raw/gondar/amd/amd (52).png,data/raw/gondar/glaucoma/_218_8917311.jpg,amd,glaucoma,train,train,2,2,0,1,,,forte
+8e54f3d1fa055276a051dba7,fd970a3c035449fe75295a1b,data/raw/gondar/glaucoma/1365_right.jpg,data/raw/gondar/glaucoma/_154_6297009.jpg,glaucoma,glaucoma,train,train,2,2,0,0,,,forte
+15f32832ae8afd7de9525da2,590ba1de1b40b95b7cf3ba1f,data/raw/gondar/glaucoma/2048_right.jpg,data/raw/gondar/glaucoma/_288_5661981.jpg,glaucoma,glaucoma,train,train,2,3,0,0,,,forte
+10ccfd44cf25d791abd0d04a,bebce0e237753090f560a2c4,data/raw/gondar/glaucoma/Glaucoma_026.png,data/raw/gondar/glaucoma/_331_8594715.jpg,glaucoma,glaucoma,train,train,2,3,0,0,,,forte
+2e092a9e48aca74ded152433,d31968cacf0a4fd81b9531a4,data/raw/gondar/amd/amd (64).png,data/raw/gondar/amd/amd (129).png,amd,amd,train,train,2,3,0,0,,,forte
+9f5c617b10abc43e3e76f54a,e5d9425a92a95c5cc9e46e4e,data/raw/gondar/amd/amd (486).png,data/raw/gondar/amd/amd (450).png,amd,amd,train,train,2,3,0,0,,,forte
+5b2a4ce7fb3f04c1f629ca5c,7504e1e50828994b6a9507cc,data/raw/gondar/glaucoma/_2_5194189.jpg,data/raw/gondar/glaucoma/_2_8820241.jpg,glaucoma,glaucoma,train,train,2,4,0,0,,,forte
+1cd446875b5fc96b69c17f19,ba3dd87ecdd30216ccd07e74,data/raw/gondar/glaucoma/_305_769962.jpg,data/raw/gondar/glaucoma/95_left.jpg,glaucoma,glaucoma,train,train,2,4,0,0,,,forte
+2b6e307fc5d38748d04efe5e,bb7ba9fccf5b63f577406225,data/raw/gondar/glaucoma/_270_6223143.jpg,data/raw/gondar/glaucoma/1967_left.jpg,glaucoma,glaucoma,train,train,2,4,0,0,,,forte
+2ac3533137999273103d92e1,d498be35e1b1a5ceb32b2a77,data/raw/gondar/glaucoma/_296_3140840.jpg,data/raw/gondar/glaucoma/365_right.jpg,glaucoma,glaucoma,train,train,2,4,0,0,,,forte
+3b575227a76744b3fafc1b1e,e9c589ba5cd4d6e618b5611b,data/raw/gondar/amd/amd (323).png,data/raw/gondar/amd/amd (344).png,amd,amd,train,train,2,4,0,0,,,forte
+c2c4b2f4dcd94cc3739cd51b,ed5c112cf8ff01e242e84e64,data/raw/gondar/amd/amd (354).png,data/raw/gondar/amd/amd (347).png,amd,amd,train,train,2,4,0,0,,,forte
+13e03bb5967524ce9d64e8a7,5342e7d752af5fdc61f7954b,data/raw/gondar/glaucoma/_326_7155812.jpg,data/raw/gondar/glaucoma/Glaucoma_021.png,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+347a44c24a9f365be1b02bc8,63da6db76ff5651602b44875,data/raw/gondar/glaucoma/_400_1780834.jpg,data/raw/gondar/glaucoma/Glaucoma_095.png,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+7769f654fb3bc65c1e5489a3,78872918492ed6fd44ecb8d4,data/raw/gondar/amd/amd (240).png,data/raw/gondar/amd/amd (302).png,amd,amd,train,train,4,0,0,0,,,fraco
+63f179e603626a804489af4f,84ee769f76d822abb192319c,data/raw/gondar/amd/amd (234).png,data/raw/gondar/amd/amd (30).png,amd,amd,train,train,4,0,0,0,,,fraco
+57c7d9f242d209a81c9febc8,a49de08ceb0ac763a72dd82c,data/raw/gondar/glaucoma/1301_right.jpg,data/raw/gondar/glaucoma/_118_6838709.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+846f5bea83dff599f6224209,a7afb3ac2f64cfe92bc4c12b,data/raw/gondar/glaucoma/_48_5270520.jpg,data/raw/gondar/glaucoma/_48_3684538.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+3f5c5e18daf53c16b9733900,ae296f5cccf7428d623de5cc,data/raw/gondar/glaucoma/1230_left.jpg,data/raw/gondar/glaucoma/_34_836194.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+a5102a571241c422d6f0d6f0,c8ec30dad994193732e559dd,data/raw/gondar/glaucoma/_378_1725232.jpg,data/raw/gondar/glaucoma/Glaucoma_073.png,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+850b146f1a567477c1d326be,c959f043652d14420478c902,data/raw/gondar/glaucoma/1478_left.jpg,data/raw/gondar/glaucoma/_232_9030219.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+7e77cf993e590fbb67e79bb7,cd6d7f6a4520044a92c2bf05,data/raw/gondar/glaucoma/_121_1901719.jpg,data/raw/gondar/glaucoma/1303_left.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+1623a98bbf6d60ef0149aa98,d042b99837d4eaa7e23a270b,data/raw/gondar/glaucoma/_41_7018471.jpg,data/raw/gondar/normal/2839_right.jpg,glaucoma,normal,train,train,4,0,0,1,,,fraco
+22ec22f1ea321dba71c6f7ce,d042b99837d4eaa7e23a270b,data/raw/gondar/glaucoma/_41_2520996.jpg,data/raw/gondar/normal/2839_right.jpg,glaucoma,normal,train,train,4,0,0,1,,,fraco
+63bafdd7b87368397f1d0249,d042b99837d4eaa7e23a270b,data/raw/gondar/glaucoma/1234_right.jpg,data/raw/gondar/normal/2839_right.jpg,glaucoma,normal,train,train,4,0,0,1,,,fraco
+369f78745d68c8e4b7b95976,e8009be8df684bbb7dd6dd74,data/raw/gondar/glaucoma/_192_8262976.jpg,data/raw/gondar/glaucoma/1423_left.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+042224dd0b233e44feeffe2f,e9fa8ea33bf31299924a6966,data/raw/gondar/glaucoma/1977_right.jpg,data/raw/gondar/glaucoma/_276_1824789.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+078765d1dea34c83d5edaa3f,eeead965f089c267f63ddf27,data/raw/gondar/glaucoma/1985_left.jpg,data/raw/gondar/glaucoma/_277_4980424.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+b3f1a1ecd470ccb249a23ea2,eeead965f089c267f63ddf27,data/raw/gondar/normal/2807_left.jpg,data/raw/gondar/glaucoma/_277_4980424.jpg,normal,glaucoma,train,train,4,0,0,1,,,fraco
+655432a98d2e2292283f87ff,f2e0f2ceb7bae858bbb65430,data/raw/gondar/glaucoma/1345_right.jpg,data/raw/gondar/glaucoma/_144_611038.jpg,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+f8db624e206e352ce4237337,f9ad7a356400e755d2ecef09,data/raw/gondar/dr/10674_left.jpeg,data/raw/gondar/dr/11370_left.jpeg,dr,dr,train,train,4,0,0,0,,,fraco
+6fcc69408b22a53e6c6c13ea,fca5ed4ed3ecaa00dfd8ccb4,data/raw/gondar/glaucoma/Glaucoma_093.png,data/raw/gondar/glaucoma/Glaucoma_077.png,glaucoma,glaucoma,train,train,4,0,0,0,,,fraco
+0703e6827a8862a39f8728f8,0bc6a3d86a7c5372c2047ab9,data/raw/gondar/glaucoma/1220_left.jpg,data/raw/gondar/glaucoma/_19_6182574.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+195e690956bd297e3329692e,4ff25126bd8b6cfa780ae631,data/raw/gondar/glaucoma/Glaucoma_034.png,data/raw/gondar/glaucoma/Glaucoma_047.png,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+0703e6827a8862a39f8728f8,6b66b0af0ec138876a09e27a,data/raw/gondar/glaucoma/1220_left.jpg,data/raw/gondar/glaucoma/_19_7932720.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+03be62dcc3f94dc696e6593a,6e03c3c7adf756937b66c16f,data/raw/gondar/glaucoma/_244_9609209.jpg,data/raw/gondar/glaucoma/1492_left.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+23f63907c6ca45cf075498cc,758770c66186dccf6fb2e4a9,data/raw/gondar/glaucoma/_377_8059232.jpg,data/raw/gondar/glaucoma/_406_3482388.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+7ad32deab4321a8300738780,88b60665455586c4ec94b91c,data/raw/gondar/dr/129_right.jpeg,data/raw/gondar/dr/1027_right.jpeg,dr,dr,train,train,4,1,0,0,,,fraco
+01aa00c1036e873e49c1300d,9063e1b359506a876b389cca,data/raw/gondar/glaucoma/1306_left.jpg,data/raw/gondar/glaucoma/_122_7081164.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+2309158169de54310cbc6526,941f383b7286c78c1c5bd6b0,data/raw/gondar/glaucoma/Glaucoma_056.png,data/raw/gondar/glaucoma/Glaucoma_074.png,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+0e82f96e1906483f39987e46,97ec30bb2dd6ad91ceb446e8,data/raw/gondar/glaucoma/Glaucoma_018.png,data/raw/gondar/glaucoma/Glaucoma_048.png,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+6ef1eb3b2c4f44c24632ded9,a1848de5f1f73f7e291fffc2,data/raw/gondar/glaucoma/_293_1537842.jpg,data/raw/gondar/glaucoma/_293_8683971.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+0a7ef02f38c652b36608f58e,a2abe57d0347a82dbeeba996,data/raw/gondar/glaucoma/_371_5633932.jpg,data/raw/gondar/glaucoma/_388_7162342.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+706a53d2b35827fb0c5b3cd0,a46356d7cbfef22f786e85c6,data/raw/gondar/glaucoma/_340_1400434.jpg,data/raw/gondar/glaucoma/_379_852244.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+ad2614740c1aa972a9edc657,ad7a828bafd67477611d946c,data/raw/gondar/glaucoma/_282_8545700.jpg,data/raw/gondar/glaucoma/2010_left.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+9775a70773f8846dcb9158bb,b8e02cf182fd6762b6fbcba3,data/raw/gondar/glaucoma/Glaucoma_062.png,data/raw/gondar/glaucoma/Glaucoma_037.png,glaucoma,glaucoma,test,test,4,1,0,0,,,fraco
+66c68ff9aa35d1c634813a06,c876dc07b2f52f54ebcc9b6a,data/raw/gondar/glaucoma/Glaucoma_094.png,data/raw/gondar/glaucoma/_399_7128170.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+b47e188889607d677202efe6,c876dc07b2f52f54ebcc9b6a,data/raw/gondar/glaucoma/_399_8219023.jpg,data/raw/gondar/glaucoma/_399_7128170.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+4def8115f4111856c38d8e5f,cf9d50b9c9fa8fe58bc851f2,data/raw/gondar/glaucoma/1474_left.jpg,data/raw/gondar/glaucoma/_228_775182.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+a1ea4d1ddec52ccba4baf978,d31968cacf0a4fd81b9531a4,data/raw/gondar/amd/amd (114).png,data/raw/gondar/amd/amd (129).png,amd,amd,train,train,4,1,0,0,,,fraco
+4bbc1ba123d88539d9a0872e,d839d050c0173e0cfb8e43df,data/raw/gondar/normal/3422_left.jpg,data/raw/gondar/glaucoma/1251_left.jpg,normal,glaucoma,train,train,4,1,0,1,,,fraco
+3b6bdf52a60d617b24db242e,de574473f41f370966dd94fc,data/raw/gondar/dr/11573_right.jpeg,data/raw/gondar/dr/1146_right.jpeg,dr,dr,train,train,4,1,0,0,,,fraco
+cfd6887b0c5003b2712a5080,df7c245a3b4e838b9d83b30c,data/raw/gondar/dr/10548_right.jpeg,data/raw/gondar/dr/11370_right.jpeg,dr,dr,train,train,4,1,0,0,,,fraco
+12a85069742947f6667756e0,e15607c4ee78f568aed55c30,data/raw/gondar/glaucoma/1210_left.jpg,data/raw/gondar/glaucoma/_3_6499308.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+cf3fe0e3beab6a6196c3ab3b,e5bf4406759882b223ce4764,data/raw/gondar/glaucoma/Glaucoma_052.png,data/raw/gondar/glaucoma/_357_2893291.jpg,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+94795003c746621e299dcfdc,e81f12a7d57d79c4c7d8efc9,data/raw/gondar/amd/amd (164).png,data/raw/gondar/amd/amd (50).png,amd,amd,train,train,4,1,0,0,,,fraco
+11e363eca70e17b8c512969e,e9c589ba5cd4d6e618b5611b,data/raw/gondar/amd/amd (405).png,data/raw/gondar/amd/amd (344).png,amd,amd,train,train,4,1,0,0,,,fraco
+785c87bbeae92042944368a9,eb5a4e99afda45f1a2664772,data/raw/gondar/dr/10210_left.jpeg,data/raw/gondar/dr/10660_left.jpeg,dr,dr,train,train,4,1,0,0,,,fraco
+e585097f08725c57b4e6a121,f602a02839137471acd360a6,data/raw/gondar/glaucoma/Glaucoma_030.png,data/raw/gondar/glaucoma/Glaucoma_041.png,glaucoma,glaucoma,train,train,4,1,0,0,,,fraco
+096a754b0ebea662457d0fa9,f8db624e206e352ce4237337,data/raw/gondar/dr/1027_left.jpeg,data/raw/gondar/dr/10674_left.jpeg,dr,dr,train,train,4,1,0,0,,,fraco
+2e092a9e48aca74ded152433,505fba13c3d733aeb4b49780,data/raw/gondar/amd/amd (64).png,data/raw/gondar/amd/amd (218).png,amd,amd,train,train,4,2,0,0,,,fraco
+4ff25126bd8b6cfa780ae631,70ea57c266c1d53658981d8a,data/raw/gondar/glaucoma/Glaucoma_047.png,data/raw/gondar/glaucoma/_342_3907815.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+7062780ee845c0ad101baa02,971df5d91c011207c63d2731,data/raw/gondar/glaucoma/_194_8950727.jpg,data/raw/gondar/glaucoma/1425_right.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+1623a98bbf6d60ef0149aa98,9a195ad9c3bfdc96aaace7f5,data/raw/gondar/glaucoma/_41_7018471.jpg,data/raw/gondar/normal/3357_right.jpg,glaucoma,normal,train,train,4,2,0,1,,,fraco
+22ec22f1ea321dba71c6f7ce,9a195ad9c3bfdc96aaace7f5,data/raw/gondar/glaucoma/_41_2520996.jpg,data/raw/gondar/normal/3357_right.jpg,glaucoma,normal,train,train,4,2,0,1,,,fraco
+63bafdd7b87368397f1d0249,9a195ad9c3bfdc96aaace7f5,data/raw/gondar/glaucoma/1234_right.jpg,data/raw/gondar/normal/3357_right.jpg,glaucoma,normal,train,train,4,2,0,1,,,fraco
+9009af09395ea7838deec3fa,aa404bf305f54953f596ffb6,data/raw/gondar/glaucoma/_201_387458.jpg,data/raw/gondar/glaucoma/1433_left.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+46ad3b8b9d7ec07139271a8e,cd92858664d3e962b27dcc1b,data/raw/gondar/glaucoma/Glaucoma_023.png,data/raw/gondar/glaucoma/_351_6945231.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+8b5516478d215b4c20b6b473,cd92858664d3e962b27dcc1b,data/raw/gondar/glaucoma/Glaucoma_001.png,data/raw/gondar/glaucoma/_351_6945231.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+08364c2d8446096d2c6090a8,d6e405726566444ac2307215,data/raw/gondar/glaucoma/_207_6246518.jpg,data/raw/gondar/glaucoma/1439_left.jpg,glaucoma,glaucoma,test,test,4,2,0,0,,,fraco
+0b6e64c3ff14dec466bfcf6f,de574473f41f370966dd94fc,data/raw/gondar/dr/10182_right.jpeg,data/raw/gondar/dr/1146_right.jpeg,dr,dr,train,train,4,2,0,0,,,fraco
+a4a294477cd894b4054a0e54,df7c245a3b4e838b9d83b30c,data/raw/gondar/dr/11387_right.jpeg,data/raw/gondar/dr/11370_right.jpeg,dr,dr,train,train,4,2,0,0,,,fraco
+ac1310c186e2380b36ee819e,e8964f3d57e17b8f7c9171f4,data/raw/gondar/dr/1077_left.jpeg,data/raw/gondar/dr/11445_left.jpeg,dr,dr,train,train,4,2,0,0,,,fraco
+cec3319d9a4aca538cc29e2f,ec04a06e65d54951a1360273,data/raw/gondar/glaucoma/_77_7357873.jpg,data/raw/gondar/glaucoma/_77_3641818.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+aeaee68d865155724f5409e3,f244fe87dd6d1d40bcd6b57d,data/raw/gondar/glaucoma/_31_1950556.jpg,data/raw/gondar/glaucoma/1228_left.jpg,glaucoma,glaucoma,train,train,4,2,0,0,,,fraco
+e8964f3d57e17b8f7c9171f4,f8db624e206e352ce4237337,data/raw/gondar/dr/11445_left.jpeg,data/raw/gondar/dr/10674_left.jpeg,dr,dr,train,train,4,2,0,0,,,fraco
+0c5606d5322f4c62918a78e7,25fea87a7bb171bbc84945f1,data/raw/gondar/dr/10325_left.jpeg,data/raw/gondar/dr/10003_left.jpeg,dr,dr,train,train,4,3,0,0,,,fraco
+0d5d3c6bdf39d4ab8e140459,25fea87a7bb171bbc84945f1,data/raw/gondar/dr/11388_left.jpeg,data/raw/gondar/dr/10003_left.jpeg,dr,dr,train,train,4,3,0,0,,,fraco
+0778f38e23b51fa8e2545b15,4684505524edabf9ea573693,data/raw/gondar/normal/84_right.jpg,data/raw/gondar/normal/3018_right.jpg,normal,normal,train,train,4,3,0,0,,,fraco
+40c4eac3214f7e21ed00f4fa,5424aebac1af85432970ddfe,data/raw/gondar/glaucoma/Glaucoma_022.png,data/raw/gondar/glaucoma/Glaucoma_024.png,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+2d4c7e34badfb4898b38905a,7769f654fb3bc65c1e5489a3,data/raw/gondar/glaucoma/_306_2695664.jpg,data/raw/gondar/amd/amd (240).png,glaucoma,amd,train,train,4,3,0,1,,,fraco
+484b9b7b3dc3904175073c80,941f383b7286c78c1c5bd6b0,data/raw/gondar/glaucoma/Glaucoma_092.png,data/raw/gondar/glaucoma/Glaucoma_074.png,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+89349478d27d63aa5b1acb49,97be3c743cb45c8db02e6569,data/raw/gondar/glaucoma/Glaucoma_044.png,data/raw/gondar/glaucoma/Glaucoma_035.png,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+10a74628a537f830fc6c3f56,a1b09d2c590854a5f2da676d,data/raw/gondar/glaucoma/Glaucoma_005.png,data/raw/gondar/glaucoma/Glaucoma_003.png,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+7769f654fb3bc65c1e5489a3,aae5158c447907b7376ae0a5,data/raw/gondar/amd/amd (240).png,data/raw/gondar/amd/amd (284).png,amd,amd,train,train,4,3,0,0,,,fraco
+038cc9cb71d57ceeb77e215a,aebec7e5d8586dea55bd4af0,data/raw/gondar/glaucoma/1247_right.jpg,data/raw/gondar/normal/2966_right.jpg,glaucoma,normal,train,train,4,3,0,1,,,fraco
+96f6e5a1a160c36f367115a5,bb2e120c210f16e9ac78409c,data/raw/gondar/glaucoma/_158_8802624.jpg,data/raw/gondar/glaucoma/_158_2390292.jpg,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+51409b727655681383e0a481,c76800bbe854046a0e747fcb,data/raw/gondar/glaucoma/_271_3328342.jpg,data/raw/gondar/glaucoma/1967_right.jpg,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+b764ed3a687e3985f1e1c47a,c7845b50127dae47c4659532,data/raw/gondar/normal/1ffa9642-8d87-11e8-9daf-6045cb817f5b..JPG,data/raw/gondar/normal/1ffa963f-8d87-11e8-9daf-6045cb817f5b..JPG,normal,normal,train,train,4,3,0,0,,,fraco
+1eb0eeaab16a077855fd4ba5,c88c16358d7a97b606b9adba,data/raw/gondar/glaucoma/1319_right.jpg,data/raw/gondar/glaucoma/_132_989976.jpg,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+505fba13c3d733aeb4b49780,d31968cacf0a4fd81b9531a4,data/raw/gondar/amd/amd (218).png,data/raw/gondar/amd/amd (129).png,amd,amd,train,train,4,3,0,0,,,fraco
+da1793da2b6a14a3d8650da6,dc14cf803815b3e7968402a9,data/raw/gondar/glaucoma/_318_5873639.jpg,data/raw/gondar/glaucoma/_341_3030606.jpg,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+539d554f672782edf41236df,dd5492321b9964fb488909f8,data/raw/gondar/dr/11310_right.jpeg,data/raw/gondar/dr/10284_right.jpeg,dr,dr,train,train,4,3,0,0,,,fraco
+b1d8197fe4fa9c5abfdfcc48,de574473f41f370966dd94fc,data/raw/gondar/dr/10109_right.jpeg,data/raw/gondar/dr/1146_right.jpeg,dr,dr,train,train,4,3,0,0,,,fraco
+c80545edb0aa65569dd4905c,e2bf55a5dc7967f957d4751e,data/raw/gondar/glaucoma/1222_left.jpg,data/raw/gondar/glaucoma/_23_8081299.jpg,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+a45db4757cf2a0f8f306ef0b,fade1fc83d98a6ef62526be0,data/raw/gondar/normal/2655_right.jpg,data/raw/gondar/normal/2659_right.jpg,normal,normal,train,train,4,3,0,0,,,fraco
+6571d66e94bc00667434e0e3,fd293d4e0c0e221605b7fc15,data/raw/gondar/glaucoma/_116_1943666.jpg,data/raw/gondar/glaucoma/1297_right.jpg,glaucoma,glaucoma,train,train,4,3,0,0,,,fraco
+2e092a9e48aca74ded152433,a1ea4d1ddec52ccba4baf978,data/raw/gondar/amd/amd (64).png,data/raw/gondar/amd/amd (114).png,amd,amd,train,train,4,4,0,0,,,fraco
+91b8d77d8c286b079ef6c1c1,b3ce3f74e216ea9cb57321ba,data/raw/gondar/dr/10603_left.jpeg,data/raw/gondar/dr/10983_left.jpeg,dr,dr,test,test,4,4,0,0,,,fraco
+b8e02cf182fd6762b6fbcba3,b965c4d08c9f76bc51b7eab8,data/raw/gondar/glaucoma/Glaucoma_037.png,data/raw/gondar/glaucoma/_349_5604621.jpg,glaucoma,glaucoma,test,test,4,4,0,0,,,fraco
+0bf4920824ce9ab467e62b51,c3aed9e0bee1389c9980a85f,data/raw/gondar/dr/1012_right.jpeg,data/raw/gondar/dr/10003_right.jpeg,dr,dr,train,train,4,4,0,0,,,fraco
+002763e3396fb8b91234df9f,c53a5e23e7f520619233b418,data/raw/gondar/amd/amd (444).png,data/raw/gondar/amd/amd (346).png,amd,amd,train,train,4,4,0,0,,,fraco
+44e11a7838f7fc3fde2cb408,db3ec93f751dc908df4b5964,data/raw/gondar/dr/1167_right.jpeg,data/raw/gondar/dr/11313_right.jpeg,dr,dr,validation,validation,4,4,0,0,,,fraco
+34e271cb09d6e95b59d9bf89,de574473f41f370966dd94fc,data/raw/gondar/dr/1113_right.jpeg,data/raw/gondar/dr/1146_right.jpeg,dr,dr,train,train,4,4,0,0,,,fraco
+d3609165ad7d852e47e4f6e4,e5bf4406759882b223ce4764,data/raw/gondar/glaucoma/_381_6602928.jpg,data/raw/gondar/glaucoma/_357_2893291.jpg,glaucoma,glaucoma,train,train,4,4,0,0,,,fraco
+88b40818c04e344295c7a4c1,efd509c3742edf919994ea32,data/raw/gondar/amd/amd (71).png,data/raw/gondar/amd/amd (181).png,amd,amd,validation,validation,4,4,0,0,,,fraco
+33d586ac3f899b4e7a1ac4b3,f8db624e206e352ce4237337,data/raw/gondar/dr/1297_left.jpeg,data/raw/gondar/dr/10674_left.jpeg,dr,dr,train,train,4,4,0,0,,,fraco
+ac1310c186e2380b36ee819e,f9ad7a356400e755d2ecef09,data/raw/gondar/dr/1077_left.jpeg,data/raw/gondar/dr/11370_left.jpeg,dr,dr,train,train,4,4,0,0,,,fraco
+77d11bd299f721dcb0a23054,fef8e625228064246f94b649,data/raw/gondar/glaucoma/_108_9870998.jpg,data/raw/gondar/glaucoma/1289_right.jpg,glaucoma,glaucoma,train,train,4,4,0,0,,,fraco
+0e2ad96fb02914014067d13b,35f70c8981f11a3a539b9c6a,data/raw/gondar/glaucoma/1213_left.jpg,data/raw/gondar/glaucoma/_8_5210275.jpg,glaucoma,glaucoma,train,train,4,5,0,0,,,fraco
+4fdeb4d5985867ebb615d2c8,91edd4bc600bc5a4e3db9b4d,data/raw/gondar/glaucoma/_185_1242583.jpg,data/raw/gondar/glaucoma/_185_7833633.jpg,glaucoma,glaucoma,train,train,4,5,0,0,,,fraco
+17765bf07317e4cafd23eec1,93ed3902a6ccadd21e7d4146,data/raw/gondar/glaucoma/_63_5036155.jpg,data/raw/gondar/glaucoma/1258_right.jpg,glaucoma,glaucoma,train,train,4,5,0,0,,,fraco
+86be8534fee09fc5a17ad0df,b5eb5b47aaf8935f7c814ebe,data/raw/gondar/normal/1ffa9649-8d87-11e8-9daf-6045cb817f5b..JPG,data/raw/gondar/dr/1ffa95c1-8d87-11e8-9daf-6045cb817f5b..JPG,normal,dr,train,train,4,5,0,1,,,fraco
+7b6cc7a9526eccf8c107d0a3,c3aed9e0bee1389c9980a85f,data/raw/gondar/dr/10069_right.jpeg,data/raw/gondar/dr/10003_right.jpeg,dr,dr,train,train,4,5,0,0,,,fraco
+69660685a6d2fd7bc795c861,c4046e399f6773f488baac6d,data/raw/gondar/amd/amd (413).png,data/raw/gondar/amd/amd (408).png,amd,amd,test,test,4,5,0,0,,,fraco
+3ad8c1c9c3de589ad537f311,cc29b8f9f0afdf8cf89d844e,data/raw/gondar/dr/108_left.jpeg,data/raw/gondar/dr/1180_left.jpeg,dr,dr,train,train,4,5,0,0,,,fraco
+9410fe99ffcf440ef9abccb4,d113743e9c51e78009c17506,data/raw/gondar/dr/11241_left.jpeg,data/raw/gondar/normal/3412_left.jpg,dr,normal,train,train,4,5,0,1,,,fraco
+7ec0459236591f5730b35d89,e6921110ca57b776a7bd66aa,data/raw/gondar/dr/1146_left.jpeg,data/raw/gondar/dr/10069_left.jpeg,dr,dr,train,train,4,5,0,0,,,fraco
+0c2ce28eac2ca090ab53333e,f011e16039f5165159234131,data/raw/gondar/dr/10325_right.jpeg,data/raw/gondar/dr/10844_right.jpeg,dr,dr,train,train,4,5,0,0,,,fraco
+e6921110ca57b776a7bd66aa,f9ad7a356400e755d2ecef09,data/raw/gondar/dr/10069_left.jpeg,data/raw/gondar/dr/11370_left.jpeg,dr,dr,train,train,4,5,0,0,,,fraco
+0027abff9a9a7ff02fd0ee9b,8dfcaef9db832502f5d73c81,data/raw/gondar/normal/2335_right.jpg,data/raw/gondar/dr/11545_left.jpeg,normal,dr,train,train,4,6,0,1,,,fraco
+44445d10877c8369b9566d19,fdda2e5c60957f865c052052,data/raw/gondar/dr/1145_right.jpeg,data/raw/gondar/dr/11371_right.jpeg,dr,dr,train,train,4,6,0,0,,,fraco
+c45208b77265276fc2189395,d88a7f3a7f3e8d568ef84f90,data/raw/gondar/dr/10015_right.jpeg,data/raw/gondar/normal/2410_right.jpg,dr,normal,train,train,4,7,0,1,,,fraco
+d88a7f3a7f3e8d568ef84f90,f3bc744eb7e147cb5af48499,data/raw/gondar/normal/2410_right.jpg,data/raw/gondar/normal/2878_right.jpg,normal,normal,train,train,4,7,0,0,,,fraco
+4f618ed58dafc5a361429590,66e30a97e6906056f1240876,data/raw/gondar/dr/10521_right.jpeg,data/raw/gondar/normal/2345_right.jpg,dr,normal,train,train,4,8,0,1,,,fraco
+d6db25114b51a1113d27d5fc,e880c8235d9b25665939ebd9,data/raw/gondar/normal/2771_left.jpg,data/raw/gondar/normal/2587_left.jpg,normal,normal,train,train,4,8,0,0,,,fraco
+27e0fd427bf51eb68ff5fde9,600ffff506bc606dc714bd7f,data/raw/gondar/normal/2558_right.jpg,data/raw/gondar/normal/2768_right.jpg,normal,normal,train,train,4,9,0,0,,,fraco
+76b4b12f88e8c7dbf54c5514,8963ebbd3bcf3d9453e87a64,data/raw/gondar/dr/1ffa93d2-8d87-11e8-9daf-6045cb817f5b..JPG,data/raw/gondar/dr/1ffa93dd-8d87-11e8-9daf-6045cb817f5b..JPG,dr,dr,train,train,4,9,0,0,,,fraco
+c45208b77265276fc2189395,f3bc744eb7e147cb5af48499,data/raw/gondar/dr/10015_right.jpeg,data/raw/gondar/normal/2878_right.jpg,dr,normal,train,train,4,10,0,1,,,fraco
+0e0aa1de719b18021390cc51,5fd39ca20c3d8dd7a6f700c9,data/raw/gondar/normal/2657_left.jpg,data/raw/gondar/normal/2881_left.jpg,normal,normal,validation,validation,4,11,0,0,,,fraco
+af564bbc81b175a38f5bd493,f8b4f7492cd4c0be78bfeb56,data/raw/gondar/normal/2887_left.jpg,data/raw/gondar/dr/1021_left.jpeg,normal,dr,train,train,4,12,0,1,,,fraco

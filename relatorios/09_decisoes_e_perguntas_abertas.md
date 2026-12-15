@@ -40,6 +40,24 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Motivo:** testar mais técnicas na mesma base confundida pode aumentar acertos sem aumentar capacidade clínica.
 - **Ação proposta:** investigar agrupamento por paciente, origem e resolução, medir efeito isolado dos filtros e validar externamente.
 
+## D07. Não alterar o código do estudo de quatro pastas antes das sementes 43 e 44
+
+- **Data:** 15/12/2026.
+- **Decisão:** as novas ferramentas ficam em módulos separados. Os cinco arquivos que formam a impressão digital do estudo não mudam, para que 43 e 44 usem o mesmo código da 42.
+- **Detalhes:** `docs/SOLUCOES_PLANO_MELHORIA.md`.
+
+## D08. Medir o vazamento por quase-duplicatas sem refazer o split
+
+- **Data:** 15/12/2026.
+- **Evidência:** 17 de 577 imagens de teste (glaucoma) têm cópia forte no treino. Sem elas, o F1 macro cai cerca de 0,2 a 0,3 ponto percentual e a ordem dos métodos não muda.
+- **Decisão:** manter o split atual e relatar também o "teste limpo". Um split v2 deve manter cada grupo de quase-duplicatas na mesma partição.
+
+## D09. O alerta de desfoque está confundido com a resolução
+
+- **Data:** 15/12/2026.
+- **Evidência:** em 48 imagens de validação, `blur` marcou 100% das imagens de DMRI (300 × 300, ampliadas) e 0% das normais. A regra adaptativa aplicou o CLAHE de RD e de glaucoma em só 6% das imagens.
+- **Proposta:** corrigir o cálculo do desfoque em um estudo v2, com retreino de todas as políticas. Não corrigir no estudo atual.
+
 ## Perguntas para a próxima reunião com o orientador
 
 1. A equipe consegue obter rótulos de presença e ausência para cada doença, com autorização adequada?

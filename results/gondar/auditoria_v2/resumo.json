@@ -1,0 +1,38 @@
+{
+  "n_images": 3844,
+  "n_classes": 4,
+  "classes": [
+    "normal",
+    "dr",
+    "glaucoma",
+    "amd"
+  ],
+  "source_size_512": 2478,
+  "source_size_512_counts": {
+    "dr": 1098,
+    "normal": 1074,
+    "glaucoma": 306
+  },
+  "n_resolutions": 14,
+  "resolutions_single_class": [
+    "256x256",
+    "300x300",
+    "2464x1632",
+    "2124x2056",
+    "1848x1224",
+    "2100x2000",
+    "1960x1934",
+    "1444x1444"
+  ],
+  "predictions_present": true,
+  "warning": "Recorte 512 elimina DMRI e nao corrige outras diferencas de camera, origem ou pacientes.",
+  "similarity_audit": {
+    "hashed_images": 3844,
+    "unreadable_images": 0,
+    "candidate_pairs_total": 298,
+    "candidate_pairs_saved": 298,
+    "cross_split_saved": 136,
+    "truncated": false,
+    "warning": "Semelhanca perceptual NAO comprova imagem igual ou mesmo paciente. Revisao manual obrigatoria."
+  }
+}

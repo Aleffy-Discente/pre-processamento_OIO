@@ -17,5 +17,9 @@ def main():
                 d_distance=args.limite_dhash,max_images=args.max_imagens)
     print(json.dumps(summary,ensure_ascii=False,indent=2),flush=True)
     print('Relatorio:',path/'RELATORIO.md')
+    if args.buscar_semelhantes and not args.max_imagens:
+        from src.leakage_audit import run as leakage
+        print(json.dumps(leakage(ROOT,path),ensure_ascii=False,indent=2),flush=True)
+        print('Vazamento:',path/'RELATORIO_VAZAMENTO.md')
 
 if __name__=='__main__':main()

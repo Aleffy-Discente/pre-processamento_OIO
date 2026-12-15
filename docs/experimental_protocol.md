@@ -1,7 +1,7 @@
 # Protocolo experimental inicial
 
 ## Escopo
-A prova de conceito avalia o processamento de imagens RGB de retinografia, sem treinamento, inferência, diagnóstico ou pós-processamento. O OIO+ prevê Raspberry Pi 5 e câmera portátil. O método é uma hipótese de engenharia: uma etapa comum, três perfis opcionais e seleção de correções pela imagem.
+A prova de conceito avalia o processamento de imagens RGB de retinografia, sem treinamento, inferência, diagnóstico ou pós-processamento. O OIO+ usa Raspberry Pi 4 Model B (2 GB) (a proposta inicial citava Pi 5) e câmera portátil. O método é uma hipótese de engenharia: uma etapa comum, três perfis opcionais e seleção de correções pela imagem.
 
 ## Gondar: resultados do notebook 01 fornecido
 - 3.848 arquivos válidos; 8 envolvidos em quatro pares de duplicatas exatas; 200 amostras.
@@ -18,7 +18,7 @@ A prova de conceito avalia o processamento de imagens RGB de retinografia, sem t
 3. Notebooks 04–06: comparar cada perfil com o mesmo tratamento comum; aplicar a todas as classes.
 4. Congelar `config/experiment.json` antes do notebook 07; o arquivo é registrado nos resultados.
 5. Notebook 07: executar os seis métodos sobre as mesmas imagens de verificação. Por padrão, até oito por classe.
-6. Notebook 08: medir latência total e RSS do processo em CPU, com aquecimento, ordem aleatória e três repetições; por padrão até 40 imagens. Repetir no Raspberry Pi 5.
+6. Notebook 08: medir latência total e RSS do processo em CPU, com aquecimento, ordem aleatória e três repetições; por padrão até 40 imagens. Repetir no Raspberry Pi 4 Model B (2 GB) com `scripts/benchmark_raspberry.py`.
 
 ## Critérios de análise
 - Revisar exemplos antes/depois, área retiniana, saturação, cor, contraste e preservação estrutural.

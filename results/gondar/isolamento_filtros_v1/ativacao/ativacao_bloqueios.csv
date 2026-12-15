@@ -1,0 +1,12 @@
+policy,reason,n
+ISO_AMD_ADAPT,blur,16
+ISO_AMD_ADAPT,blur;clipped,3
+ISO_AMD_ADAPT,clipped,1
+ISO_DR_ADAPT,blur,16
+ISO_DR_ADAPT,blur;clipped,3
+ISO_DR_ADAPT,clipped,1
+ISO_DR_ADAPT,criterio_do_perfil_nao_atendido,25
+ISO_GLAUCOMA_ADAPT,blur,16
+ISO_GLAUCOMA_ADAPT,blur;clipped,3
+ISO_GLAUCOMA_ADAPT,clipped,1
+ISO_GLAUCOMA_ADAPT,criterio_do_perfil_nao_atendido,25

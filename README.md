@@ -52,6 +52,6 @@ O `work_size` padrão é 512 px; padding preserva a proporção. A ampliação d
 python -m unittest discover -s tests -v
 ```
 
-O benchmark inclui uma referência mínima, um pipeline compartilhado e um pipeline redundante. Não contém treinamento ou inferência. Reproduza no Raspberry Pi 5 antes de concluir a viabilidade embarcada.
+O benchmark inclui uma referência mínima, um pipeline compartilhado e um pipeline redundante. Não contém treinamento ou inferência. Reproduza no Raspberry Pi 4 Model B (2 GB), o equipamento-alvo, antes de concluir a viabilidade embarcada. Para o fluxo completo com inferência, use `scripts/benchmark_raspberry.py`.
 
 Não publique retinografias, caminhos identificáveis ou resultados com imagens clínicas sem verificar licença e autorização. Os notebooks podem conter imagens quando executados; limpe as saídas antes de enviar ao GitHub.

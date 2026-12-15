@@ -19,10 +19,11 @@ def main():
     p.add_argument('--epochs',type=int,default=None)
     p.add_argument('--pesos',choices=['imagenet','none'],default=None)
     p.add_argument('--sobrescrever',action='store_true',help='Sobrescreve pesos e previsoes anteriores, quando pedido explicitamente.')
-    p.add_argument('--somente-comparar',action='store_true',help='Compara arquivos de previsao ja produzidos, sem treinar.')
+    p.add_argument('--somente-comparar',action='store_true',help='Consolida todas as sementes ja produzidas, sem treinar.')
+    p.add_argument('--exigir-gpu',action='store_true',help='Interrompe se o PyTorch nao detectar CUDA (evita treinar na CPU sem perceber).')
     args=p.parse_args()
     settings=load_settings(ROOT)
-    frame,counts,repeated,resolution=audit(ROOT,settings,check_files=args.checar_imagens or not args.auditar)
+    frame,counts,repeated,resolution=audit(ROOT,settings,check_files=args.checar_imagens or not (args.auditar or args.somente_comparar))
     if args.auditar:
         print('Estudo exploratorio, NAO diagnostico clinico.',flush=True)
         print('Manifesto:',settings['dataset_manifest'],flush=True)
@@ -35,26 +36,29 @@ def main():
         return
     if len(frame)<100:
         print('AVISO: conjunto muito pequeno. Somente teste de funcionamento.',flush=True)
+    out=ROOT/settings['output_root']
+    if args.piloto:out=out/'pilot'
     if args.somente_comparar:
-        from src.gondar_multiclass import compare_predictions
-        import pandas as pd
-        out=ROOT/settings['output_root']
-        if args.piloto:out=out/'pilot'
-        files=[]
-        for seed in (args.seeds or settings['training_seeds']):
-            for policy in (args.policies or settings['policies']):
-                file=out/f'seed_{seed}'/policy/'predictions.csv'
-                if not file.exists():raise FileNotFoundError(file)
-                files.append(pd.read_csv(file,dtype={'image_id':str,'group_id':str}))
-        metrics,per_class,matrices,deltas=compare_predictions(pd.concat(files,ignore_index=True),settings)
-        for name,df in [('metrics_overall',metrics),('metrics_per_class',per_class),('confusion_matrices',matrices),('paired_delta_bootstrap',deltas)]:
-            df.to_csv(out/f'{name}.csv',index=False)
-        print('Comparacao concluida: '+str(out),flush=True)
+        # Descobre todas as sementes no disco (42, 43, 44...) em vez de usar apenas training_seeds.
+        from src.gondar_seeds import consolidate
+        summary=consolidate(ROOT,settings,out,policies=args.policies)
+        print(json.dumps(summary,ensure_ascii=False,indent=2),flush=True)
+        print('Comparacao concluida: '+str(out/'RELATORIO_SEMENTES.md'),flush=True)
         return
     from src.gondar_multiclass_train import run
-    run(ROOT,settings,pilot=args.piloto,policy_selection=args.policies,seed_selection=args.seeds,
-        epochs=args.epochs,weights=args.pesos,overwrite=args.sobrescrever)
-
+    from src.training_environment import TrainingEnvironmentLog
+    with TrainingEnvironmentLog(out,label='multiclasse',
+                                seeds=args.seeds or settings['training_seeds'],
+                                policies=args.policies or settings['policies']) as env:
+        if args.exigir_gpu and not env.info.get('cuda_available'):
+            raise RuntimeError('--exigir-gpu: o PyTorch nao encontrou CUDA. Veja ambiente_treino_*.json.')
+        run(ROOT,settings,pilot=args.piloto,policy_selection=args.policies,seed_selection=args.seeds,
+            epochs=args.epochs,weights=args.pesos,overwrite=args.sobrescrever)
+    # run() compara apenas as sementes pedidas; a consolidacao inclui todas as que existem no disco.
+    if len(args.policies or settings['policies'])>=2:
+        from src.gondar_seeds import consolidate
+        summary=consolidate(ROOT,settings,out,policies=args.policies)
+        print('Consolidacao entre sementes:',summary['complete_seeds'],flush=True)
 
 if __name__=='__main__':
     try:main()
