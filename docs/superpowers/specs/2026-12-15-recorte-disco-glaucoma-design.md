@@ -80,7 +80,7 @@ O treino reaproveita o mesmo mecanismo do isolamento de filtros: mesma rede, mes
 
 - **Dados:** qualquer manifesto com `image_id, path, patient_id (ou grupo), split, confirmed_glaucoma`. Para o Gondar, um gerador cria esse manifesto só com as pastas normal e glaucoma em 512 × 512, mantendo o split atual e marcado como **exploratório, rótulo de pasta** (exceção explícita à regra D03, registrada no relatório).
 - **Comparação:** imagem inteira (COMMON) × recorte (`COMMON_DISCO` e `ALWAYS3_DISCO`), mesma MobileNetV3-Small com 1 saída, mesmas sementes.
-- **Limiar:** escolhido **só na validação**, como o maior limiar que dá sensibilidade ≥ alvo. O alvo vem de `config` e o padrão é 0,90 (meta já existente no projeto). No teste, o relatório mostra sensibilidade, especificidade, falsos negativos e falsos alarmes, com IC95% por bootstrap de grupo.
+- **Limiar:** escolhido **só na validação**, como o maior limiar que dá sensibilidade ≥ alvo. Aleffy definiu que "quanto maior a sensibilidade, melhor", então o padrão é **0,95**. Como cada ponto a mais de sensibilidade custa falsos alarmes, o relatório traz uma tabela de pontos de operação (alvos 0,90, 0,95, 0,98 e 1,00), cada um com o limiar escolhido na validação e, no teste, sensibilidade, especificidade, falsos negativos e falsos alarmes, com IC95% por bootstrap de grupo. A equipe escolhe o ponto de operação pela tabela, sem refazer o treino.
 - **Perda:** entropia cruzada com peso maior para glaucoma (proporção inversa, igual ao estudo atual). Nada de ajuste fino de peso olhando o teste.
 
 ### 4. Validação do detector com marcação (opcional, pronto para uso)
@@ -100,10 +100,10 @@ O treino reaproveita o mesmo mecanismo do isolamento de filtros: mesma rede, mes
 
 - Recorte de 4 DD para classificação (padrão do notebook), em vez de 2,5 DD, que o notebook usa para segmentação.
 - `COMMON_DISCO` sem CLAHE, para separar o efeito do recorte do efeito do realce.
-- Alvo de sensibilidade de 0,90, tirado de `config/architecture_comparison.json`.
+- Alvo padrão de sensibilidade de 0,95, com a tabela de pontos de operação de 0,90 a 1,00.
 - Etapa B no Gondar só com 512 × 512.
 
 ## Perguntas em aberto para a equipe
 
-1. A equipe tem localmente REFUGE, ORIGA ou Drishti-GS (bases com máscara de disco e rótulo de glaucoma)? Com uma delas, o detector pode ser medido de verdade e a Etapa B ganha uma base externa.
-2. A meta de 90% de sensibilidade é a que vocês querem para glaucoma, ou o orientador definiu outra?
+1. **Respondida em parte:** as bases da equipe estão numa pasta do OneDrive que exige login. Quando uma base com máscara de disco e rótulo de glaucoma (REFUGE, ORIGA ou Drishti-GS) for baixada para o computador, ela entra na validação do detector (seção 4) e como base externa da Etapa B. Até lá, o desenvolvimento segue só com o Gondar.
+2. **Respondida:** sensibilidade o mais alta possível. Padrão 0,95, com tabela de pontos de operação.
