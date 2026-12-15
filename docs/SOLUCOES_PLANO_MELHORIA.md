@@ -52,6 +52,15 @@ Os arquivos `src/architecture_compare.py`, `src/adaptive.py`, `src/preprocessing
 - **Modelo para teste:** `scripts/exportar_modelo_onnx.py --seed 42 --policy ALWAYS3` exporta o modelo atual e cria o registro para o benchmark.
 - **No Pi:** `bash scripts/benchmark_raspberry.sh --modelos models/gondar_multiclass_ALWAYS3_seed42.registro.json --orcamento-ms 2000 --orcamento-mib 1200` (os orçamentos são exemplos; defina os reais com a equipe).
 
+## F. Recorte do disco óptico (glaucoma)
+
+- **Por quê:** 81% dos erros das três sementes são glaucoma ↔ normal, e 200 glaucomas foram chamados de normal. A vista de glaucoma era a imagem inteira, onde o disco ocupa cerca de 1/50 da área.
+- **Detector:** `src/optic_disc.py` reimplementa o notebook da dupla (Aleffy e JP): brilho + vasos (black-hat no verde), reflexos excluídos, raio por Otsu, recorte de 4 diâmetros de disco na resolução nativa, CLAHE-LAB 1,5, 224 px. Parâmetros em `config/recorte_disco.json`.
+- **Validação no REFUGE (máscaras de especialista):** `scripts\avaliar_detector_disco.bat`. Em 150 imagens: 95,3% de acerto (centro a menos de 0,5 DD), mediana 0,19 DD, ~97 ms por imagem. A confiança 2,5 não separa erros de acertos (100% "confiável"); o relatório agora calibra o limiar só em treino + validação (`limiares_confianca.csv`).
+- **Etapa A (estudo de 4 pastas):** `src/disc_policies.py` cria `COMMON_DISCO`, `ALWAYS3_DISCO` e `HYBRID_DISCO` (troca só a vista de glaucoma; o HYBRID volta à imagem inteira quando o disco não é confiável). Comandos: `scripts\recorte_disco.bat --inspecionar` (sem treino) e `scripts\recorte_disco.bat --treinar --exigir-gpu` (6 políticas × 3 sementes, pareado).
+- **Etapa B (glaucoma × normal no REFUGE):** `src/glaucoma_binary.py`, `scripts\treinar_glaucoma_binario.bat --exigir-gpu`. O limiar é escolhido só na validação para sensibilidade ≥ 0,95 (padrão) e o relatório traz a tabela de pontos de operação (0,90 / 0,95 / 0,98 / 1,0) com falsos negativos, falsos alarmes e IC95%.
+- **Proteção:** `tests/test_fingerprint_guard.py` falha se algum dos 5 arquivos da impressão digital v1 mudar.
+
 ## Outras correções
 
 - **Hash do split dependia do fim de linha.** O Git salva os CSV com LF e o Windows os extrai com CRLF. A procedência foi gravada no Windows, então em Linux ou no Raspberry Pi o programa dizia que o split "foi alterado". `read_split` agora aceita o mesmo conteúdo com LF ou CRLF.
