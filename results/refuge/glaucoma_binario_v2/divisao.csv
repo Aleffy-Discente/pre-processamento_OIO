@@ -1,0 +1,801 @@
+image_id,split,glaucoma,camera,split_original
+REFUGE_g0001,validation,1,Zeiss Visucam 500,train
+REFUGE_g0002,train,1,Zeiss Visucam 500,train
+REFUGE_g0003,train,1,Zeiss Visucam 500,train
+REFUGE_g0004,test,1,Zeiss Visucam 500,train
+REFUGE_g0005,train,1,Zeiss Visucam 500,train
+REFUGE_g0006,test,1,Zeiss Visucam 500,train
+REFUGE_g0007,validation,1,Zeiss Visucam 500,train
+REFUGE_g0008,validation,1,Zeiss Visucam 500,train
+REFUGE_g0009,train,1,Zeiss Visucam 500,train
+REFUGE_g0010,validation,1,Zeiss Visucam 500,train
+REFUGE_g0011,validation,1,Zeiss Visucam 500,train
+REFUGE_g0012,train,1,Zeiss Visucam 500,train
+REFUGE_g0013,test,1,Zeiss Visucam 500,train
+REFUGE_g0014,train,1,Zeiss Visucam 500,train
+REFUGE_g0015,test,1,Zeiss Visucam 500,train
+REFUGE_g0016,train,1,Zeiss Visucam 500,train
+REFUGE_g0017,train,1,Zeiss Visucam 500,train
+REFUGE_g0018,train,1,Zeiss Visucam 500,train
+REFUGE_g0019,train,1,Zeiss Visucam 500,train
+REFUGE_g0020,validation,1,Zeiss Visucam 500,train
+REFUGE_g0021,train,1,Zeiss Visucam 500,train
+REFUGE_g0022,train,1,Zeiss Visucam 500,train
+REFUGE_g0023,test,1,Zeiss Visucam 500,train
+REFUGE_g0024,train,1,Zeiss Visucam 500,train
+REFUGE_g0025,train,1,Zeiss Visucam 500,train
+REFUGE_g0026,train,1,Zeiss Visucam 500,train
+REFUGE_g0027,train,1,Zeiss Visucam 500,train
+REFUGE_g0028,train,1,Zeiss Visucam 500,train
+REFUGE_g0029,train,1,Zeiss Visucam 500,train
+REFUGE_g0030,test,1,Zeiss Visucam 500,train
+REFUGE_g0031,test,1,Zeiss Visucam 500,train
+REFUGE_g0032,validation,1,Zeiss Visucam 500,train
+REFUGE_g0033,validation,1,Zeiss Visucam 500,train
+REFUGE_g0034,train,1,Zeiss Visucam 500,train
+REFUGE_g0035,test,1,Zeiss Visucam 500,train
+REFUGE_g0036,train,1,Zeiss Visucam 500,train
+REFUGE_g0037,train,1,Zeiss Visucam 500,train
+REFUGE_g0038,train,1,Zeiss Visucam 500,train
+REFUGE_g0039,train,1,Zeiss Visucam 500,train
+REFUGE_g0040,train,1,Zeiss Visucam 500,train
+REFUGE_n0001,validation,0,Zeiss Visucam 500,train
+REFUGE_n0002,validation,0,Zeiss Visucam 500,train
+REFUGE_n0003,train,0,Zeiss Visucam 500,train
+REFUGE_n0004,train,0,Zeiss Visucam 500,train
+REFUGE_n0005,train,0,Zeiss Visucam 500,train
+REFUGE_n0006,train,0,Zeiss Visucam 500,train
+REFUGE_n0007,test,0,Zeiss Visucam 500,train
+REFUGE_n0008,train,0,Zeiss Visucam 500,train
+REFUGE_n0009,train,0,Zeiss Visucam 500,train
+REFUGE_n0010,train,0,Zeiss Visucam 500,train
+REFUGE_n0011,train,0,Zeiss Visucam 500,train
+REFUGE_n0012,train,0,Zeiss Visucam 500,train
+REFUGE_n0013,train,0,Zeiss Visucam 500,train
+REFUGE_n0014,test,0,Zeiss Visucam 500,train
+REFUGE_n0015,train,0,Zeiss Visucam 500,train
+REFUGE_n0016,validation,0,Zeiss Visucam 500,train
+REFUGE_n0017,train,0,Zeiss Visucam 500,train
+REFUGE_n0018,train,0,Zeiss Visucam 500,train
+REFUGE_n0019,test,0,Zeiss Visucam 500,train
+REFUGE_n0020,train,0,Zeiss Visucam 500,train
+REFUGE_n0021,test,0,Zeiss Visucam 500,train
+REFUGE_n0022,validation,0,Zeiss Visucam 500,train
+REFUGE_n0023,test,0,Zeiss Visucam 500,train
+REFUGE_n0024,test,0,Zeiss Visucam 500,train
+REFUGE_n0025,test,0,Zeiss Visucam 500,train
+REFUGE_n0026,validation,0,Zeiss Visucam 500,train
+REFUGE_n0027,validation,0,Zeiss Visucam 500,train
+REFUGE_n0028,test,0,Zeiss Visucam 500,train
+REFUGE_n0029,validation,0,Zeiss Visucam 500,train
+REFUGE_n0030,test,0,Zeiss Visucam 500,train
+REFUGE_n0031,train,0,Zeiss Visucam 500,train
+REFUGE_n0032,train,0,Zeiss Visucam 500,train
+REFUGE_n0033,train,0,Zeiss Visucam 500,train
+REFUGE_n0034,train,0,Zeiss Visucam 500,train
+REFUGE_n0035,test,0,Zeiss Visucam 500,train
+REFUGE_n0036,train,0,Zeiss Visucam 500,train
+REFUGE_n0037,train,0,Zeiss Visucam 500,train
+REFUGE_n0038,train,0,Zeiss Visucam 500,train
+REFUGE_n0039,validation,0,Zeiss Visucam 500,train
+REFUGE_n0040,train,0,Zeiss Visucam 500,train
+REFUGE_n0041,train,0,Zeiss Visucam 500,train
+REFUGE_n0042,train,0,Zeiss Visucam 500,train
+REFUGE_n0043,train,0,Zeiss Visucam 500,train
+REFUGE_n0044,test,0,Zeiss Visucam 500,train
+REFUGE_n0045,train,0,Zeiss Visucam 500,train
+REFUGE_n0046,train,0,Zeiss Visucam 500,train
+REFUGE_n0047,train,0,Zeiss Visucam 500,train
+REFUGE_n0048,train,0,Zeiss Visucam 500,train
+REFUGE_n0049,train,0,Zeiss Visucam 500,train
+REFUGE_n0050,train,0,Zeiss Visucam 500,train
+REFUGE_n0051,validation,0,Zeiss Visucam 500,train
+REFUGE_n0052,validation,0,Zeiss Visucam 500,train
+REFUGE_n0053,train,0,Zeiss Visucam 500,train
+REFUGE_n0054,train,0,Zeiss Visucam 500,train
+REFUGE_n0055,validation,0,Zeiss Visucam 500,train
+REFUGE_n0056,train,0,Zeiss Visucam 500,train
+REFUGE_n0057,test,0,Zeiss Visucam 500,train
+REFUGE_n0058,train,0,Zeiss Visucam 500,train
+REFUGE_n0059,test,0,Zeiss Visucam 500,train
+REFUGE_n0060,validation,0,Zeiss Visucam 500,train
+REFUGE_n0061,validation,0,Zeiss Visucam 500,train
+REFUGE_n0062,train,0,Zeiss Visucam 500,train
+REFUGE_n0063,train,0,Zeiss Visucam 500,train
+REFUGE_n0064,train,0,Zeiss Visucam 500,train
+REFUGE_n0065,test,0,Zeiss Visucam 500,train
+REFUGE_n0066,train,0,Zeiss Visucam 500,train
+REFUGE_n0067,validation,0,Zeiss Visucam 500,train
+REFUGE_n0068,train,0,Zeiss Visucam 500,train
+REFUGE_n0069,validation,0,Zeiss Visucam 500,train
+REFUGE_n0070,test,0,Zeiss Visucam 500,train
+REFUGE_n0071,train,0,Zeiss Visucam 500,train
+REFUGE_n0072,train,0,Zeiss Visucam 500,train
+REFUGE_n0073,test,0,Zeiss Visucam 500,train
+REFUGE_n0074,train,0,Zeiss Visucam 500,train
+REFUGE_n0075,validation,0,Zeiss Visucam 500,train
+REFUGE_n0076,validation,0,Zeiss Visucam 500,train
+REFUGE_n0077,test,0,Zeiss Visucam 500,train
+REFUGE_n0078,validation,0,Zeiss Visucam 500,train
+REFUGE_n0079,train,0,Zeiss Visucam 500,train
+REFUGE_n0080,validation,0,Zeiss Visucam 500,train
+REFUGE_n0081,validation,0,Zeiss Visucam 500,train
+REFUGE_n0082,train,0,Zeiss Visucam 500,train
+REFUGE_n0083,test,0,Zeiss Visucam 500,train
+REFUGE_n0084,validation,0,Zeiss Visucam 500,train
+REFUGE_n0085,train,0,Zeiss Visucam 500,train
+REFUGE_n0086,train,0,Zeiss Visucam 500,train
+REFUGE_n0087,train,0,Zeiss Visucam 500,train
+REFUGE_n0088,train,0,Zeiss Visucam 500,train
+REFUGE_n0089,test,0,Zeiss Visucam 500,train
+REFUGE_n0090,train,0,Zeiss Visucam 500,train
+REFUGE_n0091,test,0,Zeiss Visucam 500,train
+REFUGE_n0092,train,0,Zeiss Visucam 500,train
+REFUGE_n0093,validation,0,Zeiss Visucam 500,train
+REFUGE_n0094,train,0,Zeiss Visucam 500,train
+REFUGE_n0095,train,0,Zeiss Visucam 500,train
+REFUGE_n0096,test,0,Zeiss Visucam 500,train
+REFUGE_n0097,train,0,Zeiss Visucam 500,train
+REFUGE_n0098,train,0,Zeiss Visucam 500,train
+REFUGE_n0099,train,0,Zeiss Visucam 500,train
+REFUGE_n0100,train,0,Zeiss Visucam 500,train
+REFUGE_n0101,train,0,Zeiss Visucam 500,train
+REFUGE_n0102,test,0,Zeiss Visucam 500,train
+REFUGE_n0103,train,0,Zeiss Visucam 500,train
+REFUGE_n0104,validation,0,Zeiss Visucam 500,train
+REFUGE_n0105,test,0,Zeiss Visucam 500,train
+REFUGE_n0106,test,0,Zeiss Visucam 500,train
+REFUGE_n0107,test,0,Zeiss Visucam 500,train
+REFUGE_n0108,test,0,Zeiss Visucam 500,train
+REFUGE_n0109,train,0,Zeiss Visucam 500,train
+REFUGE_n0110,train,0,Zeiss Visucam 500,train
+REFUGE_n0111,validation,0,Zeiss Visucam 500,train
+REFUGE_n0112,train,0,Zeiss Visucam 500,train
+REFUGE_n0113,validation,0,Zeiss Visucam 500,train
+REFUGE_n0114,train,0,Zeiss Visucam 500,train
+REFUGE_n0115,train,0,Zeiss Visucam 500,train
+REFUGE_n0116,test,0,Zeiss Visucam 500,train
+REFUGE_n0117,train,0,Zeiss Visucam 500,train
+REFUGE_n0118,train,0,Zeiss Visucam 500,train
+REFUGE_n0119,train,0,Zeiss Visucam 500,train
+REFUGE_n0120,validation,0,Zeiss Visucam 500,train
+REFUGE_n0121,train,0,Zeiss Visucam 500,train
+REFUGE_n0122,train,0,Zeiss Visucam 500,train
+REFUGE_n0123,test,0,Zeiss Visucam 500,train
+REFUGE_n0124,train,0,Zeiss Visucam 500,train
+REFUGE_n0125,train,0,Zeiss Visucam 500,train
+REFUGE_n0126,test,0,Zeiss Visucam 500,train
+REFUGE_n0127,train,0,Zeiss Visucam 500,train
+REFUGE_n0128,train,0,Zeiss Visucam 500,train
+REFUGE_n0129,test,0,Zeiss Visucam 500,train
+REFUGE_n0130,train,0,Zeiss Visucam 500,train
+REFUGE_n0131,train,0,Zeiss Visucam 500,train
+REFUGE_n0132,train,0,Zeiss Visucam 500,train
+REFUGE_n0133,train,0,Zeiss Visucam 500,train
+REFUGE_n0134,train,0,Zeiss Visucam 500,train
+REFUGE_n0135,train,0,Zeiss Visucam 500,train
+REFUGE_n0136,train,0,Zeiss Visucam 500,train
+REFUGE_n0137,train,0,Zeiss Visucam 500,train
+REFUGE_n0138,train,0,Zeiss Visucam 500,train
+REFUGE_n0139,validation,0,Zeiss Visucam 500,train
+REFUGE_n0140,test,0,Zeiss Visucam 500,train
+REFUGE_n0141,train,0,Zeiss Visucam 500,train
+REFUGE_n0142,test,0,Zeiss Visucam 500,train
+REFUGE_n0143,train,0,Zeiss Visucam 500,train
+REFUGE_n0144,train,0,Zeiss Visucam 500,train
+REFUGE_n0145,train,0,Zeiss Visucam 500,train
+REFUGE_n0146,validation,0,Zeiss Visucam 500,train
+REFUGE_n0147,validation,0,Zeiss Visucam 500,train
+REFUGE_n0148,train,0,Zeiss Visucam 500,train
+REFUGE_n0149,test,0,Zeiss Visucam 500,train
+REFUGE_n0150,train,0,Zeiss Visucam 500,train
+REFUGE_n0151,test,0,Zeiss Visucam 500,train
+REFUGE_n0152,train,0,Zeiss Visucam 500,train
+REFUGE_n0153,test,0,Zeiss Visucam 500,train
+REFUGE_n0154,validation,0,Zeiss Visucam 500,train
+REFUGE_n0155,train,0,Zeiss Visucam 500,train
+REFUGE_n0156,train,0,Zeiss Visucam 500,train
+REFUGE_n0157,train,0,Zeiss Visucam 500,train
+REFUGE_n0158,validation,0,Zeiss Visucam 500,train
+REFUGE_n0159,train,0,Zeiss Visucam 500,train
+REFUGE_n0160,train,0,Zeiss Visucam 500,train
+REFUGE_n0161,validation,0,Zeiss Visucam 500,train
+REFUGE_n0162,validation,0,Zeiss Visucam 500,train
+REFUGE_n0163,validation,0,Zeiss Visucam 500,train
+REFUGE_n0164,train,0,Zeiss Visucam 500,train
+REFUGE_n0165,test,0,Zeiss Visucam 500,train
+REFUGE_n0166,train,0,Zeiss Visucam 500,train
+REFUGE_n0167,train,0,Zeiss Visucam 500,train
+REFUGE_n0168,validation,0,Zeiss Visucam 500,train
+REFUGE_n0169,validation,0,Zeiss Visucam 500,train
+REFUGE_n0170,train,0,Zeiss Visucam 500,train
+REFUGE_n0171,train,0,Zeiss Visucam 500,train
+REFUGE_n0172,train,0,Zeiss Visucam 500,train
+REFUGE_n0173,train,0,Zeiss Visucam 500,train
+REFUGE_n0174,test,0,Zeiss Visucam 500,train
+REFUGE_n0175,test,0,Zeiss Visucam 500,train
+REFUGE_n0176,train,0,Zeiss Visucam 500,train
+REFUGE_n0177,test,0,Zeiss Visucam 500,train
+REFUGE_n0178,train,0,Zeiss Visucam 500,train
+REFUGE_n0179,test,0,Zeiss Visucam 500,train
+REFUGE_n0180,train,0,Zeiss Visucam 500,train
+REFUGE_n0181,validation,0,Zeiss Visucam 500,train
+REFUGE_n0182,validation,0,Zeiss Visucam 500,train
+REFUGE_n0183,train,0,Zeiss Visucam 500,train
+REFUGE_n0184,validation,0,Zeiss Visucam 500,train
+REFUGE_n0185,validation,0,Zeiss Visucam 500,train
+REFUGE_n0186,train,0,Zeiss Visucam 500,train
+REFUGE_n0187,test,0,Zeiss Visucam 500,train
+REFUGE_n0188,train,0,Zeiss Visucam 500,train
+REFUGE_n0189,test,0,Zeiss Visucam 500,train
+REFUGE_n0190,validation,0,Zeiss Visucam 500,train
+REFUGE_n0191,train,0,Zeiss Visucam 500,train
+REFUGE_n0192,train,0,Zeiss Visucam 500,train
+REFUGE_n0193,validation,0,Zeiss Visucam 500,train
+REFUGE_n0194,train,0,Zeiss Visucam 500,train
+REFUGE_n0195,test,0,Zeiss Visucam 500,train
+REFUGE_n0196,train,0,Zeiss Visucam 500,train
+REFUGE_n0197,train,0,Zeiss Visucam 500,train
+REFUGE_n0198,train,0,Zeiss Visucam 500,train
+REFUGE_n0199,train,0,Zeiss Visucam 500,train
+REFUGE_n0200,validation,0,Zeiss Visucam 500,train
+REFUGE_n0201,train,0,Zeiss Visucam 500,train
+REFUGE_n0202,train,0,Zeiss Visucam 500,train
+REFUGE_n0203,train,0,Zeiss Visucam 500,train
+REFUGE_n0204,train,0,Zeiss Visucam 500,train
+REFUGE_n0205,test,0,Zeiss Visucam 500,train
+REFUGE_n0206,train,0,Zeiss Visucam 500,train
+REFUGE_n0207,train,0,Zeiss Visucam 500,train
+REFUGE_n0208,validation,0,Zeiss Visucam 500,train
+REFUGE_n0209,train,0,Zeiss Visucam 500,train
+REFUGE_n0210,train,0,Zeiss Visucam 500,train
+REFUGE_n0211,test,0,Zeiss Visucam 500,train
+REFUGE_n0212,train,0,Zeiss Visucam 500,train
+REFUGE_n0213,train,0,Zeiss Visucam 500,train
+REFUGE_n0214,validation,0,Zeiss Visucam 500,train
+REFUGE_n0215,train,0,Zeiss Visucam 500,train
+REFUGE_n0216,validation,0,Zeiss Visucam 500,train
+REFUGE_n0217,test,0,Zeiss Visucam 500,train
+REFUGE_n0218,train,0,Zeiss Visucam 500,train
+REFUGE_n0219,train,0,Zeiss Visucam 500,train
+REFUGE_n0220,train,0,Zeiss Visucam 500,train
+REFUGE_n0221,train,0,Zeiss Visucam 500,train
+REFUGE_n0222,validation,0,Zeiss Visucam 500,train
+REFUGE_n0223,validation,0,Zeiss Visucam 500,train
+REFUGE_n0224,test,0,Zeiss Visucam 500,train
+REFUGE_n0225,validation,0,Zeiss Visucam 500,train
+REFUGE_n0226,train,0,Zeiss Visucam 500,train
+REFUGE_n0227,train,0,Zeiss Visucam 500,train
+REFUGE_n0228,train,0,Zeiss Visucam 500,train
+REFUGE_n0229,train,0,Zeiss Visucam 500,train
+REFUGE_n0230,test,0,Zeiss Visucam 500,train
+REFUGE_n0231,train,0,Zeiss Visucam 500,train
+REFUGE_n0232,train,0,Zeiss Visucam 500,train
+REFUGE_n0233,validation,0,Zeiss Visucam 500,train
+REFUGE_n0234,train,0,Zeiss Visucam 500,train
+REFUGE_n0235,train,0,Zeiss Visucam 500,train
+REFUGE_n0236,train,0,Zeiss Visucam 500,train
+REFUGE_n0237,train,0,Zeiss Visucam 500,train
+REFUGE_n0238,train,0,Zeiss Visucam 500,train
+REFUGE_n0239,test,0,Zeiss Visucam 500,train
+REFUGE_n0240,train,0,Zeiss Visucam 500,train
+REFUGE_n0241,test,0,Zeiss Visucam 500,train
+REFUGE_n0242,train,0,Zeiss Visucam 500,train
+REFUGE_n0243,validation,0,Zeiss Visucam 500,train
+REFUGE_n0244,train,0,Zeiss Visucam 500,train
+REFUGE_n0245,test,0,Zeiss Visucam 500,train
+REFUGE_n0246,train,0,Zeiss Visucam 500,train
+REFUGE_n0247,train,0,Zeiss Visucam 500,train
+REFUGE_n0248,validation,0,Zeiss Visucam 500,train
+REFUGE_n0249,test,0,Zeiss Visucam 500,train
+REFUGE_n0250,test,0,Zeiss Visucam 500,train
+REFUGE_n0251,validation,0,Zeiss Visucam 500,train
+REFUGE_n0252,train,0,Zeiss Visucam 500,train
+REFUGE_n0253,validation,0,Zeiss Visucam 500,train
+REFUGE_n0254,test,0,Zeiss Visucam 500,train
+REFUGE_n0255,train,0,Zeiss Visucam 500,train
+REFUGE_n0256,train,0,Zeiss Visucam 500,train
+REFUGE_n0257,train,0,Zeiss Visucam 500,train
+REFUGE_n0258,test,0,Zeiss Visucam 500,train
+REFUGE_n0259,validation,0,Zeiss Visucam 500,train
+REFUGE_n0260,test,0,Zeiss Visucam 500,train
+REFUGE_n0261,train,0,Zeiss Visucam 500,train
+REFUGE_n0262,train,0,Zeiss Visucam 500,train
+REFUGE_n0263,train,0,Zeiss Visucam 500,train
+REFUGE_n0264,test,0,Zeiss Visucam 500,train
+REFUGE_n0265,train,0,Zeiss Visucam 500,train
+REFUGE_n0266,validation,0,Zeiss Visucam 500,train
+REFUGE_n0267,validation,0,Zeiss Visucam 500,train
+REFUGE_n0268,train,0,Zeiss Visucam 500,train
+REFUGE_n0269,train,0,Zeiss Visucam 500,train
+REFUGE_n0270,train,0,Zeiss Visucam 500,train
+REFUGE_n0271,train,0,Zeiss Visucam 500,train
+REFUGE_n0272,test,0,Zeiss Visucam 500,train
+REFUGE_n0273,test,0,Zeiss Visucam 500,train
+REFUGE_n0274,train,0,Zeiss Visucam 500,train
+REFUGE_n0275,train,0,Zeiss Visucam 500,train
+REFUGE_n0276,train,0,Zeiss Visucam 500,train
+REFUGE_n0277,train,0,Zeiss Visucam 500,train
+REFUGE_n0278,validation,0,Zeiss Visucam 500,train
+REFUGE_n0279,train,0,Zeiss Visucam 500,train
+REFUGE_n0280,test,0,Zeiss Visucam 500,train
+REFUGE_n0281,train,0,Zeiss Visucam 500,train
+REFUGE_n0282,train,0,Zeiss Visucam 500,train
+REFUGE_n0283,train,0,Zeiss Visucam 500,train
+REFUGE_n0284,train,0,Zeiss Visucam 500,train
+REFUGE_n0285,train,0,Zeiss Visucam 500,train
+REFUGE_n0286,train,0,Zeiss Visucam 500,train
+REFUGE_n0287,train,0,Zeiss Visucam 500,train
+REFUGE_n0288,validation,0,Zeiss Visucam 500,train
+REFUGE_n0289,train,0,Zeiss Visucam 500,train
+REFUGE_n0290,train,0,Zeiss Visucam 500,train
+REFUGE_n0291,train,0,Zeiss Visucam 500,train
+REFUGE_n0292,train,0,Zeiss Visucam 500,train
+REFUGE_n0293,validation,0,Zeiss Visucam 500,train
+REFUGE_n0294,test,0,Zeiss Visucam 500,train
+REFUGE_n0295,validation,0,Zeiss Visucam 500,train
+REFUGE_n0296,train,0,Zeiss Visucam 500,train
+REFUGE_n0297,test,0,Zeiss Visucam 500,train
+REFUGE_n0298,train,0,Zeiss Visucam 500,train
+REFUGE_n0299,test,0,Zeiss Visucam 500,train
+REFUGE_n0300,train,0,Zeiss Visucam 500,train
+REFUGE_n0301,train,0,Zeiss Visucam 500,train
+REFUGE_n0302,train,0,Zeiss Visucam 500,train
+REFUGE_n0303,train,0,Zeiss Visucam 500,train
+REFUGE_n0304,train,0,Zeiss Visucam 500,train
+REFUGE_n0305,test,0,Zeiss Visucam 500,train
+REFUGE_n0306,train,0,Zeiss Visucam 500,train
+REFUGE_n0307,train,0,Zeiss Visucam 500,train
+REFUGE_n0308,train,0,Zeiss Visucam 500,train
+REFUGE_n0309,train,0,Zeiss Visucam 500,train
+REFUGE_n0310,test,0,Zeiss Visucam 500,train
+REFUGE_n0311,validation,0,Zeiss Visucam 500,train
+REFUGE_n0312,validation,0,Zeiss Visucam 500,train
+REFUGE_n0313,train,0,Zeiss Visucam 500,train
+REFUGE_n0314,train,0,Zeiss Visucam 500,train
+REFUGE_n0315,train,0,Zeiss Visucam 500,train
+REFUGE_n0316,train,0,Zeiss Visucam 500,train
+REFUGE_n0317,validation,0,Zeiss Visucam 500,train
+REFUGE_n0318,validation,0,Zeiss Visucam 500,train
+REFUGE_n0319,train,0,Zeiss Visucam 500,train
+REFUGE_n0320,test,0,Zeiss Visucam 500,train
+REFUGE_n0321,train,0,Zeiss Visucam 500,train
+REFUGE_n0322,train,0,Zeiss Visucam 500,train
+REFUGE_n0323,test,0,Zeiss Visucam 500,train
+REFUGE_n0324,train,0,Zeiss Visucam 500,train
+REFUGE_n0325,train,0,Zeiss Visucam 500,train
+REFUGE_n0326,train,0,Zeiss Visucam 500,train
+REFUGE_n0327,train,0,Zeiss Visucam 500,train
+REFUGE_n0328,train,0,Zeiss Visucam 500,train
+REFUGE_n0329,train,0,Zeiss Visucam 500,train
+REFUGE_n0330,validation,0,Zeiss Visucam 500,train
+REFUGE_n0331,validation,0,Zeiss Visucam 500,train
+REFUGE_n0332,test,0,Zeiss Visucam 500,train
+REFUGE_n0333,train,0,Zeiss Visucam 500,train
+REFUGE_n0334,train,0,Zeiss Visucam 500,train
+REFUGE_n0335,validation,0,Zeiss Visucam 500,train
+REFUGE_n0336,test,0,Zeiss Visucam 500,train
+REFUGE_n0337,train,0,Zeiss Visucam 500,train
+REFUGE_n0338,train,0,Zeiss Visucam 500,train
+REFUGE_n0339,train,0,Zeiss Visucam 500,train
+REFUGE_n0340,test,0,Zeiss Visucam 500,train
+REFUGE_n0341,validation,0,Zeiss Visucam 500,train
+REFUGE_n0342,validation,0,Zeiss Visucam 500,train
+REFUGE_n0343,validation,0,Zeiss Visucam 500,train
+REFUGE_n0344,train,0,Zeiss Visucam 500,train
+REFUGE_n0345,train,0,Zeiss Visucam 500,train
+REFUGE_n0346,train,0,Zeiss Visucam 500,train
+REFUGE_n0347,train,0,Zeiss Visucam 500,train
+REFUGE_n0348,test,0,Zeiss Visucam 500,train
+REFUGE_n0349,train,0,Zeiss Visucam 500,train
+REFUGE_n0350,train,0,Zeiss Visucam 500,train
+REFUGE_n0351,train,0,Zeiss Visucam 500,train
+REFUGE_n0352,train,0,Zeiss Visucam 500,train
+REFUGE_n0353,train,0,Zeiss Visucam 500,train
+REFUGE_n0354,train,0,Zeiss Visucam 500,train
+REFUGE_n0355,train,0,Zeiss Visucam 500,train
+REFUGE_n0356,validation,0,Zeiss Visucam 500,train
+REFUGE_n0357,train,0,Zeiss Visucam 500,train
+REFUGE_n0358,train,0,Zeiss Visucam 500,train
+REFUGE_n0359,test,0,Zeiss Visucam 500,train
+REFUGE_n0360,train,0,Zeiss Visucam 500,train
+REFUGE_T0001,train,0,Canon CR-2,test
+REFUGE_T0002,train,0,Canon CR-2,test
+REFUGE_T0003,test,0,Canon CR-2,test
+REFUGE_T0004,test,0,Canon CR-2,test
+REFUGE_T0005,test,0,Canon CR-2,test
+REFUGE_T0006,test,0,Canon CR-2,test
+REFUGE_T0007,train,0,Canon CR-2,test
+REFUGE_T0008,train,0,Canon CR-2,test
+REFUGE_T0009,validation,0,Canon CR-2,test
+REFUGE_T0010,validation,1,Canon CR-2,test
+REFUGE_T0011,train,0,Canon CR-2,test
+REFUGE_T0012,validation,0,Canon CR-2,test
+REFUGE_T0013,train,0,Canon CR-2,test
+REFUGE_T0014,train,0,Canon CR-2,test
+REFUGE_T0015,train,0,Canon CR-2,test
+REFUGE_T0016,train,0,Canon CR-2,test
+REFUGE_T0017,train,1,Canon CR-2,test
+REFUGE_T0018,test,0,Canon CR-2,test
+REFUGE_T0019,validation,0,Canon CR-2,test
+REFUGE_T0020,train,0,Canon CR-2,test
+REFUGE_T0021,validation,0,Canon CR-2,test
+REFUGE_T0022,train,0,Canon CR-2,test
+REFUGE_T0023,train,0,Canon CR-2,test
+REFUGE_T0024,train,0,Canon CR-2,test
+REFUGE_T0025,train,0,Canon CR-2,test
+REFUGE_T0026,train,0,Canon CR-2,test
+REFUGE_T0027,validation,0,Canon CR-2,test
+REFUGE_T0028,test,1,Canon CR-2,test
+REFUGE_T0029,train,0,Canon CR-2,test
+REFUGE_T0030,train,0,Canon CR-2,test
+REFUGE_T0031,validation,1,Canon CR-2,test
+REFUGE_T0032,test,0,Canon CR-2,test
+REFUGE_T0033,test,0,Canon CR-2,test
+REFUGE_T0034,validation,0,Canon CR-2,test
+REFUGE_T0035,train,0,Canon CR-2,test
+REFUGE_T0036,train,0,Canon CR-2,test
+REFUGE_T0037,validation,0,Canon CR-2,test
+REFUGE_T0038,validation,0,Canon CR-2,test
+REFUGE_T0039,test,0,Canon CR-2,test
+REFUGE_T0040,train,0,Canon CR-2,test
+REFUGE_T0041,test,0,Canon CR-2,test
+REFUGE_T0042,train,0,Canon CR-2,test
+REFUGE_T0043,validation,0,Canon CR-2,test
+REFUGE_T0044,validation,0,Canon CR-2,test
+REFUGE_T0045,train,0,Canon CR-2,test
+REFUGE_T0046,train,0,Canon CR-2,test
+REFUGE_T0047,train,0,Canon CR-2,test
+REFUGE_T0048,train,0,Canon CR-2,test
+REFUGE_T0049,train,1,Canon CR-2,test
+REFUGE_T0050,train,0,Canon CR-2,test
+REFUGE_T0051,train,1,Canon CR-2,test
+REFUGE_T0052,train,0,Canon CR-2,test
+REFUGE_T0053,test,1,Canon CR-2,test
+REFUGE_T0054,train,0,Canon CR-2,test
+REFUGE_T0055,validation,0,Canon CR-2,test
+REFUGE_T0056,train,0,Canon CR-2,test
+REFUGE_T0057,train,0,Canon CR-2,test
+REFUGE_T0058,validation,0,Canon CR-2,test
+REFUGE_T0059,validation,1,Canon CR-2,test
+REFUGE_T0060,train,0,Canon CR-2,test
+REFUGE_T0061,validation,0,Canon CR-2,test
+REFUGE_T0062,train,0,Canon CR-2,test
+REFUGE_T0063,train,1,Canon CR-2,test
+REFUGE_T0064,train,0,Canon CR-2,test
+REFUGE_T0065,train,0,Canon CR-2,test
+REFUGE_T0066,validation,0,Canon CR-2,test
+REFUGE_T0067,train,0,Canon CR-2,test
+REFUGE_T0068,train,0,Canon CR-2,test
+REFUGE_T0069,train,0,Canon CR-2,test
+REFUGE_T0070,train,0,Canon CR-2,test
+REFUGE_T0071,validation,0,Canon CR-2,test
+REFUGE_T0072,test,0,Canon CR-2,test
+REFUGE_T0073,validation,0,Canon CR-2,test
+REFUGE_T0074,validation,0,Canon CR-2,test
+REFUGE_T0075,validation,0,Canon CR-2,test
+REFUGE_T0076,test,0,Canon CR-2,test
+REFUGE_T0077,train,0,Canon CR-2,test
+REFUGE_T0078,test,0,Canon CR-2,test
+REFUGE_T0079,validation,0,Canon CR-2,test
+REFUGE_T0080,validation,0,Canon CR-2,test
+REFUGE_T0081,train,0,Canon CR-2,test
+REFUGE_T0082,train,0,Canon CR-2,test
+REFUGE_T0083,train,0,Canon CR-2,test
+REFUGE_T0084,train,0,Canon CR-2,test
+REFUGE_T0085,train,0,Canon CR-2,test
+REFUGE_T0086,train,0,Canon CR-2,test
+REFUGE_T0087,train,0,Canon CR-2,test
+REFUGE_T0088,test,0,Canon CR-2,test
+REFUGE_T0089,train,0,Canon CR-2,test
+REFUGE_T0090,test,0,Canon CR-2,test
+REFUGE_T0091,test,0,Canon CR-2,test
+REFUGE_T0092,train,0,Canon CR-2,test
+REFUGE_T0093,validation,0,Canon CR-2,test
+REFUGE_T0094,train,1,Canon CR-2,test
+REFUGE_T0095,validation,0,Canon CR-2,test
+REFUGE_T0096,train,0,Canon CR-2,test
+REFUGE_T0097,validation,0,Canon CR-2,test
+REFUGE_T0098,validation,0,Canon CR-2,test
+REFUGE_T0099,test,0,Canon CR-2,test
+REFUGE_T0100,test,0,Canon CR-2,test
+REFUGE_T0101,train,0,Canon CR-2,test
+REFUGE_T0102,test,0,Canon CR-2,test
+REFUGE_T0103,train,0,Canon CR-2,test
+REFUGE_T0104,test,0,Canon CR-2,test
+REFUGE_T0105,test,0,Canon CR-2,test
+REFUGE_T0106,train,0,Canon CR-2,test
+REFUGE_T0107,train,0,Canon CR-2,test
+REFUGE_T0108,validation,0,Canon CR-2,test
+REFUGE_T0109,test,0,Canon CR-2,test
+REFUGE_T0110,train,0,Canon CR-2,test
+REFUGE_T0111,train,0,Canon CR-2,test
+REFUGE_T0112,train,0,Canon CR-2,test
+REFUGE_T0113,train,0,Canon CR-2,test
+REFUGE_T0114,validation,0,Canon CR-2,test
+REFUGE_T0115,train,0,Canon CR-2,test
+REFUGE_T0116,train,1,Canon CR-2,test
+REFUGE_T0117,train,0,Canon CR-2,test
+REFUGE_T0118,test,0,Canon CR-2,test
+REFUGE_T0119,test,0,Canon CR-2,test
+REFUGE_T0120,train,0,Canon CR-2,test
+REFUGE_T0121,train,0,Canon CR-2,test
+REFUGE_T0122,train,0,Canon CR-2,test
+REFUGE_T0123,test,0,Canon CR-2,test
+REFUGE_T0124,train,0,Canon CR-2,test
+REFUGE_T0125,test,0,Canon CR-2,test
+REFUGE_T0126,train,0,Canon CR-2,test
+REFUGE_T0127,test,0,Canon CR-2,test
+REFUGE_T0128,train,0,Canon CR-2,test
+REFUGE_T0129,train,0,Canon CR-2,test
+REFUGE_T0130,train,0,Canon CR-2,test
+REFUGE_T0131,test,1,Canon CR-2,test
+REFUGE_T0132,train,0,Canon CR-2,test
+REFUGE_T0133,train,0,Canon CR-2,test
+REFUGE_T0134,train,0,Canon CR-2,test
+REFUGE_T0135,train,0,Canon CR-2,test
+REFUGE_T0136,validation,0,Canon CR-2,test
+REFUGE_T0137,train,0,Canon CR-2,test
+REFUGE_T0138,validation,0,Canon CR-2,test
+REFUGE_T0139,train,0,Canon CR-2,test
+REFUGE_T0140,validation,0,Canon CR-2,test
+REFUGE_T0141,test,0,Canon CR-2,test
+REFUGE_T0142,test,0,Canon CR-2,test
+REFUGE_T0143,train,0,Canon CR-2,test
+REFUGE_T0144,validation,0,Canon CR-2,test
+REFUGE_T0145,train,0,Canon CR-2,test
+REFUGE_T0146,train,0,Canon CR-2,test
+REFUGE_T0147,train,1,Canon CR-2,test
+REFUGE_T0148,test,0,Canon CR-2,test
+REFUGE_T0149,test,0,Canon CR-2,test
+REFUGE_T0150,train,0,Canon CR-2,test
+REFUGE_T0151,train,0,Canon CR-2,test
+REFUGE_T0152,train,0,Canon CR-2,test
+REFUGE_T0153,train,0,Canon CR-2,test
+REFUGE_T0154,test,0,Canon CR-2,test
+REFUGE_T0155,train,1,Canon CR-2,test
+REFUGE_T0156,validation,0,Canon CR-2,test
+REFUGE_T0157,train,0,Canon CR-2,test
+REFUGE_T0158,train,0,Canon CR-2,test
+REFUGE_T0159,validation,0,Canon CR-2,test
+REFUGE_T0160,train,0,Canon CR-2,test
+REFUGE_T0161,train,0,Canon CR-2,test
+REFUGE_T0162,test,0,Canon CR-2,test
+REFUGE_T0163,train,0,Canon CR-2,test
+REFUGE_T0164,train,0,Canon CR-2,test
+REFUGE_T0165,train,0,Canon CR-2,test
+REFUGE_T0166,train,0,Canon CR-2,test
+REFUGE_T0167,validation,0,Canon CR-2,test
+REFUGE_T0168,test,0,Canon CR-2,test
+REFUGE_T0169,validation,0,Canon CR-2,test
+REFUGE_T0170,train,0,Canon CR-2,test
+REFUGE_T0171,train,0,Canon CR-2,test
+REFUGE_T0172,validation,0,Canon CR-2,test
+REFUGE_T0173,validation,0,Canon CR-2,test
+REFUGE_T0174,validation,0,Canon CR-2,test
+REFUGE_T0175,train,0,Canon CR-2,test
+REFUGE_T0176,train,1,Canon CR-2,test
+REFUGE_T0177,train,0,Canon CR-2,test
+REFUGE_T0178,train,0,Canon CR-2,test
+REFUGE_T0179,train,0,Canon CR-2,test
+REFUGE_T0180,train,0,Canon CR-2,test
+REFUGE_T0181,train,0,Canon CR-2,test
+REFUGE_T0182,train,0,Canon CR-2,test
+REFUGE_T0183,train,0,Canon CR-2,test
+REFUGE_T0184,validation,0,Canon CR-2,test
+REFUGE_T0185,train,0,Canon CR-2,test
+REFUGE_T0186,train,0,Canon CR-2,test
+REFUGE_T0187,train,0,Canon CR-2,test
+REFUGE_T0188,validation,1,Canon CR-2,test
+REFUGE_T0189,test,0,Canon CR-2,test
+REFUGE_T0190,train,0,Canon CR-2,test
+REFUGE_T0191,train,0,Canon CR-2,test
+REFUGE_T0192,test,0,Canon CR-2,test
+REFUGE_T0193,train,0,Canon CR-2,test
+REFUGE_T0194,validation,0,Canon CR-2,test
+REFUGE_T0195,test,0,Canon CR-2,test
+REFUGE_T0196,test,0,Canon CR-2,test
+REFUGE_T0197,train,0,Canon CR-2,test
+REFUGE_T0198,train,0,Canon CR-2,test
+REFUGE_T0199,train,0,Canon CR-2,test
+REFUGE_T0200,validation,0,Canon CR-2,test
+REFUGE_T0201,train,1,Canon CR-2,test
+REFUGE_T0202,train,0,Canon CR-2,test
+REFUGE_T0203,train,0,Canon CR-2,test
+REFUGE_T0204,test,0,Canon CR-2,test
+REFUGE_T0205,validation,0,Canon CR-2,test
+REFUGE_T0206,test,0,Canon CR-2,test
+REFUGE_T0207,train,0,Canon CR-2,test
+REFUGE_T0208,train,0,Canon CR-2,test
+REFUGE_T0209,train,0,Canon CR-2,test
+REFUGE_T0210,validation,0,Canon CR-2,test
+REFUGE_T0211,train,0,Canon CR-2,test
+REFUGE_T0212,train,1,Canon CR-2,test
+REFUGE_T0213,test,0,Canon CR-2,test
+REFUGE_T0214,train,0,Canon CR-2,test
+REFUGE_T0215,train,0,Canon CR-2,test
+REFUGE_T0216,train,0,Canon CR-2,test
+REFUGE_T0217,test,0,Canon CR-2,test
+REFUGE_T0218,test,0,Canon CR-2,test
+REFUGE_T0219,train,0,Canon CR-2,test
+REFUGE_T0220,train,0,Canon CR-2,test
+REFUGE_T0221,train,0,Canon CR-2,test
+REFUGE_T0222,train,0,Canon CR-2,test
+REFUGE_T0223,validation,1,Canon CR-2,test
+REFUGE_T0224,train,0,Canon CR-2,test
+REFUGE_T0225,train,0,Canon CR-2,test
+REFUGE_T0226,train,0,Canon CR-2,test
+REFUGE_T0227,train,0,Canon CR-2,test
+REFUGE_T0228,train,0,Canon CR-2,test
+REFUGE_T0229,train,0,Canon CR-2,test
+REFUGE_T0230,validation,0,Canon CR-2,test
+REFUGE_T0231,validation,0,Canon CR-2,test
+REFUGE_T0232,validation,0,Canon CR-2,test
+REFUGE_T0233,train,0,Canon CR-2,test
+REFUGE_T0234,train,1,Canon CR-2,test
+REFUGE_T0235,test,0,Canon CR-2,test
+REFUGE_T0236,train,0,Canon CR-2,test
+REFUGE_T0237,validation,0,Canon CR-2,test
+REFUGE_T0238,test,0,Canon CR-2,test
+REFUGE_T0239,train,0,Canon CR-2,test
+REFUGE_T0240,validation,1,Canon CR-2,test
+REFUGE_T0241,test,0,Canon CR-2,test
+REFUGE_T0242,test,0,Canon CR-2,test
+REFUGE_T0243,train,0,Canon CR-2,test
+REFUGE_T0244,validation,0,Canon CR-2,test
+REFUGE_T0245,train,0,Canon CR-2,test
+REFUGE_T0246,train,0,Canon CR-2,test
+REFUGE_T0247,validation,0,Canon CR-2,test
+REFUGE_T0248,test,0,Canon CR-2,test
+REFUGE_T0249,train,0,Canon CR-2,test
+REFUGE_T0250,train,1,Canon CR-2,test
+REFUGE_T0251,train,0,Canon CR-2,test
+REFUGE_T0252,test,0,Canon CR-2,test
+REFUGE_T0253,train,0,Canon CR-2,test
+REFUGE_T0254,validation,0,Canon CR-2,test
+REFUGE_T0255,train,0,Canon CR-2,test
+REFUGE_T0256,train,0,Canon CR-2,test
+REFUGE_T0257,validation,0,Canon CR-2,test
+REFUGE_T0258,train,0,Canon CR-2,test
+REFUGE_T0259,train,0,Canon CR-2,test
+REFUGE_T0260,train,0,Canon CR-2,test
+REFUGE_T0261,train,0,Canon CR-2,test
+REFUGE_T0262,validation,0,Canon CR-2,test
+REFUGE_T0263,test,1,Canon CR-2,test
+REFUGE_T0264,train,0,Canon CR-2,test
+REFUGE_T0265,train,0,Canon CR-2,test
+REFUGE_T0266,train,0,Canon CR-2,test
+REFUGE_T0267,train,1,Canon CR-2,test
+REFUGE_T0268,validation,0,Canon CR-2,test
+REFUGE_T0269,test,0,Canon CR-2,test
+REFUGE_T0270,train,0,Canon CR-2,test
+REFUGE_T0271,test,1,Canon CR-2,test
+REFUGE_T0272,train,0,Canon CR-2,test
+REFUGE_T0273,test,0,Canon CR-2,test
+REFUGE_T0274,train,0,Canon CR-2,test
+REFUGE_T0275,train,0,Canon CR-2,test
+REFUGE_T0276,validation,0,Canon CR-2,test
+REFUGE_T0277,test,0,Canon CR-2,test
+REFUGE_T0278,validation,0,Canon CR-2,test
+REFUGE_T0279,train,0,Canon CR-2,test
+REFUGE_T0280,test,0,Canon CR-2,test
+REFUGE_T0281,test,0,Canon CR-2,test
+REFUGE_T0282,train,0,Canon CR-2,test
+REFUGE_T0283,test,0,Canon CR-2,test
+REFUGE_T0284,test,0,Canon CR-2,test
+REFUGE_T0285,train,0,Canon CR-2,test
+REFUGE_T0286,train,0,Canon CR-2,test
+REFUGE_T0287,train,0,Canon CR-2,test
+REFUGE_T0288,train,0,Canon CR-2,test
+REFUGE_T0289,validation,0,Canon CR-2,test
+REFUGE_T0290,train,0,Canon CR-2,test
+REFUGE_T0291,train,0,Canon CR-2,test
+REFUGE_T0292,test,0,Canon CR-2,test
+REFUGE_T0293,train,0,Canon CR-2,test
+REFUGE_T0294,train,0,Canon CR-2,test
+REFUGE_T0295,train,1,Canon CR-2,test
+REFUGE_T0296,train,0,Canon CR-2,test
+REFUGE_T0297,train,0,Canon CR-2,test
+REFUGE_T0298,train,0,Canon CR-2,test
+REFUGE_T0299,train,0,Canon CR-2,test
+REFUGE_T0300,train,0,Canon CR-2,test
+REFUGE_T0301,train,0,Canon CR-2,test
+REFUGE_T0302,train,0,Canon CR-2,test
+REFUGE_T0303,train,0,Canon CR-2,test
+REFUGE_T0304,validation,1,Canon CR-2,test
+REFUGE_T0305,train,0,Canon CR-2,test
+REFUGE_T0306,train,1,Canon CR-2,test
+REFUGE_T0307,train,0,Canon CR-2,test
+REFUGE_T0308,train,0,Canon CR-2,test
+REFUGE_T0309,validation,0,Canon CR-2,test
+REFUGE_T0310,train,1,Canon CR-2,test
+REFUGE_T0311,train,0,Canon CR-2,test
+REFUGE_T0312,validation,0,Canon CR-2,test
+REFUGE_T0313,train,0,Canon CR-2,test
+REFUGE_T0314,test,0,Canon CR-2,test
+REFUGE_T0315,validation,1,Canon CR-2,test
+REFUGE_T0316,train,0,Canon CR-2,test
+REFUGE_T0317,train,0,Canon CR-2,test
+REFUGE_T0318,train,0,Canon CR-2,test
+REFUGE_T0319,train,0,Canon CR-2,test
+REFUGE_T0320,train,1,Canon CR-2,test
+REFUGE_T0321,train,0,Canon CR-2,test
+REFUGE_T0322,train,1,Canon CR-2,test
+REFUGE_T0323,validation,0,Canon CR-2,test
+REFUGE_T0324,test,0,Canon CR-2,test
+REFUGE_T0325,train,0,Canon CR-2,test
+REFUGE_T0326,train,0,Canon CR-2,test
+REFUGE_T0327,train,0,Canon CR-2,test
+REFUGE_T0328,train,0,Canon CR-2,test
+REFUGE_T0329,train,0,Canon CR-2,test
+REFUGE_T0330,validation,0,Canon CR-2,test
+REFUGE_T0331,test,0,Canon CR-2,test
+REFUGE_T0332,validation,0,Canon CR-2,test
+REFUGE_T0333,train,0,Canon CR-2,test
+REFUGE_T0334,train,0,Canon CR-2,test
+REFUGE_T0335,train,0,Canon CR-2,test
+REFUGE_T0336,train,0,Canon CR-2,test
+REFUGE_T0337,validation,0,Canon CR-2,test
+REFUGE_T0338,train,0,Canon CR-2,test
+REFUGE_T0339,test,0,Canon CR-2,test
+REFUGE_T0340,train,0,Canon CR-2,test
+REFUGE_T0341,train,0,Canon CR-2,test
+REFUGE_T0342,train,1,Canon CR-2,test
+REFUGE_T0343,test,0,Canon CR-2,test
+REFUGE_T0344,train,0,Canon CR-2,test
+REFUGE_T0345,train,0,Canon CR-2,test
+REFUGE_T0346,test,1,Canon CR-2,test
+REFUGE_T0347,test,0,Canon CR-2,test
+REFUGE_T0348,train,0,Canon CR-2,test
+REFUGE_T0349,train,0,Canon CR-2,test
+REFUGE_T0350,train,0,Canon CR-2,test
+REFUGE_T0351,validation,0,Canon CR-2,test
+REFUGE_T0352,test,0,Canon CR-2,test
+REFUGE_T0353,train,0,Canon CR-2,test
+REFUGE_T0354,train,0,Canon CR-2,test
+REFUGE_T0355,train,0,Canon CR-2,test
+REFUGE_T0356,train,0,Canon CR-2,test
+REFUGE_T0357,train,0,Canon CR-2,test
+REFUGE_T0358,test,0,Canon CR-2,test
+REFUGE_T0359,train,0,Canon CR-2,test
+REFUGE_T0360,train,1,Canon CR-2,test
+REFUGE_T0361,validation,0,Canon CR-2,test
+REFUGE_T0362,validation,0,Canon CR-2,test
+REFUGE_T0363,train,1,Canon CR-2,test
+REFUGE_T0364,train,0,Canon CR-2,test
+REFUGE_T0365,validation,0,Canon CR-2,test
+REFUGE_T0366,train,0,Canon CR-2,test
+REFUGE_T0367,train,0,Canon CR-2,test
+REFUGE_T0368,train,1,Canon CR-2,test
+REFUGE_T0369,validation,0,Canon CR-2,test
+REFUGE_T0370,test,1,Canon CR-2,test
+REFUGE_T0371,train,1,Canon CR-2,test
+REFUGE_T0372,validation,0,Canon CR-2,test
+REFUGE_T0373,test,0,Canon CR-2,test
+REFUGE_T0374,test,0,Canon CR-2,test
+REFUGE_T0375,train,0,Canon CR-2,test
+REFUGE_T0376,train,0,Canon CR-2,test
+REFUGE_T0377,train,0,Canon CR-2,test
+REFUGE_T0378,train,0,Canon CR-2,test
+REFUGE_T0379,test,0,Canon CR-2,test
+REFUGE_T0380,train,0,Canon CR-2,test
+REFUGE_T0381,train,0,Canon CR-2,test
+REFUGE_T0382,validation,0,Canon CR-2,test
+REFUGE_T0383,test,0,Canon CR-2,test
+REFUGE_T0384,test,0,Canon CR-2,test
+REFUGE_T0385,validation,0,Canon CR-2,test
+REFUGE_T0386,train,0,Canon CR-2,test
+REFUGE_T0387,test,0,Canon CR-2,test
+REFUGE_T0388,train,0,Canon CR-2,test
+REFUGE_T0389,train,0,Canon CR-2,test
+REFUGE_T0390,train,0,Canon CR-2,test
+REFUGE_T0391,train,0,Canon CR-2,test
+REFUGE_T0392,validation,0,Canon CR-2,test
+REFUGE_T0393,train,0,Canon CR-2,test
+REFUGE_T0394,validation,0,Canon CR-2,test
+REFUGE_T0395,train,0,Canon CR-2,test
+REFUGE_T0396,test,0,Canon CR-2,test
+REFUGE_T0397,test,1,Canon CR-2,test
+REFUGE_T0398,train,0,Canon CR-2,test
+REFUGE_T0399,validation,0,Canon CR-2,test
+REFUGE_T0400,test,0,Canon CR-2,test
