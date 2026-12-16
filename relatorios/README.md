@@ -21,7 +21,8 @@
 | [12_parametros_e_funcionamento.md](12_parametros_e_funcionamento.md) | Consultar parâmetros atuais, funções e regras de decisão dos filtros. |
 | [16_resultados_tres_sementes.md](16_resultados_tres_sementes.md) | Sementes 42, 43 e 44 na GPU; as três políticas empatam. |
 | [17_recorte_disco_glaucoma.md](17_recorte_disco_glaucoma.md) | Decisão D11: recorte do disco em duas etapas. |
-| [18_resultados_recorte_disco.md](18_resultados_recorte_disco.md) | **Resultado mais recente:** recorte do disco sem ganho no Gondar; rótulos da validação do REFUGE incorretos; divisão v2. |
+| [18_resultados_recorte_disco.md](18_resultados_recorte_disco.md) | recorte do disco sem ganho no Gondar; rótulos da validação do REFUGE incorretos; divisão v2. |
+| [19_multibase_arquiteturas.md](19_multibase_arquiteturas.md) | **Resultado mais recente:** COMMON × HYBRID × ALWAYS3 em sete bases públicas; HYBRID tem o melhor custo-benefício; recorte do disco não se paga. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 
