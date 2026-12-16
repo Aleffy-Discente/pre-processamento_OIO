@@ -1,0 +1,74 @@
+{
+  "dataset_root": "C:/Users/aleff/Downloads/COMPET/dataset",
+  "tasks": [
+    "glaucoma",
+    "rdr",
+    "amd"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "split_seed": 20261216,
+  "policies": {
+    "glaucoma": [
+      "COMMON",
+      "HYBRID",
+      "ALWAYS3",
+      "COMMON_DISCO",
+      "HYBRID_DISCO",
+      "ALWAYS3_DISCO"
+    ],
+    "rdr": [
+      "COMMON",
+      "HYBRID",
+      "ALWAYS3"
+    ],
+    "amd": [
+      "COMMON",
+      "HYBRID",
+      "ALWAYS3"
+    ]
+  },
+  "bases": {
+    "glaucoma": [
+      "REFUGE",
+      "ORIGA",
+      "G1020",
+      "PAPILA"
+    ],
+    "rdr": [
+      "IDRiD",
+      "Messidor2"
+    ],
+    "amd": [
+      "ADAM"
+    ]
+  },
+  "output_root": "results/multibase/v1",
+  "input_size": 224,
+  "batch_size": 16,
+  "epochs": 15,
+  "patience": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "num_workers": 0,
+  "sensitivity_targets": [
+    0.9,
+    0.95,
+    0.98,
+    1.0
+  ],
+  "primary_target": 0.95,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261215,
+  "cache_dir": "data/processed/multibase",
+  "note": "Cada base e o teste uma vez. REFUGE: a validacao oficial tem rotulo de glaucoma errado no labels.csv (relatorio 18); por isso e descartada (exclude_splits). rdr = retinopatia referivel (grau >= 2).",
+  "exclude_splits": {
+    "REFUGE": [
+      "val"
+    ]
+  }
+}
