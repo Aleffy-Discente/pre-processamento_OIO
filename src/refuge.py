@@ -1,6 +1,7 @@
 """Leitura do REFUGE local (labels.csv harmonizado pela equipe).
 
-Estrutura esperada: ``images/{train,val,test}/{images,mask}/<nome>``; mascara
+Estruturas aceitas: ``images/{train,val,test}/{images,mask}/<nome>`` ou ``images/<nome>``
+(pasta unica, mascaras opcionais em ``masks/``); mascara
 0 = escavacao, 128 = disco, 255 = fundo. Rotulo de glaucoma clinico.
 """
 from __future__ import annotations
@@ -19,11 +20,15 @@ def read_refuge(root: Path) -> pd.DataFrame:
     rows = []
     for r in labels.itertuples(index=False):
         sub = 'val' if r.orig_split in ('val', 'validation') else r.orig_split
-        image = root / 'images' / sub / 'images' / r.orig_name
-        if not image.is_file():
-            raise FileNotFoundError(image)
+        candidates = [root / 'images' / sub / 'images' / r.orig_name, root / 'images' / r.orig_name]
+        if isinstance(getattr(r, 'file', None), str):
+            candidates.append(root / r.file)
+        image = next((c for c in candidates if c.is_file()), None)
+        if image is None:
+            raise FileNotFoundError(candidates[0])
         stem = Path(r.orig_name).stem
         masks = [root / 'images' / sub / 'mask' / f'{stem}{ext}' for ext in ('.bmp', '.png')]
+        masks += [root / 'masks' / f'{stem}{ext}' for ext in ('.bmp', '.png')]
         mask = next((m for m in masks if m.is_file()), None)
         rows.append(dict(image_id=r.image_id, path=str(image), mask_path=str(mask) if mask else '',
                          split=SPLITS[r.orig_split], glaucoma=int(r.glaucoma), camera=r.camera))
