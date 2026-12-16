@@ -209,13 +209,22 @@ def train_binary(root, cfg_bin: dict, policy: str, seed: int, frame: pd.DataFram
     return pd.concat(rows, ignore_index=True)
 
 
+def usable_policies(policies, frame: pd.DataFrame) -> list:
+    """Tira as politicas que dependem das mascaras quando a base nao as tem."""
+    has_masks = bool((frame['mask_path'].astype(str) != '').all())
+    keep = [p for p in policies if has_masks or p not in (MASK_POLICY, CDR_POLICY)]
+    if len(keep) < len(policies):
+        print('Sem mascaras: ignorando ' + ', '.join(p for p in policies if p not in keep), flush=True)
+    return keep
+
+
 def run_study(root, cfg_bin: dict, frame: pd.DataFrame, policies=None, seeds=None) -> Path:
     from .training_environment import TrainingEnvironmentLog
     root = Path(root)
     out = Path(cfg_bin['output_root'])
     out = out if out.is_absolute() else root / out
     out.mkdir(parents=True, exist_ok=True)
-    policies = list(policies or cfg_bin['policies'])
+    policies = usable_policies(list(policies or cfg_bin['policies']), frame)
     seeds = [int(s) for s in (seeds or cfg_bin['seeds'])]
     preds = []
     with TrainingEnvironmentLog(out, label='glaucoma_binario', seeds=seeds, policies=policies):

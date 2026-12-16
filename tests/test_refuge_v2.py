@@ -46,6 +46,31 @@ class DropValidationTest(unittest.TestCase):
         self.assertNotIn('validation', set(out.split_original))
 
 
+class FlatLayoutTests(unittest.TestCase):
+    def test_flat_folder_without_masks(self):
+        from src.refuge import read_refuge
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'images').mkdir()
+            rows = []
+            for name, split, g in [('g0001.jpg', 'train', 1), ('V0001.jpg', 'val', 0), ('T0001.jpg', 'test', 0)]:
+                cv2.imwrite(str(root / 'images' / name), np.zeros((8, 8, 3), np.uint8))
+                rows.append(dict(image_id='REFUGE_' + name[:-4], file='images/' + name, orig_split=split,
+                                 orig_name=name, camera='c', glaucoma=g))
+            pd.DataFrame(rows).to_csv(root / 'labels.csv', index=False)
+            f = read_refuge(root)
+        self.assertEqual(list(f.split), ['train', 'validation', 'test'])
+        self.assertTrue((f.mask_path == '').all())
+        self.assertTrue(f.path.str.endswith('.jpg').all())
+
+    def test_mask_policies_skipped_without_masks(self):
+        from src.glaucoma_binary import usable_policies
+        f = pd.DataFrame(dict(mask_path=['', '']))
+        self.assertEqual(usable_policies(['VCDR_MASCARA', 'COMMON', 'DISCO_MASCARA'], f), ['COMMON'])
+        f = pd.DataFrame(dict(mask_path=['a.png', 'b.png']))
+        self.assertEqual(usable_policies(['VCDR_MASCARA', 'COMMON'], f), ['VCDR_MASCARA', 'COMMON'])
+
+
 class CdrTests(unittest.TestCase):
     def test_vertical_cdr(self):
         from src.refuge import vertical_cdr
