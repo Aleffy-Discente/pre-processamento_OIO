@@ -83,7 +83,7 @@ MASK_POLICY = 'DISCO_MASCARA'   # recorte com o disco da mascara do especialista
 CDR_POLICY = 'VCDR_MASCARA'     # razao vertical escavacao/disco da mascara, sem treino
 
 
-def render_view(rgb, cfg, policy: str, size: int, disc=None) -> np.ndarray:
+def render_view(rgb, cfg, policy: str, size: int, disc=None, profile: str = 'glaucoma') -> np.ndarray:
     """Vista de glaucoma da politica: COMMON = imagem inteira; *_DISCO = recorte do disco detectado;
     DISCO_MASCARA = recorte centrado no disco dado (da mascara), mesmos parametros do recorte."""
     if policy == MASK_POLICY:
@@ -96,7 +96,7 @@ def render_view(rgb, cfg, policy: str, size: int, disc=None) -> np.ndarray:
     else:
         from .disc_policies import evaluate_disc_policy
         _, outputs, _, _ = evaluate_disc_policy(rgb, cfg, policy)
-        img = next(o['image'] for o in outputs if o['profile'] == 'glaucoma')
+        img = next(o['image'] for o in outputs if o['profile'] == profile)
     interp = cv2.INTER_AREA if max(img.shape[:2]) > size else cv2.INTER_LINEAR
     return np.ascontiguousarray(cv2.resize(img, (size, size), interpolation=interp)).astype(np.uint8)
 
@@ -129,9 +129,10 @@ def create_model(seed: int, pretrained: str):
     return net
 
 
-def _views(root, cfg, frame, policy, size, cache_dir):
+def _views(root, cfg, frame, policy, size, cache_dir, profile='glaucoma'):
     from .data import read_rgb
-    cache = Path(cache_dir) / policy / str(size)
+    name = policy if profile == 'glaucoma' else f'{policy}_{profile}'
+    cache = Path(cache_dir) / name / str(size)
     cache.mkdir(parents=True, exist_ok=True)
     out = {}
     for r in frame.itertuples(index=False):
@@ -140,6 +141,8 @@ def _views(root, cfg, frame, policy, size, cache_dir):
             out[r.image_id] = cv2.cvtColor(cv2.imread(str(f)), cv2.COLOR_BGR2RGB)
         else:
             extra = dict(disc=mask_disc(r.mask_path)) if policy == MASK_POLICY else {}
+            if profile != 'glaucoma':
+                extra['profile'] = profile
             v = render_view(read_rgb(r.path), cfg, policy, size, **extra)
             cv2.imwrite(str(f), cv2.cvtColor(v, cv2.COLOR_RGB2BGR))
             out[r.image_id] = v
@@ -155,19 +158,21 @@ def train_binary(root, cfg_bin: dict, policy: str, seed: int, frame: pd.DataFram
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     cache_dir = Path(cfg_bin['cache_dir'])
     cache_dir = cache_dir if cache_dir.is_absolute() else root / cache_dir
-    views = _views(root, load_config(root), frame, policy, int(cfg_bin['input_size']), cache_dir)
+    label = cfg_bin.get('label_column', 'glaucoma')
+    views = _views(root, load_config(root), frame, policy, int(cfg_bin['input_size']), cache_dir,
+                   cfg_bin.get('profile', 'glaucoma'))
 
     def loader(part, shuffle):
         x = np.stack([views[i] for i in part.image_id]).astype(np.float32) / 255
         x = torch.from_numpy(((x - MEAN) / STD).transpose(0, 3, 1, 2).copy())
-        y = torch.tensor(part.glaucoma.to_numpy(np.float32)).view(-1, 1)
+        y = torch.tensor(part[label].to_numpy(np.float32)).view(-1, 1)
         ds = torch.utils.data.TensorDataset(x, y)
         return torch.utils.data.DataLoader(ds, batch_size=int(cfg_bin['batch_size']), shuffle=shuffle,
                                            generator=torch.Generator().manual_seed(seed))
 
     parts = {s: frame[frame.split == s].reset_index(drop=True) for s in ('train', 'validation', 'test')}
     loaders = {s: loader(p, s == 'train') for s, p in parts.items()}
-    tr = parts['train'].glaucoma
+    tr = parts['train'][label]
     pos_weight = torch.tensor([(tr == 0).sum() / max(1, (tr == 1).sum())], dtype=torch.float32, device=device)
     model = create_model(seed, cfg_bin['pretrained']).to(device)
     loss_fn = torch.nn.BCEWithLogitsLoss(pos_weight=pos_weight)
@@ -204,7 +209,7 @@ def train_binary(root, cfg_bin: dict, policy: str, seed: int, frame: pd.DataFram
     for split in ('validation', 'test'):
         scores, _ = infer(loaders[split])
         p = parts[split]
-        rows.append(pd.DataFrame(dict(image_id=p.image_id, split=split, truth=p.glaucoma.astype(int),
+        rows.append(pd.DataFrame(dict(image_id=p.image_id, split=split, truth=p[label].astype(int),
                                       score=scores, seed=seed, policy=policy)))
     return pd.concat(rows, ignore_index=True)
 
