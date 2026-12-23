@@ -23,7 +23,8 @@
 | [17_recorte_disco_glaucoma.md](17_recorte_disco_glaucoma.md) | Decisão D11: recorte do disco em duas etapas. |
 | [18_resultados_recorte_disco.md](18_resultados_recorte_disco.md) | recorte do disco sem ganho no Gondar; rótulos da validação do REFUGE incorretos; divisão v2. |
 | [19_multibase_arquiteturas.md](19_multibase_arquiteturas.md) | COMMON × HYBRID × ALWAYS3 em sete bases públicas; HYBRID tem o melhor custo-benefício; recorte do disco não se paga. |
-| [20_levantamento_bases.md](20_levantamento_bases.md) | **Resultado mais recente:** levantamento das sete bases; rótulos do G1020 não correspondem, 4 pares idênticos com rótulos opostos, listas de qualidade não servem para excluir automaticamente. |
+| [20_levantamento_bases.md](20_levantamento_bases.md) | Levantamento das sete bases; rótulos do G1020 não correspondem, 4 pares idênticos com rótulos opostos, listas de qualidade não servem para excluir automaticamente. |
+| [21_glaucoma_generalizacao.md](21_glaucoma_generalizacao.md) | **Resultado mais recente:** glaucoma sem G1020; queda em base nova depende da base, recorte do disco e aumento sem efeito em 2 das 3 bases, limiar não se transfere. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 
