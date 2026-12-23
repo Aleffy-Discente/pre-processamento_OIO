@@ -1,0 +1,105 @@
+{
+  "dataset_root": "C:/Users/aleff/Downloads/COMPET/dataset",
+  "input_size": 224,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "patience": 4,
+  "sensitivity_targets": [
+    0.9,
+    0.95,
+    0.98,
+    1.0
+  ],
+  "primary_target": 0.95,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261215,
+  "exclude_splits": {
+    "REFUGE": [
+      "val"
+    ]
+  },
+  "cache_dir": "data/processed/multibase",
+  "epochs": 30,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "split_seed": 20261223,
+  "bases": [
+    "REFUGE",
+    "ORIGA",
+    "PAPILA"
+  ],
+  "pares": "results/multibase/auditoria_rotulos_v1/pares_mesmo_olho.csv",
+  "descarte": {
+    "imagens": "results/multibase/levantamento_bases_v1/imagens.csv",
+    "revisao": "data/processed/levantamento_bases/revisao.csv",
+    "limite_p50": 30
+  },
+  "aumento": {
+    "giro_graus": 15,
+    "cor_contraste": 0.2,
+    "p_escuro": 0.3,
+    "fator_escuro": [
+      0.3,
+      0.8
+    ],
+    "p_desfoque": 0.3,
+    "sigma_px": [
+      0.5,
+      2.0
+    ]
+  },
+  "output_root": "results/multibase/disco_teto_v1",
+  "cache_novas": "data/processed/disco_teto",
+  "discos_marcados": "data/metadata/discos_marcados_v1.csv",
+  "centros_refuge": "results/refuge/detector_disco/por_imagem.csv",
+  "controle_refuge": 40,
+  "conferencia": {
+    "distancia_dd": 0.25,
+    "minimo_certas": 0.9,
+    "erro_raio": 0.15
+  },
+  "erro_disco_dd": 0.5,
+  "taxa_erro_detector": 0.1,
+  "cobertura_dd": 1.25,
+  "cortes_trava": [
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5
+  ],
+  "meta_especificidade": 0.5,
+  "ganho_pequeno_auc": 0.05,
+  "bracos": [
+    {
+      "nome": "HYBRID",
+      "vista": "HYBRID",
+      "aumento": true
+    },
+    {
+      "nome": "AUTO_25",
+      "vista": "DISCO_25",
+      "aumento": true
+    },
+    {
+      "nome": "AUTO_40",
+      "vista": "ALWAYS3_DISCO",
+      "aumento": true
+    },
+    {
+      "nome": "MARCADO_25",
+      "vista": "MARCADO_25",
+      "aumento": true
+    },
+    {
+      "nome": "MARCADO_40",
+      "vista": "MARCADO_40",
+      "aumento": true
+    }
+  ]
+}
