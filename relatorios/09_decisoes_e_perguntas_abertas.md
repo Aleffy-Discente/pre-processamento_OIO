@@ -94,7 +94,7 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 ## D15. Retirar os pares idênticos com rótulos opostos (ADAM e IDRiD)
 
 - **Data:** 23/12/2026.
-- **Estado:** proposta, aguardando decisão.
+- **Estado:** decidido pelo humano.
 - **Evidência:** 4 pares de arquivos com o mesmo SHA-256 e rótulos opostos (`20_levantamento_bases.md`).
 - **Proposta:** nos estudos novos, excluir as duas imagens de cada par, sem escolher um dos rótulos. Alternativa: conferir com a fonte original da base qual rótulo vale (recupera 4 imagens, exige acesso à fonte).
 - **Condição para revisão:** cópia da base obtida da fonte original sem a contradição.
