@@ -1,0 +1,99 @@
+{
+  "input_size": 224,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "patience": 4,
+  "sensitivity_targets": [
+    0.9,
+    0.95,
+    0.98,
+    1.0
+  ],
+  "primary_target": 0.95,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261215,
+  "exclude_splits": {
+    "REFUGE": [
+      "val"
+    ]
+  },
+  "cache_dir": "data/processed/multibase",
+  "epochs": 30,
+  "split_seed": 20261223,
+  "bases": [
+    "REFUGE",
+    "ORIGA",
+    "PAPILA"
+  ],
+  "cache_novas": "data/processed/glaucoma_generalizacao",
+  "pares": "results/multibase/auditoria_rotulos_v1/pares_mesmo_olho.csv",
+  "previsoes_v1": "results/multibase/v1/all_predictions.csv",
+  "descarte": {
+    "imagens": "results/multibase/levantamento_bases_v1/imagens.csv",
+    "revisao": "data/processed/levantamento_bases/revisao.csv",
+    "limite_p50": 30
+  },
+  "aumento": {
+    "giro_graus": 15,
+    "cor_contraste": 0.2,
+    "p_escuro": 0.3,
+    "fator_escuro": [
+      0.3,
+      0.8
+    ],
+    "p_desfoque": 0.3,
+    "sigma_px": [
+      0.5,
+      2.0
+    ]
+  },
+  "bracos": [
+    {
+      "nome": "HYBRID",
+      "vista": "HYBRID",
+      "aumento": true
+    },
+    {
+      "nome": "HYBRID_DISCO",
+      "vista": "HYBRID_DISCO",
+      "aumento": true
+    },
+    {
+      "nome": "ALWAYS3_DISCO",
+      "vista": "ALWAYS3_DISCO",
+      "aumento": true
+    },
+    {
+      "nome": "COMMON_DISCO",
+      "vista": "COMMON_DISCO",
+      "aumento": true
+    },
+    {
+      "nome": "DISCO_25",
+      "vista": "DISCO_25",
+      "aumento": true
+    },
+    {
+      "nome": "HYBRID-SEM_AUG",
+      "vista": "HYBRID",
+      "aumento": false
+    },
+    {
+      "nome": "HYBRID_DISCO-SEM_AUG",
+      "vista": "HYBRID_DISCO",
+      "aumento": false
+    },
+    {
+      "nome": "SEM_DISCO",
+      "vista": "SEM_DISCO",
+      "aumento": false
+    },
+    {
+      "nome": "BORRADA",
+      "vista": "BORRADA",
+      "aumento": false
+    }
+  ]
+}

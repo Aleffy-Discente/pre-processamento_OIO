@@ -78,3 +78,17 @@ v1 recalculado nas mesmas imagens, HYBRID: AUC 0,732 no ORIGA, 0,667 no PAPILA e
 - Se o detector errar mais de 10% no ORIGA e no PAPILA, corrigi-lo antes de concluir sobre o recorte.
 - Confirmar o `DISCO_25` numa base nunca usada (AIROGS ou LAG).
 - Estudar calibração do limiar com poucas imagens locais.
+
+## Complementação de 23/12/2026: revisão dos recortes (C9)
+
+O revisor confirmou que os recortes deixados em branco estavam corretos. A planilha foi completada com `s` e resumida com `oio.bat glaucoma_generalizacao --resumir-revisao` (`detector_por_base.csv`). Isto substitui o "Pendente" da linha C9 acima; o `RELATORIO.md` do estudo foi gerado antes e ainda diz pendente.
+
+| Base | Recortes revisados | Erros do detector | Taxa | Com glaucoma | Sem glaucoma |
+|---|---:|---:|---:|---:|---:|
+| ORIGA | 40 | 8 | 20,0% | 3/13 | 5/27 |
+| PAPILA | 40 | 6 | 15,0% | 2/11 | 4/29 |
+| REFUGE | 40 | 1 | 2,5% | 0/7 | 1/33 |
+
+- **Observação:** ORIGA e PAPILA passam do limite de 10% do critério C9.
+- **Interpretação:** pelo critério do plano, o detector de disco é causa provável do problema nessas duas bases. Isso enfraquece a leitura dos braços com recorte (`_DISCO`, `DISCO_25`) e do `SEM_DISCO` nelas: onde o detector erra, o disco pode ficar fora do recorte ou descoberto.
+- **Hipótese:** corrigir o detector melhora os braços com recorte no ORIGA e no PAPILA.
