@@ -22,7 +22,8 @@
 | [16_resultados_tres_sementes.md](16_resultados_tres_sementes.md) | Sementes 42, 43 e 44 na GPU; as três políticas empatam. |
 | [17_recorte_disco_glaucoma.md](17_recorte_disco_glaucoma.md) | Decisão D11: recorte do disco em duas etapas. |
 | [18_resultados_recorte_disco.md](18_resultados_recorte_disco.md) | recorte do disco sem ganho no Gondar; rótulos da validação do REFUGE incorretos; divisão v2. |
-| [19_multibase_arquiteturas.md](19_multibase_arquiteturas.md) | **Resultado mais recente:** COMMON × HYBRID × ALWAYS3 em sete bases públicas; HYBRID tem o melhor custo-benefício; recorte do disco não se paga. |
+| [19_multibase_arquiteturas.md](19_multibase_arquiteturas.md) | COMMON × HYBRID × ALWAYS3 em sete bases públicas; HYBRID tem o melhor custo-benefício; recorte do disco não se paga. |
+| [20_levantamento_bases.md](20_levantamento_bases.md) | **Resultado mais recente:** levantamento das sete bases; rótulos do G1020 não correspondem, 4 pares idênticos com rótulos opostos, listas de qualidade não servem para excluir automaticamente. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 

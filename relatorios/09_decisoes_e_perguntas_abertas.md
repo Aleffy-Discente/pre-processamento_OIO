@@ -64,6 +64,24 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Evidência:** com as sementes 42, 43 e 44 na GPU, o F1 macro médio foi HYBRID 93,34%, COMMON 92,86% e ALWAYS3 92,64%. Nenhuma diferença pareada mantém o sinal nas três sementes, e nenhum IC95 exclui o zero. A semente 42 na CPU (94,54% para ALWAYS3) não se repetiu na GPU (93,25%).
 - **Decisão:** tratar as três políticas como empatadas no Gondar. Usar COMMON como referência, pelo menor custo, até haver evidência contrária. Detalhes em `16_resultados_tres_sementes.md`.
 
+*(D11 está em `17_recorte_disco_glaucoma.md`. D12 a D14 estão reservadas pelo plano P01.)*
+
+## D15. Retirar os pares idênticos com rótulos opostos (ADAM e IDRiD)
+
+- **Data:** 23/12/2026.
+- **Estado:** proposta, aguardando decisão.
+- **Evidência:** 4 pares de arquivos com o mesmo SHA-256 e rótulos opostos (`20_levantamento_bases.md`).
+- **Proposta:** nos estudos novos, excluir as duas imagens de cada par, sem escolher um dos rótulos. Alternativa: conferir com a fonte original da base qual rótulo vale (recupera 4 imagens, exige acesso à fonte).
+- **Condição para revisão:** cópia da base obtida da fonte original sem a contradição.
+
+## D16. Listas de qualidade não excluem imagem sem revisão humana
+
+- **Data:** 23/12/2026.
+- **Estado:** proposta, aguardando decisão.
+- **Evidência:** na revisão preliminar, "borrada" e "reflexo" marcam lesões ou o disco óptico; no REFUGE, 30% das imagens de glaucoma e 8% das demais caem em alguma lista (`20_levantamento_bases.md`). Relacionada a D09.
+- **Proposta:** nenhuma exclusão automática por métrica de qualidade; só por veredito em `revisao.csv`. Não usar a contagem de quase duplicatas por pHash/dHash sem confirmação por alinhamento de pontos.
+- **Condição para revisão:** vereditos humanos preenchidos ou métrica nova validada em fotos reais.
+
 ## Perguntas para a próxima reunião com o orientador
 
 1. A equipe consegue obter rótulos de presença e ausência para cada doença, com autorização adequada?
