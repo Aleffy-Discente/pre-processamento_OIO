@@ -30,6 +30,7 @@ Todos os comandos passam por um único ponto de entrada na raiz: `oio.bat <coman
 | `auditar_rótulos` | fotos do mesmo olho com rótulos opostos, por base (`config/levantamento_bases.json`) |
 | `isolar_filtros` | efeito de cada filtro isolado (`--ativacao` ou `--treinar`) |
 | `detector_disco`, `recorte_disco`, `glaucoma_binario` | detector do disco no REFUGE, Etapa A e Etapa B do recorte |
+| `glaucoma_generalizacao` | glaucoma dentro × fora da base, recorte do disco e aumento de dados (`--conferir`, `--piloto`, `--retomar`, `--revisao`) |
 | `arquiteturas`, `arquiteturas_completo`, `congelar`, `verificar` | comparação de arquiteturas (fluxo dos notebooks) |
 | `raspberry` | benchmark no Raspberry Pi 4 |
 
