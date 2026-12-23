@@ -36,6 +36,10 @@ O HYBRID é o mais barato: só aplica o filtro quando a imagem pede. O recorte d
 5. **O glaucoma não generaliza entre bases:** AUC 0,50 no G1020 (nível do acaso) e especificidade de 4% a 35% com 95% de sensibilidade. A validação nas bases de treino dava 0,70 a 0,86, ou seja, o limiar não se transfere. O G1020 é conhecido por rótulos clínicos difíceis; a imagem sozinha (fundo de olho) não basta para esse rótulo. Nenhuma arquitetura de pré-processamento resolve isso.
 6. **RDR com IDRiD de treino** (516 imagens) não basta para o Messidor2: o tamanho da base de treino pesa mais que a arquitetura.
 
+## Nota de 23/12/2026
+
+A linha "Glaucoma, teste G1020" não mede o modelo: os rótulos dessa base não correspondem (relatório 20, D13). O estudo de glaucoma sem o G1020 está no relatório 21.
+
 ## Próximos passos
 
 - Adotar o **HYBRID** como arquitetura base (menor custo, acerto igual ou melhor).

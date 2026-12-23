@@ -64,7 +64,32 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Evidência:** com as sementes 42, 43 e 44 na GPU, o F1 macro médio foi HYBRID 93,34%, COMMON 92,86% e ALWAYS3 92,64%. Nenhuma diferença pareada mantém o sinal nas três sementes, e nenhum IC95 exclui o zero. A semente 42 na CPU (94,54% para ALWAYS3) não se repetiu na GPU (93,25%).
 - **Decisão:** tratar as três políticas como empatadas no Gondar. Usar COMMON como referência, pelo menor custo, até haver evidência contrária. Detalhes em `16_resultados_tres_sementes.md`.
 
-*(D11 está em `17_recorte_disco_glaucoma.md`. D12 a D14 estão reservadas pelo plano P01.)*
+*(D11 está em `17_recorte_disco_glaucoma.md`. D14 está reservada pelo plano P01.)*
+
+## D12. HYBRID como arquitetura base
+
+- **Data:** 23/12/2026.
+- **Estado:** decidido pelo humano ao aprovar o plano P01. Revisa D10.
+- **Evidência:** `19_multibase_arquiteturas.md`: nas bases públicas, COMMON, HYBRID e ALWAYS3 empatam em acerto na DMRI e no glaucoma; a HYBRID tem o menor custo (49 ms por imagem no glaucoma, contra 144 ms da HYBRID_DISCO).
+- **Decisão:** usar a HYBRID como ponto de partida dos estudos novos. O recorte do disco e o aumento de dados são avaliados sobre ela (P01, futura D14).
+- **Condição para revisão:** outra política com efeito favorável em pelo menos 2 das 3 bases externas de glaucoma, com as três sementes.
+
+## D13. G1020 fora dos estudos de glaucoma
+
+- **Data:** 23/12/2026.
+- **Estado:** decidido pelo humano ao aprovar o plano P01.
+- **Evidência:** `20_levantamento_bases.md`: em 67 pares do mesmo olho, 22 têm rótulos opostos; o veredito é "rótulo não corresponde".
+- **Decisão:** não usar o G1020 em treino, validação nem teste de glaucoma.
+- **Condição para revisão:** cópia da base que passe em `oio.bat auditar_rotulos`.
+
+## D17. Descarte de fotos ruins nos estudos de glaucoma
+
+- **Data:** 23/12/2026.
+- **Estado:** decidido pelo humano ao aprovar o plano P01. É uma exceção à proposta D16, só para "muito escura".
+- **Evidência:** `20_levantamento_bases.md`: a lista "muito escura" acerta (fotos escuras de fato); "borrada" erra e precisa de revisão humana. Em REFUGE, ORIGA e PAPILA, 17 imagens utilizáveis têm brilho mediano abaixo de 30.
+- **Decisão:** descartar de treino, validação e teste as muito escuras (automático, brilho mediano < 30) e as borradas com veredito humano `ruim`. Todo resultado informa quantas fotos e quantos doentes foram descartados.
+- **Limitação:** o resultado vale para um equipamento que recusa foto ruim, e não se compara direto com o relatório 19.
+- **Condição para revisão:** evidência de que o descarte retira doentes em excesso ou piora o resultado em base nova.
 
 ## D15. Retirar os pares idênticos com rótulos opostos (ADAM e IDRiD)
 
@@ -81,6 +106,14 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Evidência:** na revisão preliminar, "borrada" e "reflexo" marcam lesões ou o disco óptico; no REFUGE, 30% das imagens de glaucoma e 8% das demais caem em alguma lista (`20_levantamento_bases.md`). Relacionada a D09.
 - **Proposta:** nenhuma exclusão automática por métrica de qualidade; só por veredito em `revisao.csv`. Não usar a contagem de quase duplicatas por pHash/dHash sem confirmação por alinhamento de pontos.
 - **Condição para revisão:** vereditos humanos preenchidos ou métrica nova validada em fotos reais.
+
+## D14. Recorte do disco e aumento de dados com a HYBRID
+
+- **Data:** 23/12/2026.
+- **Estado:** proposta, aguardando decisão.
+- **Evidência:** `21_glaucoma_generalizacao.md`: em base externa, `HYBRID_DISCO` só teve efeito sobre a HYBRID no ORIGA; o aumento só no PAPILA. O `DISCO_25` superou o `ALWAYS3_DISCO` no REFUGE (+0,069) e empatou nas outras.
+- **Proposta:** manter a HYBRID sem recorte. Para o aumento, há duas opções: mantê-lo nos estudos novos (cobre foto escura e desfocada, sem prejuízo medido de AUC) ou retirá-lo (mais simples, sem ganho consistente).
+- **Condição para revisão:** revisão dos recortes (C9) concluída, ou `DISCO_25` confirmado em base nunca usada.
 
 ## Perguntas para a próxima reunião com o orientador
 
