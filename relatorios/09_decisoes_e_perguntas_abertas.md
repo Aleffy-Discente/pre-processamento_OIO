@@ -73,6 +73,9 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Evidência:** `19_multibase_arquiteturas.md`: nas bases públicas, COMMON, HYBRID e ALWAYS3 empatam em acerto na DMRI e no glaucoma; a HYBRID tem o menor custo (49 ms por imagem no glaucoma, contra 144 ms da HYBRID_DISCO).
 - **Decisão:** usar a HYBRID como ponto de partida dos estudos novos. O recorte do disco e o aumento de dados são avaliados sobre ela (P01, futura D14).
 - **Condição para revisão:** outra política com efeito favorável em pelo menos 2 das 3 bases externas de glaucoma, com as três sementes.
+- **Atualização de 23/12/2026 (proposta, aguardando decisão):** o recorte de 2,5 DD com o detector atual (`AUTO_25`) atende à condição: efeito sobre a HYBRID no ORIGA (+0,052) e no REFUGE (+0,091), empate no PAPILA (`22_teto_disco.md`). A comparação foi feita depois de ver o resultado, em bases já usadas. Opções:
+  - **(a)** manter a HYBRID como base e levar o `AUTO_25` como candidato a uma base nova: evita decidir com dados já vistos, mas adia a mudança. **Recomendada pelo agente.**
+  - **(b)** trocar já a base do glaucoma pelo `AUTO_25`: aproveita o ganho de AUC, mas o custo não foi medido e o FN é alto no PAPILA (24,3 de 83).
 
 ## D13. G1020 fora dos estudos de glaucoma
 
@@ -90,6 +93,7 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Decisão:** descartar de treino, validação e teste as muito escuras (automático, brilho mediano < 30) e as borradas com veredito humano `ruim`. Todo resultado informa quantas fotos e quantos doentes foram descartados.
 - **Limitação:** o resultado vale para um equipamento que recusa foto ruim, e não se compara direto com o relatório 19.
 - **Condição para revisão:** evidência de que o descarte retira doentes em excesso ou piora o resultado em base nova.
+- **Atualização de 23/12/2026 (proposta, aguardando decisão):** no P03, a pessoa que marcou os discos excluiu mais uma foto por qualidade (`ORIGA_531`, sem glaucoma), fora das duas regras acima. Proposta: registrar a exclusão como válida só para o P03.
 
 ## D15. Retirar os pares idênticos com rótulos opostos (ADAM e IDRiD)
 
@@ -114,6 +118,19 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Evidência:** `21_glaucoma_generalizacao.md`: em base externa, `HYBRID_DISCO` só teve efeito sobre a HYBRID no ORIGA; o aumento só no PAPILA. O `DISCO_25` superou o `ALWAYS3_DISCO` no REFUGE (+0,069) e empatou nas outras.
 - **Proposta:** manter a HYBRID sem recorte. Para o aumento, há duas opções: mantê-lo nos estudos novos (cobre foto escura e desfocada, sem prejuízo medido de AUC) ou retirá-lo (mais simples, sem ganho consistente).
 - **Condição para revisão:** revisão dos recortes (C9) concluída, ou `DISCO_25` confirmado em base nunca usada.
+- **Atualização de 23/12/2026 (proposta, aguardando decisão):** C9 foi concluída e o P03 testou o disco localizado sem erro (`22_teto_disco.md`). O recorte de 2,5 DD superou a HYBRID em 2 das 3 bases; o de 4 DD com o detector atual empatou nas três. Proposta: abandonar o `HYBRID_DISCO` de 4 DD, manter só o de 2,5 DD como candidato e não construir detector novo agora. O P03 não testou o aumento de dados: as duas opções acima continuam abertas.
+
+## D18. Foto sem disco localizável no equipamento real
+
+- **Data:** 23/12/2026.
+- **Estado:** proposta, aguardando decisão. Só importa se o recorte do disco for adotado (D12 e D14).
+- **Evidência:** `22_teto_disco.md`: o detector erra 17,4% no ORIGA, 10,6% no PAPILA e 3,1% no REFUGE. A trava por confiança não separa bem: com corte 3,5, barra 9 dos 113 erros do ORIGA e aceita 43% das fotos com o disco coberto; no PAPILA, recusa 27% das fotos corretas.
+- **Opções:**
+  - **(a)** pedir nova foto: mais seguro, mas barra fotos boas e, no ORIGA, deixa passar quase todos os erros;
+  - **(b)** usar a retina inteira: sempre responde, mas a rede precisa ter sido treinada também com ela, e a trava tem de reconhecer o erro;
+  - **(c)** recortar e avisar: mais simples, com risco de falso negativo.
+- **Proposta:** não fixar corte de confiança agora. As opções (a) e (b) dependem de uma trava que reconheça o erro, e a atual não reconhece no ORIGA.
+- **Condição para revisão:** adoção do recorte ou uma trava nova validada em mais de uma base.
 
 ## Perguntas para a próxima reunião com o orientador
 
