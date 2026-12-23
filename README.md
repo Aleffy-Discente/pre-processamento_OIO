@@ -50,6 +50,8 @@ Se os CSV não existirem, as funções de `src/data.py` criam os metadados e a a
 
 ## Estrutura
 
+- `AGENTS.md`: regras do projeto para pessoas e agentes de IA; cada pasta principal tem o seu, com as regras locais. `CLAUDE.md` é o resumo para o Claude Code.
+- `tarefas/`: uma pasta por tarefa, com o plano aprovado antes da implementação e o registro da execução (`tarefas/AGENTS.md`).
 - `oio.bat`, `oio.sh`: ponto de entrada único (veja acima).
 - `src/`: código reutilizável. Não edite `architecture_compare.py`, `adaptive.py`, `preprocessing.py`, `quality.py` e `gondar_multiclass_train.py`: eles formam a impressão digital do estudo v1 (`tests/test_fingerprint_guard.py`).
 - `scripts/`: um `.py` por tarefa; `scripts/oio.py` é o despachante.
