@@ -1,0 +1,25 @@
+{
+  "dataset_root": "C:/Users/aleff/Downloads/COMPET/dataset",
+  "bases": [
+    {"nome": "ADAM", "pasta": "ADAM", "rotulo": "amd"},
+    {"nome": "G1020", "pasta": "G1020", "rotulo": "glaucoma"},
+    {"nome": "IDRiD", "pasta": "IDRiD", "rotulo": "rdr"},
+    {"nome": "Messidor2", "pasta": "Messidor2", "rotulo": "rdr"},
+    {"nome": "ORIGA", "pasta": "ORIGA", "rotulo": "glaucoma"},
+    {"nome": "PAPILA", "pasta": "PAPILA", "rotulo": "glaucoma"},
+    {"nome": "REFUGE", "pasta": "refuge", "rotulo": "glaucoma", "particao_separada": "val"}
+  ],
+  "seed": 42,
+  "limite": 0,
+  "piores_n": 24,
+  "limite_grave_p50": 30,
+  "hash_p": 2,
+  "hash_d": 4,
+  "cortes": [20, 30, 40],
+  "corte_veredito": 30,
+  "min_pares": 5,
+  "amostra_sensibilidade": 20,
+  "output_root": "results/multibase/levantamento_bases_v1",
+  "auditoria_root": "results/multibase/auditoria_rotulos_v1",
+  "private_dir": "data/processed/levantamento_bases"
+}

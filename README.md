@@ -27,6 +27,7 @@ Todos os comandos passam por um único ponto de entrada na raiz: `oio.bat <coman
 | `sementes` / `consolidar` | treina (ou reaproveita) as sementes 42, 43 e 44 do estudo de 4 pastas / só consolida |
 | `gondar`, `piloto`, `auditar_gondar`, `gondar_512` | estudo de 4 pastas do Gondar, piloto, auditoria do split, controle 512 × 512 |
 | `vazamento`, `vieses`, `base_externa` | auditorias de quase-duplicatas, vieses e bases externas |
+| `auditar_rótulos` | fotos do mesmo olho com rótulos opostos, por base (`config/levantamento_bases.json`) |
 | `isolar_filtros` | efeito de cada filtro isolado (`--ativacao` ou `--treinar`) |
 | `detector_disco`, `recorte_disco`, `glaucoma_binario` | detector do disco no REFUGE, Etapa A e Etapa B do recorte |
 | `arquiteturas`, `arquiteturas_completo`, `congelar`, `verificar` | comparação de arquiteturas (fluxo dos notebooks) |

@@ -1,0 +1,94 @@
+{
+  "finished_ok": true,
+  "limite": 0,
+  "imagens": 6822,
+  "folhas": 49,
+  "revisao_preservada": false,
+  "avisos": [],
+  "bases": [
+    {
+      "base": "ADAM",
+      "linhas": 1200,
+      "ausentes": 52,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 1,
+      "pares_duplicados": 632,
+      "duplicados_rotulo_oposto": 83,
+      "contradicoes_csv": 0
+    },
+    {
+      "base": "G1020",
+      "linhas": 1020,
+      "ausentes": 0,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 1,
+      "pares_duplicados": 5,
+      "duplicados_rotulo_oposto": 2,
+      "contradicoes_csv": 0
+    },
+    {
+      "base": "IDRiD",
+      "linhas": 516,
+      "ausentes": 0,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 0,
+      "pares_duplicados": 34,
+      "duplicados_rotulo_oposto": 10,
+      "contradicoes_csv": 0
+    },
+    {
+      "base": "Messidor2",
+      "linhas": 1748,
+      "ausentes": 0,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 0,
+      "pares_duplicados": 239,
+      "duplicados_rotulo_oposto": 76,
+      "contradicoes_csv": 0
+    },
+    {
+      "base": "ORIGA",
+      "linhas": 650,
+      "ausentes": 0,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 0,
+      "pares_duplicados": 7,
+      "duplicados_rotulo_oposto": 1,
+      "contradicoes_csv": 0
+    },
+    {
+      "base": "PAPILA",
+      "linhas": 488,
+      "ausentes": 0,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 17,
+      "pares_duplicados": 3,
+      "duplicados_rotulo_oposto": 0,
+      "contradicoes_csv": 0
+    },
+    {
+      "base": "REFUGE",
+      "linhas": 1200,
+      "ausentes": 0,
+      "ilegiveis": 0,
+      "extensao_errada": 0,
+      "campo_incerto": 0,
+      "muito_escuras": 2,
+      "pares_duplicados": 764,
+      "duplicados_rotulo_oposto": 42,
+      "contradicoes_csv": 0
+    }
+  ]
+}

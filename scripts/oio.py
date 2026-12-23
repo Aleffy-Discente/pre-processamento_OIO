@@ -20,6 +20,7 @@ TABLE = {
     'gondar_512': ('treinar_gondar_512', [], 'controle so com imagens 512 x 512'),
     'vazamento': ('auditar_vazamento', [], 'quase-duplicatas entre treino e teste'),
     'vieses': ('auditar_vieses_gondar', [], 'auditoria de resolucao e vieses do Gondar'),
+    'auditar_rotulos': ('auditar_rotulos_glaucoma', [], 'rotulos opostos em fotos do mesmo olho, por base'),
     'base_externa': ('auditar_base_externa', [], 'valida o manifesto de uma base externa'),
     'isolar_filtros': ('isolar_filtros', [], 'efeito de cada filtro isolado (--ativacao ou --treinar)'),
     'detector_disco': ('avaliar_detector_disco', ['--refuge', REFUGE_PADRAO], 'valida o detector do disco no REFUGE'),
