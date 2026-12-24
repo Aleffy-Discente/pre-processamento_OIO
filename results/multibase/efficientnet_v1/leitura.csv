@@ -1,0 +1,14 @@
+tarefa,comparacao,braco_a,braco_b,bases_a_favor,bases_avaliadas,necessarias,resposta
+glaucoma,E1,B0_224,MNV3_224,0,3,2,nao
+glaucoma,E2,B0_384,B0_224,0,3,2,nao
+glaucoma,E3,B0_384_OUTRAS,B0_384,0,3,2,nao
+glaucoma,E4,B0_224_DISCO25,B0_224,3,3,2,a favor
+glaucoma,E5,B0_224,MNV3_224,0,3,2,nao
+rdr,E1,B0_224,MNV3_224,1,2,2,nao
+rdr,E2,B0_384,B0_224,1,2,2,nao
+rdr,E3,B0_384_OUTRAS,B0_384,0,2,2,nao
+rdr,E5,B0_384,MNV3_224,1,2,2,nao
+amd,E1,B0_224,MNV3_224,1,1,1,a favor
+amd,E2,B0_384,B0_224,0,1,1,nao
+amd,E3,B0_384_OUTRAS,B0_384,0,1,1,nao
+amd,E5,B0_384,MNV3_224,1,1,1,a favor

@@ -32,6 +32,7 @@ Todos os comandos passam por um único ponto de entrada na raiz: `oio.bat <coman
 | `detector_disco`, `recorte_disco`, `glaucoma_binario` | detector do disco no REFUGE, Etapa A e Etapa B do recorte |
 | `glaucoma_generalizacao` | glaucoma dentro × fora da base, recorte do disco e aumento de dados (`--conferir`, `--piloto`, `--retomar`, `--revisao`) |
 | `disco_teto` | teto do disco óptico: recorte do detector atual × disco marcado à mão (`--marcar`, `--conferir`, `--detector`, `--piloto`, `--retomar`) |
+| `efficientnet` | EfficientNet-B0 × MobileNetV3-Small nas três doenças, testando em base nunca vista (`--piloto`, `--retomar`) |
 | `arquiteturas`, `arquiteturas_completo`, `congelar`, `verificar` | comparação de arquiteturas (fluxo dos notebooks) |
 | `raspberry` | benchmark no Raspberry Pi 4 |
 

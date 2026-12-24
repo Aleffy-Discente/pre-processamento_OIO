@@ -25,7 +25,8 @@
 | [19_multibase_arquiteturas.md](19_multibase_arquiteturas.md) | COMMON × HYBRID × ALWAYS3 em sete bases públicas; HYBRID tem o melhor custo-benefício; recorte do disco não se paga. |
 | [20_levantamento_bases.md](20_levantamento_bases.md) | Levantamento das sete bases; rótulos do G1020 não correspondem, 4 pares idênticos com rótulos opostos, listas de qualidade não servem para excluir automaticamente. |
 | [21_glaucoma_generalizacao.md](21_glaucoma_generalizacao.md) | glaucoma sem G1020; queda em base nova depende da base, recorte do disco e aumento sem efeito em 2 das 3 bases, limiar não se transfere. |
-| [22_teto_disco.md](22_teto_disco.md) | **Resultado mais recente:** localizar o disco sem erro não melhora a AUC externa; o recorte de 2,5 DD supera a HYBRID em 2 das 3 bases, mas nenhum braço atinge 95% de sensibilidade com 50% de especificidade. |
+| [22_teto_disco.md](22_teto_disco.md) | localizar o disco sem erro não melhora a AUC externa; o recorte de 2,5 DD supera a HYBRID em 2 das 3 bases, mas nenhum braço atinge 95% de sensibilidade com 50% de especificidade. |
+| [23_efficientnet.md](23_efficientnet.md) | **Resultado mais recente:** a EfficientNet-B0 supera a MobileNetV3-Small na DMRI (teste interno), tem resultado misto na retinopatia e empata no glaucoma, onde o recorte do disco ajuda nas 3 bases. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 

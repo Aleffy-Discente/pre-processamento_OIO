@@ -29,6 +29,7 @@ TABLE = {
     'multibase': ('estudo_multibase', [], 'COMMON x HYBRID x ALWAYS3 por doenca, testando em bases nao vistas'),
     'glaucoma_generalizacao': ('glaucoma_generalizacao', [], 'por que o glaucoma nao generaliza: dentro x fora da base, recorte e aumento'),
     'disco_teto': ('disco_teto', [], 'teto do disco optico: detector atual x disco marcado a mao (--marcar, --conferir...)'),
+    'efficientnet': ('efficientnet', [], 'EfficientNet-B0 x MobileNetV3-Small nas tres doencas (--piloto, --retomar)'),
     'arquiteturas': ('comparar_arquiteturas', ['--subset', 'exploration', '--max-images', '4'], 'amostra da comparacao de arquiteturas'),
     'arquiteturas_completo': ('comparar_arquiteturas', ['--subset', 'exploration', '--max-images', '0'], 'comparacao de arquiteturas completa'),
     'congelar': ('congelar_arquiteturas', [], 'congela a configuracao escolhida na exploracao'),
