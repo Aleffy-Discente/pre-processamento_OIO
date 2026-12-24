@@ -1,0 +1,56 @@
+{
+  "dataset_root": "C:/Users/aleff/Downloads/COMPET/dataset",
+  "doencas": {
+    "glaucoma": ["REFUGE", "ORIGA", "PAPILA"],
+    "rdr": ["IDRiD", "Messidor2"],
+    "amd": ["ADAM"]
+  },
+  "bases_necessarias": {"glaucoma": 2, "rdr": 2, "amd": 1},
+  "exclude_splits": {"REFUGE": ["val"]},
+  "seeds": [42, 43, 44],
+  "split_seed": 20261223,
+  "fracoes": [0.8, 0.2],
+  "fracoes_interna": [0.6, 0.2, 0.2],
+  "batch_size": 16,
+  "epochs": 30,
+  "patience": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "sensitivity_targets": [0.95],
+  "primary_target": 0.95,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261215,
+  "output_root": "results/multibase/efficientnet_v1",
+  "cache_dir": "data/processed/multibase",
+  "cache_novas": "data/processed/efficientnet",
+  "pares": "results/multibase/auditoria_rotulos_v1/pares_mesmo_olho.csv",
+  "duplicatas": "results/multibase/levantamento_bases_v1/duplicatas.csv",
+  "descarte": {
+    "imagens": "results/multibase/levantamento_bases_v1/imagens.csv",
+    "revisao": "data/processed/levantamento_bases/revisao.csv",
+    "limite_p50": 30
+  },
+  "resolucao_adam": [2124, 2056],
+  "pares_opostos": [
+    ["ADAM_N0011", "ADAM_V0146"],
+    ["ADAM_N0012", "ADAM_V0375"],
+    ["IDRiD_train_IDRiD_021", "IDRiD_train_IDRiD_391"],
+    ["IDRiD_train_IDRiD_118", "IDRiD_test_IDRiD_064"]
+  ],
+  "aumento": {
+    "giro_graus": 15,
+    "cor_contraste": 0.2,
+    "p_escuro": 0.3,
+    "fator_escuro": [0.3, 0.8],
+    "p_desfoque": 0.3,
+    "sigma_px": [0.5, 2.0]
+  },
+  "bracos": [
+    {"nome": "MNV3_224", "rede": "mobilenet_v3_small", "tamanho": 224, "vista": "HYBRID", "outras": false},
+    {"nome": "B0_224", "rede": "efficientnet_b0", "tamanho": 224, "vista": "HYBRID", "outras": false},
+    {"nome": "B0_224_DISCO25", "rede": "efficientnet_b0", "tamanho": 224, "vista": "DISCO_25", "outras": false, "doencas": ["glaucoma"]},
+    {"nome": "B0_384", "rede": "efficientnet_b0", "tamanho": 384, "vista": "HYBRID", "outras": false},
+    {"nome": "B0_384_OUTRAS", "rede": "efficientnet_b0", "tamanho": 384, "vista": "HYBRID", "outras": true}
+  ]
+}

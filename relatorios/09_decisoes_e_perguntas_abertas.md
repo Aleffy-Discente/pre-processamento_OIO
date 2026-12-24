@@ -119,6 +119,7 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Proposta:** manter a HYBRID sem recorte. Para o aumento, há duas opções: mantê-lo nos estudos novos (cobre foto escura e desfocada, sem prejuízo medido de AUC) ou retirá-lo (mais simples, sem ganho consistente).
 - **Condição para revisão:** revisão dos recortes (C9) concluída, ou `DISCO_25` confirmado em base nunca usada.
 - **Atualização de 23/12/2026 (proposta, aguardando decisão):** C9 foi concluída e o P03 testou o disco localizado sem erro (`22_teto_disco.md`). O recorte de 2,5 DD superou a HYBRID em 2 das 3 bases; o de 4 DD com o detector atual empatou nas três. Proposta: abandonar o `HYBRID_DISCO` de 4 DD, manter só o de 2,5 DD como candidato e não construir detector novo agora. O P03 não testou o aumento de dados: as duas opções acima continuam abertas.
+- **Atualização de 24/12/2026 (evidência nova, sem mudar a proposta):** com a EfficientNet-B0, o recorte de 2,5 DD teve efeito sobre a HYBRID nas 3 bases (+0,023, +0,040 e +0,092; `23_efficientnet.md`). São as mesmas bases já usadas, e o IC95% inclui o zero no ORIGA e no PAPILA. Vale também para a revisão de D12.
 
 ## D18. Foto sem disco localizável no equipamento real
 
@@ -131,6 +132,18 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
   - **(c)** recortar e avisar: mais simples, com risco de falso negativo.
 - **Proposta:** não fixar corte de confiança agora. As opções (a) e (b) dependem de uma trava que reconheça o erro, e a atual não reconhece no ORIGA.
 - **Condição para revisão:** adoção do recorte ou uma trava nova validada em mais de uma base.
+
+## D19. Rede de classificação por doença
+
+- **Data:** 24/12/2026.
+- **Estado:** proposta, aguardando decisão.
+- **Evidência:** `23_efficientnet.md`: a EfficientNet-B0 supera a MobileNetV3-Small na DMRI (ADAM, teste interno, +0,019; IC95% inclui o zero), ganha só em 1 de 2 bases na retinopatia e empata nas 3 de glaucoma.
+- **Opções para a DMRI:**
+  - **(a)** levar a B0 a 224 px para medir no Raspberry Pi 4: empata em AUC com a de 384 px e custa menos. **Recomendada pelo agente.** Não é o candidato pela regra do P04, que escolheu a de 384 px por 0,0003 na validação;
+  - **(b)** levar a `B0_384`, como manda a regra do plano: segue o critério registrado, com cerca do dobro do tempo da rede neste PC;
+  - **(c)** manter a MobileNetV3-Small até haver uma segunda base de DMRI: mais barato e evita decidir com teste interno.
+- **Proposta para glaucoma e retinopatia:** manter a MobileNetV3-Small. Na retinopatia, repetir a comparação com uma base nova, por causa do ganho no Messidor2.
+- **Condição para revisão:** base nova testada ou custo medido no Raspberry Pi 4.
 
 ## Perguntas para a próxima reunião com o orientador
 
