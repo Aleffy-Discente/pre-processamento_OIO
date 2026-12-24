@@ -1,0 +1,19 @@
+{
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "logical_cpus": 12,
+  "ram_mib": 16088,
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "torch_cuda_build": "12.8",
+  "cudnn": 91900,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_total_vram_mib": 6140,
+  "torchvision": "0.26.0+cu128",
+  "started_utc": "2026-12-24T09:13:47+00:00",
+  "duration_s": 247.2,
+  "finished_ok": true,
+  "peak_vram_allocated_mib": 1342,
+  "peak_vram_reserved_mib": 1348
+}

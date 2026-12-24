@@ -1,0 +1,5 @@
+leitura,braco_a,braco_b,bases_a_favor,bases_contra,resposta,acao
+R1,B0_384,B0_384_SEM_APTOS,IDRiD,,nao,nao misturar o APTOS; suspeitar do atalho do tamanho
+R2,B0_384_GRAUS,B0_384,,IDRiD,nao,manter duas classes
+R3,B0_512,B0_384,APTOS,,nao,manter 384 px
+R4,B0_384,MNV3_224,APTOS,,a favor,propor a B0 na retinopatia (D19)

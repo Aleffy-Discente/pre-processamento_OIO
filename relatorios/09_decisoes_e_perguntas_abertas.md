@@ -144,6 +144,21 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
   - **(c)** manter a MobileNetV3-Small até haver uma segunda base de DMRI: mais barato e evita decidir com teste interno.
 - **Proposta para glaucoma e retinopatia:** manter a MobileNetV3-Small. Na retinopatia, repetir a comparação com uma base nova, por causa do ganho no Messidor2.
 - **Condição para revisão:** base nova testada ou custo medido no Raspberry Pi 4.
+- **Atualização de 24/12/2026 (proposta, aguardando decisão):** a retinopatia foi repetida com uma base nova (`24_retinopatia_aptos.md`). No APTOS, a `B0_384` supera a MobileNetV3-Small em 0,031 de AUC (IC95% 0,011 a 0,049), com efeito também no IDRiD e no Messidor2. Dentro de cada tamanho de foto do APTOS, a vantagem cai para cerca de 0,01. Opções para a retinopatia:
+  - **(a)** adotar a `B0_384` como rede dos próximos estudos e medi-la no Raspberry Pi 4 antes de levá-la ao equipamento: segue o critério do P06. **Recomendada pelo agente.**
+  - **(b)** manter a MobileNetV3-Small até medir o custo: mais barato, mas mantém a rede com menor AUC nas três bases.
+  - A proposta para o glaucoma não muda. Nenhuma das opções resolve a transferência do limiar.
+
+## D20. APTOS no treino da retinopatia
+
+- **Data:** 24/12/2026.
+- **Estado:** proposta, aguardando decisão.
+- **Evidência:** `24_retinopatia_aptos.md`: com o APTOS no treino, a AUC da `B0_384` sobe 0,083 no IDRiD e empata no Messidor2 (+0,012). No Messidor2, os FN com o limiar da validação passam de 22,7 para 247,7 por semente (de 457 doentes).
+- **Opções:**
+  - **(a)** não misturar o APTOS por enquanto: segue o critério do P06 e evita o aumento de FN, mas abre mão do ganho no IDRiD. **Recomendada pelo agente.**
+  - **(b)** misturar com peso ou amostragem que limite a parte do APTOS: pode manter o ganho, mas exige estudo novo, sem garantia de corrigir o limiar;
+  - **(c)** misturar como no P06: maior AUC no IDRiD, com risco alto de falso negativo em câmera nova.
+- **Condição para revisão:** forma de ajustar o limiar validada em base externa, ou outra base (por exemplo, DDR) que mostre ganho no Messidor2.
 
 ## Perguntas para a próxima reunião com o orientador
 
