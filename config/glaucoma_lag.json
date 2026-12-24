@@ -1,0 +1,57 @@
+{
+  "dataset_root": "C:/Users/aleff/Downloads/COMPET/dataset",
+  "bases_antigas": ["REFUGE", "ORIGA", "PAPILA"],
+  "lag": {"nome": "LAG", "pasta": "LAG/LAG", "rotulo": "glaucoma", "fov_degrees": 28.5},
+  "exclude_splits": {"REFUGE": ["val"]},
+  "seeds": [42, 43, 44],
+  "split_seed": 20261223,
+  "fracoes": [0.8, 0.2],
+  "tamanho": 224,
+  "batch_size": 16,
+  "epochs": 30,
+  "patience": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "pretrained": "imagenet",
+  "primary_target": 0.95,
+  "meta_especificidade": 0.5,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261215,
+  "output_root": "results/multibase/glaucoma_lag_v1",
+  "auditoria_root": "results/multibase/auditoria_lag_v1",
+  "cache_dir": "data/processed/multibase",
+  "cache_novas": "data/processed/glaucoma_lag",
+  "pares": "results/multibase/auditoria_rotulos_v1/pares_mesmo_olho.csv",
+  "duplicatas": "results/multibase/levantamento_bases_v1/duplicatas.csv",
+  "imagens": "results/multibase/levantamento_bases_v1/imagens.csv",
+  "pares_opostos": [],
+  "descarte": {
+    "imagens": "results/multibase/levantamento_bases_v1/imagens.csv",
+    "revisao": "data/processed/levantamento_bases/revisao.csv",
+    "limite_p50": 30
+  },
+  "auditoria": {"cortes": [20, 30, 40], "corte_veredito": 30, "min_pares": 5, "hash_p": 2, "hash_d": 4, "auc_atalho": 0.7},
+  "discos_marcados": "data/metadata/discos_marcados_lag_v1.csv",
+  "escala": {"fotos": 60, "ajuste": 30, "erro_diametro": 0.15, "distancia_dd": 0.5, "centro_errado": 0.1},
+  "referencia_p04": "results/multibase/efficientnet_v1/resultado.csv",
+  "bracos_p04": {"INTEIRA": "B0_224", "DISCO25": "B0_224_DISCO25"},
+  "tolerancia_p04": 0.03,
+  "aumento": {
+    "giro_graus": 15,
+    "cor_contraste": 0.2,
+    "p_escuro": 0.3,
+    "fator_escuro": [0.3, 0.8],
+    "p_desfoque": 0.3,
+    "sigma_px": [0.5, 2.0]
+  },
+  "bracos": [
+    {"nome": "INTEIRA", "rede": "efficientnet_b0", "vista": "HYBRID", "com_lag": false},
+    {"nome": "INTEIRA_COM_LAG", "rede": "efficientnet_b0", "vista": "HYBRID", "com_lag": true},
+    {"nome": "DISCO25", "rede": "efficientnet_b0", "vista": "DISCO_25", "com_lag": false},
+    {"nome": "DISCO25_COM_LAG", "rede": "efficientnet_b0", "vista": "DISCO_25", "com_lag": true}
+  ],
+  "combinados": {
+    "DUAS": ["INTEIRA", "DISCO25"],
+    "DUAS_COM_LAG": ["INTEIRA_COM_LAG", "DISCO25_COM_LAG"]
+  }
+}

@@ -1,0 +1,12 @@
+medida,criterio,auc,doentes_tem_valor
+cor_fracao_verde,sim,0.6853873413277454,menor
+cor_verde,sim,0.6411224706299546,menor
+area_campo,sim,0.6212888920542399,maior
+cor_fracao_vermelho,sim,0.6193206615575175,maior
+cor_azul,sim,0.6100013890766508,menor
+cor_fracao_azul,sim,0.5605965628627847,menor
+cor_vermelho,sim,0.5501403674042658,menor
+bytes,,0.8252905113419875,menor
+contrast,,0.7176036921545806,menor
+nitidez,,0.6771523668322712,menor
+p50,,0.5904257287492192,menor

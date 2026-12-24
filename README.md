@@ -34,6 +34,7 @@ Todos os comandos passam por um único ponto de entrada na raiz: `oio.bat <coman
 | `disco_teto` | teto do disco óptico: recorte do detector atual × disco marcado à mão (`--marcar`, `--conferir`, `--detector`, `--piloto`, `--retomar`) |
 | `efficientnet` | EfficientNet-B0 × MobileNetV3-Small nas três doenças, testando em base nunca vista (`--piloto`, `--retomar`) |
 | `retinopatia_aptos` | retinopatia com o APTOS no treino, treino com os graus 0 a 4 e 512 px (`--auditar`, `--conferir-p04`, `--piloto`, `--retomar`) |
+| `glaucoma_lag` | glaucoma com o LAG no treino e no teste, recorte de 2,5 diâmetros do disco e duas entradas (`--auditar`, `--marcar`, `--escala`, `--conferir-p04`, `--piloto`, `--retomar`) |
 | `arquiteturas`, `arquiteturas_completo`, `congelar`, `verificar` | comparação de arquiteturas (fluxo dos notebooks) |
 | `raspberry` | benchmark no Raspberry Pi 4 |
 
