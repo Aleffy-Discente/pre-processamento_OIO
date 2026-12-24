@@ -58,6 +58,7 @@ notebooks/               exploração e figuras (limpe as saídas antes do commi
 4. Depois do treino: `/analisar` escreve o relatório numerado e fecha a tarefa.
 5. Ao terminar qualquer trabalho, informe: **o que mudou, como verificar, o que ficou em aberto**.
 6. Pendência sem decisão (relatório 09): proponha opções com prós e contras; não decida.
+7. Após `/analisar` proponha titulo e descrição do commit e PR no chat, não edite arquivos pra isso
 
 | Skill | Quando usar |
 |---|---|
