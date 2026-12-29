@@ -27,7 +27,8 @@
 | [21_glaucoma_generalizacao.md](21_glaucoma_generalizacao.md) | glaucoma sem G1020; queda em base nova depende da base, recorte do disco e aumento sem efeito em 2 das 3 bases, limiar não se transfere. |
 | [22_teto_disco.md](22_teto_disco.md) | localizar o disco sem erro não melhora a AUC externa; o recorte de 2,5 DD supera a HYBRID em 2 das 3 bases, mas nenhum braço atinge 95% de sensibilidade com 50% de especificidade. |
 | [23_efficientnet.md](23_efficientnet.md) | a EfficientNet-B0 supera a MobileNetV3-Small na DMRI (teste interno), tem resultado misto na retinopatia e empata no glaucoma, onde o recorte do disco ajuda nas 3 bases. |
-| [24_retinopatia_aptos.md](24_retinopatia_aptos.md) | **Resultado mais recente:** na retinopatia, a EfficientNet-B0 supera a rede atual em base nova (APTOS); mais fotos, treino com graus e 512 px não passaram no critério, e com o APTOS no treino o limiar perde mais da metade dos doentes do Messidor2. |
+| [24_retinopatia_aptos.md](24_retinopatia_aptos.md) | na retinopatia, a EfficientNet-B0 supera a rede atual em base nova (APTOS); mais fotos, treino com graus e 512 px não passaram no critério, e com o APTOS no treino o limiar perde mais da metade dos doentes do Messidor2. |
+| [25_glaucoma_lag.md](25_glaucoma_lag.md) | **Resultado mais recente:** no LAG (base nova), o recorte do disco empata com a foto inteira; juntar os dois sobe a AUC em 0,019; o LAG no treino ajuda só no REFUGE. |
 | [apresentacao/roteiro_de_fala.md](apresentacao/roteiro_de_fala.md) | Apresentar os resultados de forma informal a orientador e bolsistas. |
 | [apresentacao/OIO_resultados_para_equipe.pptx](apresentacao/OIO_resultados_para_equipe.pptx) | Abrir os slides editáveis no PowerPoint. |
 

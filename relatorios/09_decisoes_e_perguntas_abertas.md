@@ -173,6 +173,18 @@ Este é um registro **datado**. Diferencia opções já adotadas no código de s
 - **Condição para revisão:** forma de ajustar o limiar validada em base externa, ou outra base (por exemplo, DDR) que mostre ganho no Messidor2.
 - **Decisão de 24/12/2026 (humano):** opção (a), não misturar o APTOS no treino.
 
+## D21. Entradas do glaucoma depois do teste no LAG
+
+- **Data:** 28/12/2026.
+- **Estado:** proposta, aguardando decisão.
+- **Evidência:** `25_glaucoma_lag.md`: no LAG, o recorte de 2,5 DD empata com a foto inteira em AUC (0,885 × 0,885); a média das duas notas chega a 0,904 (+0,019 sobre o recorte, IC95% 0,013 a 0,019). O LAG no treino teve efeito a favor só no REFUGE e piorou o PAPILA com o recorte. Afeta D12, D14 e D18.
+- **Opções:**
+  - **(a)** manter a HYBRID sem recorte como base (D12) e levar `DUAS` ao Raspberry Pi 4 como candidato: segue o plano P05 e não adota custo sem medir. **Recomendada pelo agente.**
+  - **(b)** adotar `DUAS` já: maior AUC no LAG, mas custo não medido, depende da D18 e não ganhou no REFUGE.
+  - **(c)** descartar o recorte: mais simples e barato, mas abre mão do ganho de `DUAS`.
+- **LAG no treino (proposta):** não adotar como padrão, porque o efeito muda de sinal entre as bases.
+- **Condição para revisão:** custo medido no Raspberry Pi 4 ou outra base nova.
+
 ## Perguntas para a próxima reunião com o orientador
 
 1. A equipe consegue obter rótulos de presença e ausência para cada doença, com autorização adequada?

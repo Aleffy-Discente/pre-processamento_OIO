@@ -1,0 +1,5 @@
+leitura,bracos,bases,bases_a_favor,resposta,acao
+G1,DISCO25_COM_LAG x DISCO25,REFUGE ORIGA PAPILA,REFUGE,nao,o limite nao e so quantidade; ver Q12 do plano
+G2,DISCO25 x INTEIRA,LAG,,nao,manter a HYBRID sem recorte (D12)
+G3,DUAS x DISCO25,LAG,LAG,a favor,propor duas passagens e medir no Pi
+G4,LAG: DUAS; ORIGA: DUAS; PAPILA: DUAS_COM_LAG; REFUGE: DUAS_COM_LAG,REFUGE ORIGA PAPILA LAG,LAG REFUGE,nao,ainda falta separar melhor doentes e saudaveis
