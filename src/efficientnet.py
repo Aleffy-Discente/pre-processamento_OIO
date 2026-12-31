@@ -147,9 +147,10 @@ def _stack(views, ids):
     return torch.from_numpy(np.stack([views[i] for i in ids]).transpose(0, 3, 1, 2).copy())
 
 
-def train_model(cfg, arm, views, split, seed, task='glaucoma', aux=None):
+def train_model(cfg, arm, views, split, seed, task='glaucoma', aux=None, salvar=None):
     """Devolve (previsoes de validacao e teste da doenca-alvo, epocas). `aux` = fotos das outras doencas
-    (colunas image_id, label, tarefa); elas so entram no treino."""
+    (colunas image_id, label, tarefa); elas so entram no treino. `salvar` = arquivo para os pesos da melhor
+    epoca (state_dict); sem ele, nenhum arquivo e criado."""
     import torch
     random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -226,6 +227,12 @@ def train_model(cfg, arm, views, split, seed, task='glaucoma', aux=None):
             if bad >= int(cfg['patience']):
                 break
     model.load_state_dict(best_state)
+    if salvar is not None:
+        salvar = Path(salvar)
+        salvar.parent.mkdir(parents=True, exist_ok=True)
+        tmp = salvar.with_suffix('.tmp')
+        torch.save(best_state, tmp)
+        tmp.replace(salvar)
     rows = []
     for name in ('validation', 'test'):
         scores, _ = infer(loaders[name])
