@@ -142,6 +142,28 @@ class ModelTests(unittest.TestCase):
                                places=6)
 
 
+class SaveWeightsTests(unittest.TestCase):
+    def test_reloaded_weights_give_the_same_scores_and_nothing_is_saved_without_path(self):
+        frame = artificial_frames()['amd']
+        split = ef.split_fold(frame, 'ADAM', CFG)
+        views = fake_views(None, frame, 'HYBRID', 8, 'amd', CFG)
+        cfg = dict(CFG, epochs=2, pretrained='none')
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ef, 'create_model', tiny):
+            ef.train_model(cfg, dict(rede='x'), views, split, 42, 'amd')
+            self.assertEqual(list(Path(tmp).iterdir()), [])
+            path = Path(tmp) / 'sub' / 'pesos.pt'
+            preds, _ = ef.train_model(cfg, dict(rede='x'), views, split, 42, 'amd', salvar=path)
+            net = tiny('x', 0, 'none').eval()
+            net.load_state_dict(torch.load(path, weights_only=True))
+        test = preds[preds.split == 'test']
+        x = ef._stack(views, test.image_id).float() / 255
+        x = (x - torch.tensor(ef.MEAN).view(1, 3, 1, 1)) / torch.tensor(ef.STD).view(1, 3, 1, 1)
+        device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')   # mesma precisao mista do treino
+        with torch.no_grad(), torch.autocast(device.type, enabled=device.type == 'cuda'):
+            scores = torch.sigmoid(net.to(device)(x.to(device))[:, 0].float()).cpu().numpy()
+        np.testing.assert_allclose(scores, test.score.to_numpy(), atol=1e-5)
+
+
 def preds_for(scores_by_arm, task='rdr', fold='IDRiD', n=40, seeds=(42, 43, 44), noise=.02):
     """Notas artificiais: `forca` = quanto a nota dos doentes sobe."""
     rows = []
